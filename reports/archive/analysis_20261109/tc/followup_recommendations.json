@@ -1,0 +1,61 @@
+{
+  "temperature_extension": [
+    {
+      "configuration": "V0",
+      "temperatures_K": [
+        1700,
+        1750
+      ],
+      "initial_thermal_seeds": 1
+    },
+    {
+      "configuration": "VR1",
+      "temperatures_K": [
+        1700,
+        1750
+      ],
+      "initial_thermal_seeds": 1
+    },
+    {
+      "configuration": "VR2",
+      "temperatures_K": [
+        1700,
+        1750
+      ],
+      "initial_thermal_seeds": 1
+    }
+  ],
+  "seed_followup_candidates": [
+    {
+      "configuration": "V0",
+      "temperature_K": 1800,
+      "total_seeds_min": 3,
+      "additional_seeds_min": 2
+    },
+    {
+      "configuration": "VR1",
+      "temperature_K": 1800,
+      "total_seeds_min": 3,
+      "additional_seeds_min": 2
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 1800,
+      "total_seeds_min": 3,
+      "additional_seeds_min": 2
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 1850,
+      "total_seeds_min": 3,
+      "additional_seeds_min": 2
+    },
+    {
+      "configuration": "VR4",
+      "temperature_K": 1800,
+      "total_seeds_min": 3,
+      "additional_seeds_min": 2
+    }
+  ],
+  "note": "Analysis recommendation only; temperature/seed simulations have not been submitted. Check bracket before finalizing peak-seed temperatures."
+}

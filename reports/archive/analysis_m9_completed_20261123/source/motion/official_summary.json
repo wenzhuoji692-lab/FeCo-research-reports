@@ -1,0 +1,4587 @@
+{
+  "conditions": 27,
+  "cases": [
+    {
+      "case": {
+        "case_id": "W1_V0_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "V0",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 0,
+        "morphology": "V0",
+        "reference_sites": 3456,
+        "vacancies": 0,
+        "delete_Fe": 0,
+        "delete_Co": 0,
+        "actual_vacancy_percent": 0.0,
+        "remaining_atoms": 3456,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_V0",
+        "execution_order": 0,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 5000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.181496513396018,
+          "area_V0_normalized_T": 3.181496513396018,
+          "crossings_down": [
+            {
+              "B_T": -0.8605309686913176,
+              "step": 4399340.527160367
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7653609250139771,
+              "step": 9137197.834193012
+            }
+          ],
+          "Bc_T": 0.8129459468526474,
+          "closure_abs_M": 8.700000000005925e-05,
+          "remanence_signed": [
+            0.992208,
+            -0.99659
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.076939494873042,
+          "area_V0_normalized_T": 3.076939494873042,
+          "crossings_down": [
+            {
+              "B_T": -0.8372860629437083,
+              "step": 14329294.644150753
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7323129220142458,
+              "step": 19057796.546762258
+            }
+          ],
+          "Bc_T": 0.7847994924789771,
+          "closure_abs_M": 0.00013900000000000023,
+          "remanence_signed": [
+            0.997646,
+            -0.997249
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 2.986749467837731,
+          "area_V0_normalized_T": 2.986749467837731,
+          "crossings_down": [
+            {
+              "B_T": -0.7336555404727708,
+              "step": 24060938.033894077
+            },
+            {
+              "B_T": -0.7337700411531028,
+              "step": 24061206.185370263
+            },
+            {
+              "B_T": -0.7341626003957215,
+              "step": 24062125.52785883
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7937668308235668,
+              "step": 29209415.787496246
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.00012399999999990197,
+          "remanence_signed": [
+            0.997923,
+            -0.995769
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.0901900270353111,
+      "cycle_area_tolerance_T": 0.1538469747436521,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 1.0,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.06212998416424907,
+      "spin_norm_max_error": 4.745315251852844e-12,
+      "input_sha256": "9291e7a5fcb7f737ea8dd795065a4dee3a60b94768fdf2aeed1699f23af88464",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:45:35.578873+00:00",
+      "area_change_relative_V0_percent": 0.0
+    },
+    {
+      "case": {
+        "case_id": "W1_VC02_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC02",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC02",
+        "execution_order": 1,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 5000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.1734336947704875,
+          "area_V0_normalized_T": 3.109156970628724,
+          "crossings_down": [
+            {
+              "B_T": -0.8695957781624106,
+              "step": 4428102.510201325
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7481776311965735,
+              "step": 9095354.03164646
+            }
+          ],
+          "Bc_T": 0.8088867046794921,
+          "closure_abs_M": 0.0005630000000000912,
+          "remanence_signed": [
+            0.99693,
+            -0.997006
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.286225125267981,
+          "area_V0_normalized_T": 3.2196638524760948,
+          "crossings_down": [
+            {
+              "B_T": -0.8919234418866456,
+              "step": 14503219.865798049
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7802180492498157,
+              "step": 19174460.685114034
+            }
+          ],
+          "Bc_T": 0.8360707455682307,
+          "closure_abs_M": 2.599999999997049e-05,
+          "remanence_signed": [
+            0.994874,
+            -0.995868
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.314460159216231,
+          "area_V0_normalized_T": 3.247326996269143,
+          "crossings_down": [
+            {
+              "B_T": -0.8577046820343157,
+              "step": 24390550.099177446
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8252737643858805,
+              "step": 29294895.11094614
+            }
+          ],
+          "Bc_T": 0.8414892232100981,
+          "closure_abs_M": 0.0009590000000000432,
+          "remanence_signed": [
+            0.996287,
+            -0.996237
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.02823503394825,
+      "cycle_area_tolerance_T": 0.16572300796081155,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.08626057541457527,
+      "spin_norm_max_error": 4.518385665619462e-12,
+      "input_sha256": "4e006f288c3ed44d775caba74c7a8b9535a85273b902c83c397217816632dddb",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:45:45.852038+00:00",
+      "area_change_relative_V0_percent": 8.724452159024176
+    },
+    {
+      "case": {
+        "case_id": "W1_VR02_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR02",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR02",
+        "execution_order": 2,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 5000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.460150627764742,
+          "area_V0_normalized_T": 3.3900665583366365,
+          "crossings_down": [
+            {
+              "B_T": -0.9128150632319284,
+              "step": 4580480.71574972
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8440109821422439,
+              "step": 9349059.294190634
+            }
+          ],
+          "Bc_T": 0.8784130226870861,
+          "closure_abs_M": 0.0009040000000000159,
+          "remanence_signed": [
+            0.996182,
+            -0.995302
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.1619781083726908,
+          "area_V0_normalized_T": 3.097933412890605,
+          "crossings_down": [
+            {
+              "B_T": -0.8142534252536603,
+              "step": 14264266.918503178
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8027801624513232,
+              "step": 19233233.054682683
+            }
+          ],
+          "Bc_T": 0.8085167938524918,
+          "closure_abs_M": 0.0008329999999999727,
+          "remanence_signed": [
+            0.998017,
+            -0.997108
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.380603586451997,
+          "area_V0_normalized_T": 3.312130712883814,
+          "crossings_down": [
+            {
+              "B_T": -0.9464791830015548,
+              "step": 24726936.862076625
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7653679102682106,
+              "step": 29137215.124426264
+            }
+          ],
+          "Bc_T": 0.8559235466348827,
+          "closure_abs_M": 0.0009409999999999696,
+          "remanence_signed": [
+            0.996339,
+            -0.996844
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.2186254780793062,
+      "cycle_area_tolerance_T": 0.16903017932259987,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.11585950190409759,
+      "spin_norm_max_error": 4.692690680485612e-12,
+      "input_sha256": "dfcac399983da44c5b092281bd11b1268b6b2fba1e07b3fb317eaf0316e86f06",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:45:56.651152+00:00",
+      "area_change_relative_V0_percent": 10.894159304283523
+    },
+    {
+      "case": {
+        "case_id": "W1_VC05_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC05",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC05",
+        "execution_order": 3,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.382126224192668,
+          "area_V0_normalized_T": 3.213802812571968,
+          "crossings_down": [
+            {
+              "B_T": -0.9083104769463465,
+              "step": 4563135.408192162
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8129451675929771,
+              "step": 9260686.250254035
+            }
+          ],
+          "Bc_T": 0.8606278222696617,
+          "closure_abs_M": 0.001758999999999955,
+          "remanence_signed": [
+            0.996961,
+            -0.989674
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.2373223114619702,
+          "area_V0_normalized_T": 3.076205576053562,
+          "crossings_down": [
+            {
+              "B_T": -0.7859121622085244,
+              "step": 14189031.34589826
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8605700283514532,
+              "step": 19399462.588598292
+            }
+          ],
+          "Bc_T": 0.8232410952799889,
+          "closure_abs_M": 0.0005230000000000512,
+          "remanence_signed": [
+            0.99702,
+            -0.997515
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.371592984193539,
+          "area_V0_normalized_T": 3.203793796322796,
+          "crossings_down": [
+            {
+              "B_T": -0.8579165178375487,
+              "step": 24391206.577135246
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8595958093600962,
+              "step": 29396423.08211868
+            }
+          ],
+          "Bc_T": 0.8587561635988225,
+          "closure_abs_M": 0.001423000000000063,
+          "remanence_signed": [
+            0.997399,
+            -0.983585
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.13427067273156856,
+      "cycle_area_tolerance_T": 0.16857964920967694,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.20928031850752593,
+      "spin_norm_max_error": 4.872546810474887e-12,
+      "input_sha256": "60f5602215125ea7fcd6c2c2d06f26d7e10dedc31926647e422daea5561d7959",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:06.724029+00:00",
+      "area_change_relative_V0_percent": 7.266907747779561
+    },
+    {
+      "case": {
+        "case_id": "W1_VR05_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR05",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR05",
+        "execution_order": 4,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.2124011145621076,
+          "area_V0_normalized_T": 3.052524670203114,
+          "crossings_down": [
+            {
+              "B_T": -0.890619730856188,
+              "step": 4498645.912084573
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7484628929518591,
+              "step": 9096038.2042112
+            }
+          ],
+          "Bc_T": 0.8195413119040236,
+          "closure_abs_M": 0.00045600000000001195,
+          "remanence_signed": [
+            0.99632,
+            -0.99165
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.250259970707815,
+          "area_V0_normalized_T": 3.0884993471656434,
+          "crossings_down": [
+            {
+              "B_T": -0.8559069815491395,
+              "step": 14385003.020151198
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7997958820838798,
+              "step": 19225294.11693337
+            }
+          ],
+          "Bc_T": 0.8278514318165096,
+          "closure_abs_M": 0.0016450000000000076,
+          "remanence_signed": [
+            0.995761,
+            -0.989537
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.22094074972648,
+          "area_V0_normalized_T": 3.060639300376667,
+          "crossings_down": [
+            {
+              "B_T": -0.7607856399648418,
+              "step": 24125930.490109906
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8845355929066313,
+              "step": 29477623.183981676
+            }
+          ],
+          "Bc_T": 0.8226606164357366,
+          "closure_abs_M": 0.0017740000000000533,
+          "remanence_signed": [
+            0.985965,
+            -0.996096
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.02931922098133466,
+      "cycle_area_tolerance_T": 0.16251299853539075,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.23934908789866588,
+      "spin_norm_max_error": 4.618749827045576e-12,
+      "input_sha256": "6ed6ada120ce6180fcf606f9476108143b5fc2457f60fab3db51d229e9be5b17",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:16.706307+00:00",
+      "area_change_relative_V0_percent": 2.473921342737495
+    },
+    {
+      "case": {
+        "case_id": "W1_VC08_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC08",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC08",
+        "execution_order": 5,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.2614800670466493,
+          "area_V0_normalized_T": 3.0010146450255624,
+          "crossings_down": [
+            {
+              "B_T": -0.8308887853448853,
+              "step": 4310836.5295568155
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8270482259449842,
+              "step": 9299907.417923685
+            }
+          ],
+          "Bc_T": 0.8289685056449347,
+          "closure_abs_M": 0.0020259999999999723,
+          "remanence_signed": [
+            0.997815,
+            -0.990318
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.2668156148951066,
+          "area_V0_normalized_T": 3.0059240900944557,
+          "crossings_down": [
+            {
+              "B_T": -0.795035907537349,
+              "step": 14212739.914796192
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8662099716449642,
+              "step": 19417254.686767403
+            }
+          ],
+          "Bc_T": 0.8306229395911566,
+          "closure_abs_M": 0.002858000000000027,
+          "remanence_signed": [
+            0.99612,
+            -0.993029
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.256040096614895,
+          "area_V0_normalized_T": 2.9960091166768996,
+          "crossings_down": [
+            {
+              "B_T": -0.8995048590657432,
+              "step": 24530363.123875428
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.755247664480572,
+              "step": 29112416.66136061
+            }
+          ],
+          "Bc_T": 0.8273762617731576,
+          "closure_abs_M": 0.0005190000000000472,
+          "remanence_signed": [
+            0.995415,
+            -0.993629
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.010775518280211838,
+      "cycle_area_tolerance_T": 0.16334078074475533,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.15434198174541433,
+      "spin_norm_max_error": 4.559241872925668e-12,
+      "input_sha256": "d8aceb9da92279713ab13210dd0808ef1fb056c93b8b1075294acdb203a97491",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:26.728206+00:00",
+      "area_change_relative_V0_percent": 0.31002429024862277
+    },
+    {
+      "case": {
+        "case_id": "W1_VR08_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR08",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR08",
+        "execution_order": 6,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.281894269756935,
+          "area_V0_normalized_T": 3.019798546824957,
+          "crossings_down": [
+            {
+              "B_T": -0.8433515785373499,
+              "step": 4347105.261944822
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.826242110269475,
+              "step": 9297627.43013976
+            }
+          ],
+          "Bc_T": 0.8347968444034124,
+          "closure_abs_M": 0.00028799999999995496,
+          "remanence_signed": [
+            0.997282,
+            -0.995575
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.249373611366614,
+          "area_V0_normalized_T": 2.9898750243477523,
+          "crossings_down": [
+            {
+              "B_T": -0.7813268361255629,
+              "step": 14177284.570294052
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8787858451470609,
+              "step": 19458229.483823538
+            }
+          ],
+          "Bc_T": 0.830056340636312,
+          "closure_abs_M": 8.099999999999774e-05,
+          "remanence_signed": [
+            0.988074,
+            -0.98982
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.28598484519849,
+          "area_V0_normalized_T": 3.0235624443666658,
+          "crossings_down": [
+            {
+              "B_T": -0.8133243209552644,
+              "step": 24261722.188402362
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8627637335588979,
+              "step": 29406341.929430496
+            }
+          ],
+          "Bc_T": 0.8380440272570812,
+          "closure_abs_M": 0.00018799999999996597,
+          "remanence_signed": [
+            0.995222,
+            -0.991658
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.03661123383187581,
+      "cycle_area_tolerance_T": 0.1642992422599245,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 1.9816604852459483,
+      "spin_norm_max_error": 4.664935104869983e-12,
+      "input_sha256": "7868fca161501c180f21c14dc619175d33e2b2f5555d0d5b5895424c6aea03db",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:36.588771+00:00",
+      "area_change_relative_V0_percent": 1.232543168596778
+    },
+    {
+      "case": {
+        "case_id": "W1_VC11_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC11",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC11",
+        "execution_order": 7,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.2086702037098824,
+          "area_V0_normalized_T": 2.855865030848263,
+          "crossings_down": [
+            {
+              "B_T": -0.8189742287979961,
+              "step": 4277283.968883323
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.81695862810963,
+              "step": 9271708.917429917
+            }
+          ],
+          "Bc_T": 0.8179664284538131,
+          "closure_abs_M": 0.00015900000000002024,
+          "remanence_signed": [
+            0.975893,
+            -0.99035
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.1045774005070674,
+          "area_V0_normalized_T": 2.763217616886499,
+          "crossings_down": [
+            {
+              "B_T": -0.8069483850518675,
+              "step": 14244413.436797487
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7736033973523597,
+              "step": 19157737.837975837
+            }
+          ],
+          "Bc_T": 0.7902758912021136,
+          "closure_abs_M": 0.0013560000000000239,
+          "remanence_signed": [
+            0.993872,
+            -0.997069
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.0010799435330893,
+          "area_V0_normalized_T": 2.671100088630724,
+          "crossings_down": [
+            {
+              "B_T": -0.7694337748728818,
+              "step": 24147307.897693735
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7693322725591396,
+              "step": 29147055.40437597
+            }
+          ],
+          "Bc_T": 0.7693830237160106,
+          "closure_abs_M": 0.0011240000000000139,
+          "remanence_signed": [
+            0.984298,
+            -0.991534
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": true,
+      "cycle2_3_area_difference_T": 0.10349745697397816,
+      "cycle_area_tolerance_T": 0.15522887002535338,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.10600862047624694,
+      "spin_norm_max_error": 4.666489417104458e-12,
+      "input_sha256": "35619a18ec2f19c9117e37e7ddf20bcd85919200ee7523a8b45d395e948ec257",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:46.218392+00:00",
+      "area_change_relative_V0_percent": -10.568324615305691
+    },
+    {
+      "case": {
+        "case_id": "W1_VR11_angle000_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR11",
+        "angle_deg": 0,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR11",
+        "execution_order": 8,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 3.362502364228022,
+          "area_V0_normalized_T": 2.992782775568691,
+          "crossings_down": [
+            {
+              "B_T": -0.8448714235075264,
+              "step": 4351615.500022333
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8637171925826337,
+              "step": 9409348.710704537
+            }
+          ],
+          "Bc_T": 0.85429430804508,
+          "closure_abs_M": 0.0015800000000000258,
+          "remanence_signed": [
+            0.995189,
+            -0.996517
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 3.3050345903099894,
+          "area_V0_normalized_T": 2.941633796236553,
+          "crossings_down": [
+            {
+              "B_T": -0.8057474053190945,
+              "step": 14241181.19709434
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.8806294857035519,
+              "step": 19464400.95873675
+            }
+          ],
+          "Bc_T": 0.8431884455113232,
+          "closure_abs_M": 0.0021930000000000005,
+          "remanence_signed": [
+            0.992614,
+            -0.997383
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 3.0619693489379842,
+          "area_V0_normalized_T": 2.7252944783950346,
+          "crossings_down": [
+            {
+              "B_T": -0.8169645499924153,
+              "step": 24271725.276222143
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.7473149593981087,
+              "step": 29093286.984206002
+            }
+          ],
+          "Bc_T": 0.782139754695262,
+          "closure_abs_M": 0.00016599999999999948,
+          "remanence_signed": [
+            0.994798,
+            -0.989247
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.24306524137200514,
+      "cycle_area_tolerance_T": 0.1652517295154995,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.7879775502832106,
+      "spin_norm_max_error": 4.383826635034893e-12,
+      "input_sha256": "f78e60e7f07acd8697501cbd850d2fe192111fba9defb9e14c67c178d9c13ab0",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:46:55.900229+00:00",
+      "area_change_relative_V0_percent": -8.753830619478698
+    },
+    {
+      "case": {
+        "case_id": "W1_V0_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "V0",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 0,
+        "morphology": "V0",
+        "reference_sites": 3456,
+        "vacancies": 0,
+        "delete_Fe": 0,
+        "delete_Co": 0,
+        "actual_vacancy_percent": 0.0,
+        "remaining_atoms": 3456,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_V0",
+        "execution_order": 9,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.0209732869485362,
+          "area_V0_normalized_T": 1.0209732869485362,
+          "crossings_down": [
+            {
+              "B_T": -0.36572953008477693,
+              "step": 3345901.7608286785
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.31905059547048087,
+              "step": 8266819.791057854
+            }
+          ],
+          "Bc_T": 0.3423900627776289,
+          "closure_abs_M": 0.016495999999999955,
+          "remanence_signed": [
+            0.691194,
+            -0.68036
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.0527991185769916,
+          "area_V0_normalized_T": 1.0527991185769916,
+          "crossings_down": [
+            {
+              "B_T": -0.3331840650406504,
+              "step": 13290614.974730829
+            },
+            {
+              "B_T": -0.33754961702001596,
+              "step": 13297990.891742837
+            },
+            {
+              "B_T": -0.337559140714573,
+              "step": 13298006.994450292
+            },
+            {
+              "B_T": -0.3403611220935424,
+              "step": 13302746.399481459
+            },
+            {
+              "B_T": -0.3408805340212322,
+              "step": 13303625.26907146
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.36689519288000305,
+              "step": 18347896.056205135
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.005866999999999956,
+          "remanence_signed": [
+            0.663474,
+            -0.715287
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.0248277326523518,
+          "area_V0_normalized_T": 1.0248277326523518,
+          "crossings_down": [
+            {
+              "B_T": -0.3529935980302035,
+              "step": 23324181.289167013
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.350413516555489,
+              "step": 28319795.096182805
+            },
+            {
+              "B_T": 0.3516777833634038,
+              "step": 28321943.509121437
+            },
+            {
+              "B_T": 0.352491446742948,
+              "step": 28323327.290379163
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.013433000000000028,
+          "remanence_signed": [
+            0.69972,
+            -0.755197
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.02797138592463977,
+      "cycle_area_tolerance_T": 0.05263995592884958,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 1.0,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.06089239716985164,
+      "spin_norm_max_error": 4.11359835084113e-12,
+      "input_sha256": "e7904f96f37b7527619f10000cebad5a8a7d2da94943db09f7399ccddccc052f",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:06.580254+00:00",
+      "area_change_relative_V0_percent": 0.0
+    },
+    {
+      "case": {
+        "case_id": "W1_VC02_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC02",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC02",
+        "execution_order": 10,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.028042649487808,
+          "area_V0_normalized_T": 1.0072200263789695,
+          "crossings_down": [
+            {
+              "B_T": -0.3607275529177156,
+              "step": 3337357.5988356923
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3530208092546035,
+              "step": 8324227.5667595295
+            }
+          ],
+          "Bc_T": 0.35687418108615954,
+          "closure_abs_M": 0.015378000000000003,
+          "remanence_signed": [
+            0.742851,
+            -0.65447
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.05818489976769,
+          "area_V0_normalized_T": 1.0367517565432285,
+          "crossings_down": [
+            {
+              "B_T": -0.3335899809620165,
+              "step": 13291300.64351692
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3743910905428291,
+              "step": 18360741.150159225
+            },
+            {
+              "B_T": 0.3759475129432705,
+              "step": 18363413.252479848
+            },
+            {
+              "B_T": 0.37637282389902005,
+              "step": 18364144.027317904
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.00011399999999994748,
+          "remanence_signed": [
+            0.739862,
+            -0.728487
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.9992210920719753,
+          "area_V0_normalized_T": 0.9789822389339433,
+          "crossings_down": [
+            {
+              "B_T": -0.3376807909142091,
+              "step": 23298212.48465238
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3248212670157068,
+              "step": 28276520.651541594
+            }
+          ],
+          "Bc_T": 0.33125102896495795,
+          "closure_abs_M": 0.010737999999999914,
+          "remanence_signed": [
+            0.71381,
+            -0.683319
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.05896380769571463,
+      "cycle_area_tolerance_T": 0.0529092449883845,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.08651767726093657,
+      "spin_norm_max_error": 4.557909605296118e-12,
+      "input_sha256": "a93943dff7c94bb75670966f64a1132a0ae6dbf91f639c87a4246b933c086301",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:16.928223+00:00",
+      "area_change_relative_V0_percent": -4.473482933542017
+    },
+    {
+      "case": {
+        "case_id": "W1_VR02_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR02",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR02",
+        "execution_order": 11,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.0192522201496887,
+          "area_V0_normalized_T": 0.998607643931379,
+          "crossings_down": [
+            {
+              "B_T": -0.35627870073577855,
+              "step": 3329772.9143710025
+            },
+            {
+              "B_T": -0.3567755210494454,
+              "step": 3330619.286285256
+            },
+            {
+              "B_T": -0.3570467730222838,
+              "step": 3331081.38504648
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.32400809914024487,
+              "step": 8275153.107798731
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.02101900000000001,
+          "remanence_signed": [
+            0.693413,
+            -0.793332
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.0421787614536637,
+          "area_V0_normalized_T": 1.0210698166325536,
+          "crossings_down": [
+            {
+              "B_T": -0.33578346283913296,
+              "step": 13295005.849390427
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.34832400193195334,
+              "step": 18316246.183246102
+            }
+          ],
+          "Bc_T": 0.34205373238554315,
+          "closure_abs_M": 0.00542699999999996,
+          "remanence_signed": [
+            0.757009,
+            -0.71153
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.029655422042622,
+          "area_V0_normalized_T": 1.0088001328230087,
+          "crossings_down": [
+            {
+              "B_T": -0.30829712613239135,
+              "step": 23248795.85616816
+            },
+            {
+              "B_T": -0.3085886383159457,
+              "step": 23249283.67611362
+            },
+            {
+              "B_T": -0.31220034136748503,
+              "step": 23255330.555054415
+            },
+            {
+              "B_T": -0.31427194645107986,
+              "step": 23258801.923575636
+            },
+            {
+              "B_T": -0.31561108295474766,
+              "step": 23261047.11905159
+            },
+            {
+              "B_T": -0.32009271021878727,
+              "step": 23268570.94154418
+            },
+            {
+              "B_T": -0.3235296096878635,
+              "step": 23274347.827757347
+            },
+            {
+              "B_T": -0.3241423002938352,
+              "step": 23275378.655956026
+            },
+            {
+              "B_T": -0.3249741417212871,
+              "step": 23276778.016365804
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.35592222995166567,
+              "step": 28329165.638759226
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0009890000000000176,
+          "remanence_signed": [
+            0.718584,
+            -0.59052
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.012523339411041778,
+      "cycle_area_tolerance_T": 0.052108938072683186,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.11644366916026848,
+      "spin_norm_max_error": 4.248823515240474e-12,
+      "input_sha256": "1507ddf02567120db86e8756ffe66f45442deffd2a67d14cf62a5f18a9f923c4",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:27.259700+00:00",
+      "area_change_relative_V0_percent": -1.5639311192196304
+    },
+    {
+      "case": {
+        "case_id": "W1_VC05_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC05",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC05",
+        "execution_order": 12,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.016192534523828,
+          "area_V0_normalized_T": 0.9656181375509987,
+          "crossings_down": [
+            {
+              "B_T": -0.3140507490487312,
+              "step": 3258430.7869945155
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.34806825308093003,
+              "step": 8315811.974670509
+            }
+          ],
+          "Bc_T": 0.3310595010648306,
+          "closure_abs_M": 0.02162200000000003,
+          "remanence_signed": [
+            0.676859,
+            -0.797674
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.0643220424934465,
+          "area_V0_normalized_T": 1.011352311211944,
+          "crossings_down": [
+            {
+              "B_T": -0.351109145303334,
+              "step": 13320976.477594795
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.38023818235516565,
+              "step": 18370790.33107602
+            }
+          ],
+          "Bc_T": 0.3656736638292498,
+          "closure_abs_M": 0.012183999999999973,
+          "remanence_signed": [
+            0.660943,
+            -0.761016
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.9951794937569161,
+          "area_V0_normalized_T": 0.9456508846926251,
+          "crossings_down": [
+            {
+              "B_T": -0.29124469381457657,
+              "step": 23220347.24428382
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3469712332245784,
+              "step": 28313949.46218095
+            }
+          ],
+          "Bc_T": 0.3191079635195775,
+          "closure_abs_M": 0.0023050000000000015,
+          "remanence_signed": [
+            0.708585,
+            -0.74611
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.06914254873653047,
+      "cycle_area_tolerance_T": 0.05321610212467233,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.1990333992789261,
+      "spin_norm_max_error": 4.806821607417078e-12,
+      "input_sha256": "53a55f4fdc2c80bc1981568a14b83012fef2d2606ec47c3536376b765b89b804",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:37.416773+00:00",
+      "area_change_relative_V0_percent": -7.725868986274353
+    },
+    {
+      "case": {
+        "case_id": "W1_VR05_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR05",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR05",
+        "execution_order": 13,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.0547796276950951,
+          "area_V0_normalized_T": 1.0022848082611957,
+          "crossings_down": [
+            {
+              "B_T": -0.3456532247375419,
+              "step": 3311713.4545628894
+            },
+            {
+              "B_T": -0.34600768251923597,
+              "step": 3312314.716134298
+            },
+            {
+              "B_T": -0.347298541350569,
+              "step": 3314505.163583309
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3835233181448242,
+              "step": 8376447.1002496965
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.02027599999999996,
+          "remanence_signed": [
+            0.725784,
+            -0.704682
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.053948695643664,
+          "area_V0_normalized_T": 1.0014952304669538,
+          "crossings_down": [
+            {
+              "B_T": -0.35303572231211794,
+              "step": 13324252.929102242
+            },
+            {
+              "B_T": -0.3538406255845565,
+              "step": 13325621.812218633
+            },
+            {
+              "B_T": -0.3544341727838889,
+              "step": 13326632.321607988
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3473353721841913,
+              "step": 18314567.69471
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.013652999999999915,
+          "remanence_signed": [
+            0.768591,
+            -0.833352
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.059880243458797,
+          "area_V0_normalized_T": 1.0071315739348061,
+          "crossings_down": [
+            {
+              "B_T": -0.3638664728448887,
+              "step": 23342717.530452028
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.34220046926234243,
+              "step": 28305860.3540818
+            },
+            {
+              "B_T": 0.3424615080752803,
+              "step": 28306302.556059796
+            },
+            {
+              "B_T": 0.3465557307628757,
+              "step": 28313244.025064304
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.02237699999999998,
+          "remanence_signed": [
+            0.699094,
+            -0.717963
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.005931547815133165,
+      "cycle_area_tolerance_T": 0.05299401217293986,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.2165110864475736,
+      "spin_norm_max_error": 4.2730263771773025e-12,
+      "input_sha256": "83c91669de6c366c89be3ab489012b5a6c4573849da40e94488eb15ff5bf8685",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:47.471520+00:00",
+      "area_change_relative_V0_percent": -1.726744715596873
+    },
+    {
+      "case": {
+        "case_id": "W1_VC08_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC08",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC08",
+        "execution_order": 14,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.016714606506612,
+          "area_V0_normalized_T": 0.9355186483480977,
+          "crossings_down": [
+            {
+              "B_T": -0.3385935119049268,
+              "step": 3299755.5192976766
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3475566040782762,
+              "step": 8314943.300642234
+            },
+            {
+              "B_T": 0.34962965692535275,
+              "step": 8318462.914983621
+            },
+            {
+              "B_T": 0.3501353482724999,
+              "step": 8319322.020871598
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.028343000000000007,
+          "remanence_signed": [
+            0.736381,
+            -0.63983
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.0155778460600335,
+          "area_V0_normalized_T": 0.9344726708538502,
+          "crossings_down": [
+            {
+              "B_T": -0.3555622598818818,
+              "step": 13328553.163064424
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3304674131330207,
+              "step": 18286031.103265237
+            },
+            {
+              "B_T": 0.33279190596486047,
+              "step": 18289952.62388678
+            },
+            {
+              "B_T": 0.3352588343705864,
+              "step": 18294119.652653016
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.008749999999999925,
+          "remanence_signed": [
+            0.716444,
+            -0.681544
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.072169656181389,
+          "area_V0_normalized_T": 0.9865449961391252,
+          "crossings_down": [
+            {
+              "B_T": -0.3559016767837467,
+              "step": 23329130.624844544
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.39208101529359035,
+              "step": 28391223.2098505
+            }
+          ],
+          "Bc_T": 0.3739913460386685,
+          "closure_abs_M": 0.013801999999999981,
+          "remanence_signed": [
+            0.749835,
+            -0.685117
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.05659181012135539,
+      "cycle_area_tolerance_T": 0.05360848280906945,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.1578103307800278,
+      "spin_norm_max_error": 4.254152585758675e-12,
+      "input_sha256": "d35a3fe64c8507dfbe23c5810fc890b637068fb9c2797f1394af27d383e16ca7",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:47:57.352460+00:00",
+      "area_change_relative_V0_percent": -3.735528937546151
+    },
+    {
+      "case": {
+        "case_id": "W1_VR08_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR08",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR08",
+        "execution_order": 15,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.0224388636869737,
+          "area_V0_normalized_T": 0.94078575998975,
+          "crossings_down": [
+            {
+              "B_T": -0.33049969429927917,
+              "step": 3286085.632262296
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3318562496521609,
+              "step": 8288374.7886208445
+            },
+            {
+              "B_T": 0.3327828181186583,
+              "step": 8289937.298682392
+            },
+            {
+              "B_T": 0.33485135827062146,
+              "step": 8293431.348430104
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0015039999999999498,
+          "remanence_signed": [
+            0.713109,
+            -0.75944
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.0319226748758723,
+          "area_V0_normalized_T": 0.9495121834795353,
+          "crossings_down": [
+            {
+              "B_T": -0.3503164529433884,
+              "step": 13319630.022012565
+            },
+            {
+              "B_T": -0.3508368189404003,
+              "step": 13320514.12383769
+            },
+            {
+              "B_T": -0.3524728549433037,
+              "step": 13323295.671672285
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.35155615436336257,
+              "step": 18321736.65708055
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.00035199999999990794,
+          "remanence_signed": [
+            0.712822,
+            -0.751049
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.0204114528998083,
+          "area_V0_normalized_T": 0.9389202604807263,
+          "crossings_down": [
+            {
+              "B_T": -0.3548654713051076,
+              "step": 23327367.07207003
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.33966895891630755,
+              "step": 28301575.22659274
+            }
+          ],
+          "Bc_T": 0.34726721511070757,
+          "closure_abs_M": 0.013267999999999947,
+          "remanence_signed": [
+            0.703505,
+            -0.687837
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.011511221976064023,
+      "cycle_area_tolerance_T": 0.05159613374379362,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 1.9975441471824844,
+      "spin_norm_max_error": 4.175104706405364e-12,
+      "input_sha256": "79bbc6f6c78e73689b356c0445c9955e4432cd1a2708c5d76b1bb8cd7da3db74",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:07.322603+00:00",
+      "area_change_relative_V0_percent": -8.382625629118056
+    },
+    {
+      "case": {
+        "case_id": "W1_VC11_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC11",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC11",
+        "execution_order": 16,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.060265438522312,
+          "area_V0_normalized_T": 0.9436853266477523,
+          "crossings_down": [
+            {
+              "B_T": -0.33366120820363726,
+              "step": 3291420.9598034415
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.3876730485147634,
+              "step": 8383604.574291474
+            }
+          ],
+          "Bc_T": 0.36066712835920034,
+          "closure_abs_M": 0.026926999999999923,
+          "remanence_signed": [
+            0.821036,
+            -0.702675
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.961461473333742,
+          "area_V0_normalized_T": 0.8557452233722773,
+          "crossings_down": [
+            {
+              "B_T": -0.3146626863186806,
+              "step": 13259456.761002814
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.32412092143730054,
+              "step": 18275342.72510471
+            }
+          ],
+          "Bc_T": 0.3193918038779906,
+          "closure_abs_M": 0.0065189999999999415,
+          "remanence_signed": [
+            0.654199,
+            -0.731863
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.0278332635096779,
+          "area_V0_normalized_T": 0.9148191893969239,
+          "crossings_down": [
+            {
+              "B_T": -0.39501806172230575,
+              "step": 23396308.599172108
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.32278495760229337,
+              "step": 28273095.727062676
+            }
+          ],
+          "Bc_T": 0.35890150966229956,
+          "closure_abs_M": 0.020386000000000015,
+          "remanence_signed": [
+            0.729314,
+            -0.686637
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.06637179017593586,
+      "cycle_area_tolerance_T": 0.051391663175483895,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.09781524119295046,
+      "spin_norm_max_error": 4.108935414137704e-12,
+      "input_sha256": "de64f1b3ae88f3c341a2aac1f158b0821ff5e7ffcd778ce4d63d4094caec4eb6",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:17.098578+00:00",
+      "area_change_relative_V0_percent": -10.734344880647928
+    },
+    {
+      "case": {
+        "case_id": "W1_VR11_angle045_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR11",
+        "angle_deg": 45,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR11",
+        "execution_order": 17,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 1.0322840769567292,
+          "area_V0_normalized_T": 0.9187806194209777,
+          "crossings_down": [
+            {
+              "B_T": -0.3432343779320047,
+              "step": 3307612.5049694995
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.36365486938916247,
+              "step": 8342356.432404714
+            },
+            {
+              "B_T": 0.3647466512711615,
+              "step": 8344221.6261045495
+            },
+            {
+              "B_T": 0.3668014357864291,
+              "step": 8347735.787669109
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.025515999999999983,
+          "remanence_signed": [
+            0.805172,
+            -0.693367
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 1.042582423056014,
+          "area_V0_normalized_T": 0.9279466242246235,
+          "crossings_down": [
+            {
+              "B_T": -0.352927718550566,
+              "step": 13324069.249235656
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.36633114704410247,
+              "step": 18346931.75863716
+            }
+          ],
+          "Bc_T": 0.3596294327973342,
+          "closure_abs_M": 0.00903200000000004,
+          "remanence_signed": [
+            0.683699,
+            -0.615149
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 1.0190175570167044,
+          "area_V0_normalized_T": 0.9069728024836177,
+          "crossings_down": [
+            {
+              "B_T": -0.36754230683613465,
+              "step": 23349003.94330963
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.33129991427004657,
+              "step": 28287436.617656063
+            }
+          ],
+          "Bc_T": 0.3494211105530906,
+          "closure_abs_M": 0.007626000000000022,
+          "remanence_signed": [
+            0.77638,
+            -0.65796
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.023564866039309518,
+      "cycle_area_tolerance_T": 0.052129121152800696,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.7793942347388066,
+      "spin_norm_max_error": 4.39825953435502e-12,
+      "input_sha256": "e65ef0a38f2d60d9aa129ad94da25777049efe34829294404f7a7bfe1bf2eda2",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:26.946780+00:00",
+      "area_change_relative_V0_percent": -11.499974719040285
+    },
+    {
+      "case": {
+        "case_id": "W1_V0_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "V0",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 0,
+        "morphology": "V0",
+        "reference_sites": 3456,
+        "vacancies": 0,
+        "delete_Fe": 0,
+        "delete_Co": 0,
+        "actual_vacancy_percent": 0.0,
+        "remaining_atoms": 3456,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_V0",
+        "execution_order": 18,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.1486171226388039,
+          "area_V0_normalized_T": 0.1486171226388039,
+          "crossings_down": [
+            {
+              "B_T": -0.0023289207240766345,
+              "step": 2753706.5997009114
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.04402296945649373,
+              "step": 7679912.586495947
+            },
+            {
+              "B_T": -0.008575900910591506,
+              "step": 7736350.865970728
+            },
+            {
+              "B_T": -0.007813509803074586,
+              "step": 7737564.284890857
+            },
+            {
+              "B_T": -0.006551290498487438,
+              "step": 7739573.2194323065
+            },
+            {
+              "B_T": -0.005731313327140214,
+              "step": 7740878.285330033
+            },
+            {
+              "B_T": -0.0031277344793877553,
+              "step": 7745022.051694379
+            },
+            {
+              "B_T": 0.01153271577986379,
+              "step": 7768355.269425217
+            },
+            {
+              "B_T": 0.012031522548691323,
+              "step": 7769149.192213772
+            },
+            {
+              "B_T": 0.03828579063935927,
+              "step": 7810948.694869958
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.006732999999999989,
+          "remanence_signed": [
+            0.0138985,
+            -0.0343005
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.23837134738643595,
+          "area_V0_normalized_T": 0.23837134738643595,
+          "crossings_down": [
+            {
+              "B_T": -0.020055858576062274,
+              "step": 12781922.092607548
+            },
+            {
+              "B_T": -0.02013386884929187,
+              "step": 12782046.273239879
+            },
+            {
+              "B_T": -0.023063547895909805,
+              "step": 12786710.041222397
+            },
+            {
+              "B_T": -0.026919849942456886,
+              "step": 12792849.466553824
+            },
+            {
+              "B_T": -0.029408804506385704,
+              "step": 12796812.29821109
+            },
+            {
+              "B_T": -0.03060324857277517,
+              "step": 12798714.249319706
+            },
+            {
+              "B_T": -0.0317341613493362,
+              "step": 12800514.906607224
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.010095554955662178,
+              "step": 17733932.110527355
+            },
+            {
+              "B_T": -0.007533692190928442,
+              "step": 17738009.641586937
+            },
+            {
+              "B_T": -0.0067342774613723755,
+              "step": 17739281.982681524
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0026119999999999477,
+          "remanence_signed": [
+            0.0604454,
+            0.0229517
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.14073464115126755,
+          "area_V0_normalized_T": 0.14073464115126755,
+          "crossings_down": [
+            {
+              "B_T": 0.01688468343800999,
+              "step": 22723125.941677794
+            },
+            {
+              "B_T": 0.008032221149522819,
+              "step": 22737216.18470552
+            },
+            {
+              "B_T": 0.00728299970829869,
+              "step": 22738408.642832566
+            },
+            {
+              "B_T": 0.006486436403822062,
+              "step": 22739676.439331185
+            },
+            {
+              "B_T": -0.020298909242986395,
+              "step": 22782308.992745917
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.0007808287805939185,
+              "step": 27748757.272894163
+            },
+            {
+              "B_T": 0.012161529057674526,
+              "step": 27769356.143039916
+            },
+            {
+              "B_T": 0.013969858699215664,
+              "step": 27772234.413720496
+            },
+            {
+              "B_T": 0.025148031658635515,
+              "step": 27790028.549050525
+            },
+            {
+              "B_T": 0.02682195286241661,
+              "step": 27792693.604302526
+            },
+            {
+              "B_T": 0.02740855560987428,
+              "step": 27793627.536395278
+            },
+            {
+              "B_T": 0.037194009901110485,
+              "step": 27809209.762543574
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.009206999999999965,
+          "remanence_signed": [
+            0.0318729,
+            0.00294158
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.0976367062351684,
+      "cycle_area_tolerance_T": 0.011918567369321799,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 1.0,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.05760072402260252,
+      "spin_norm_max_error": 4.46576109425223e-12,
+      "input_sha256": "343c600ff8a1f1be1a0db5836292c97e2048066236f558e9b89d0e346c8b49d4",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:37.242187+00:00",
+      "area_change_relative_V0_percent": 0.0
+    },
+    {
+      "case": {
+        "case_id": "W1_VC02_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC02",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC02",
+        "execution_order": 19,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.12893606972933713,
+          "area_V0_normalized_T": 0.1263245173910693,
+          "crossings_down": [
+            {
+              "B_T": -0.006418235353210888,
+              "step": 2760215.0138517786
+            },
+            {
+              "B_T": -0.007806312209573822,
+              "step": 2762424.259445446
+            },
+            {
+              "B_T": -0.012650663803496442,
+              "step": 2770134.7506024134
+            },
+            {
+              "B_T": -0.017540145740004454,
+              "step": 2777917.4558102586
+            },
+            {
+              "B_T": -0.01761416280301888,
+              "step": 2778035.279851988
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.05551866484096685,
+              "step": 7661593.870809873
+            },
+            {
+              "B_T": -0.05449648921664104,
+              "step": 7663223.160317754
+            },
+            {
+              "B_T": 0.01860136758765101,
+              "step": 7779606.761521253
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0028850000000000264,
+          "remanence_signed": [
+            0.0698013,
+            -0.0752011
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.13556545856645252,
+          "area_V0_normalized_T": 0.13281963041261813,
+          "crossings_down": [
+            {
+              "B_T": 0.047673366056802224,
+              "step": 12674096.771738684
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.02699811523516404,
+              "step": 17792974.07297431
+            },
+            {
+              "B_T": 0.02706308559497634,
+              "step": 17793077.51249001
+            },
+            {
+              "B_T": 0.03187546574872211,
+              "step": 17800739.913612615
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.002842000000000011,
+          "remanence_signed": [
+            -0.141369,
+            -0.0590491
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.1583669130877332,
+          "area_V0_normalized_T": 0.15515924991755342,
+          "crossings_down": [
+            {
+              "B_T": 0.010951424591969825,
+              "step": 22732569.911520023
+            },
+            {
+              "B_T": -0.00248022015499844,
+              "step": 22753947.399660997
+            },
+            {
+              "B_T": -0.004799965600114809,
+              "step": 22757639.406662498
+            },
+            {
+              "B_T": -0.005333099930560074,
+              "step": 22758487.927823145
+            },
+            {
+              "B_T": -0.00626700533423216,
+              "step": 22759974.320124514
+            },
+            {
+              "B_T": -0.008502884098033191,
+              "step": 22763532.92073537
+            },
+            {
+              "B_T": -0.009334803678173456,
+              "step": 22764857.01456043
+            },
+            {
+              "B_T": -0.011025123252244648,
+              "step": 22767547.38700023
+            },
+            {
+              "B_T": -0.011729038888635095,
+              "step": 22768667.736572713
+            },
+            {
+              "B_T": -0.01712324613480782,
+              "step": 22777253.814286545
+            },
+            {
+              "B_T": -0.022759503893736575,
+              "step": 22786226.048859816
+            },
+            {
+              "B_T": -0.024975055458646325,
+              "step": 22789753.153094485
+            },
+            {
+              "B_T": -0.026140045296788362,
+              "step": 22791607.93710681
+            },
+            {
+              "B_T": -0.028207164874406335,
+              "step": 22794899.004735563
+            },
+            {
+              "B_T": -0.03291981497388232,
+              "step": 22802402.95425049
+            },
+            {
+              "B_T": -0.038104854495950705,
+              "step": 22810660.488206357
+            },
+            {
+              "B_T": -0.07204055494747723,
+              "step": 22864755.473029323
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.05944360696894331,
+              "step": 27844663.27641732
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.002846000000000015,
+          "remanence_signed": [
+            -0.0332174,
+            -0.065305
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.022801454521280684,
+      "cycle_area_tolerance_T": 0.007918345654386661,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.08399840037096375,
+      "spin_norm_max_error": 4.142464149481384e-12,
+      "input_sha256": "718fb3379cbb0eb52fd5d1851c8e7d072e1e548454f2c36058f5bd6cc34fdd72",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:47.417794+00:00",
+      "area_change_relative_V0_percent": 10.249508328785728
+    },
+    {
+      "case": {
+        "case_id": "W1_VR02_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR02",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 2,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 70,
+        "delete_Fe": 35,
+        "delete_Co": 35,
+        "actual_vacancy_percent": 2.025462962962963,
+        "remaining_atoms": 3386,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR02",
+        "execution_order": 20,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.17381748557761778,
+          "area_V0_normalized_T": 0.17029687678408964,
+          "crossings_down": [
+            {
+              "B_T": -0.0016118220078563347,
+              "step": 2752565.2973975525
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.043441675298015944,
+              "step": 7819161.343473022
+            },
+            {
+              "B_T": 0.047851801784371026,
+              "step": 7826187.542677456
+            },
+            {
+              "B_T": 0.05753692459334272,
+              "step": 7841623.504851495
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.00019900000000006024,
+          "remanence_signed": [
+            0.0212687,
+            -0.0964204
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.1261272716068077,
+          "area_V0_normalized_T": 0.1235726104342161,
+          "crossings_down": [
+            {
+              "B_T": -0.01836330618472448,
+              "step": 12779227.803541427
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.016072030239553125,
+              "step": 17724419.496674273
+            },
+            {
+              "B_T": -0.010852358855342527,
+              "step": 17732727.584186945
+            },
+            {
+              "B_T": -0.008280989244962594,
+              "step": 17736820.246307556
+            },
+            {
+              "B_T": -0.006689028779701584,
+              "step": 17739353.99917286
+            },
+            {
+              "B_T": -0.0058728117849952115,
+              "step": 17740653.076897986
+            },
+            {
+              "B_T": -0.00423634988595688,
+              "step": 17743257.623685453
+            },
+            {
+              "B_T": -0.0035366900932278047,
+              "step": 17744371.170133807
+            },
+            {
+              "B_T": -0.002285275949735665,
+              "step": 17746362.86295242
+            },
+            {
+              "B_T": 0.0255393629982635,
+              "step": 17790651.588916197
+            },
+            {
+              "B_T": 0.026094367315835823,
+              "step": 17791535.213048615
+            },
+            {
+              "B_T": 0.027721091531358048,
+              "step": 17794125.125826076
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0005950000000000122,
+          "remanence_signed": [
+            0.0947433,
+            -0.0189753
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.07469270850367693,
+          "area_V0_normalized_T": 0.07317983535690106,
+          "crossings_down": [
+            {
+              "B_T": -0.0003600768965106152,
+              "step": 22750573.08066379
+            },
+            {
+              "B_T": -0.002446113299323653,
+              "step": 22753893.117041197
+            },
+            {
+              "B_T": -0.004481204477846983,
+              "step": 22757132.075691693
+            },
+            {
+              "B_T": -0.007187818954675547,
+              "step": 22761439.867825363
+            },
+            {
+              "B_T": -0.007903209542463076,
+              "step": 22762578.480888847
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.04219574653935782,
+              "step": 27682823.436541323
+            },
+            {
+              "B_T": -0.04184852604135667,
+              "step": 27683376.51156203
+            },
+            {
+              "B_T": -0.041396217884780866,
+              "step": 27684096.99237728
+            },
+            {
+              "B_T": -0.03948035982536019,
+              "step": 27687148.678201083
+            },
+            {
+              "B_T": -0.03754432890263516,
+              "step": 27690232.315810423
+            },
+            {
+              "B_T": -0.03644616642216635,
+              "step": 27691981.260675002
+            },
+            {
+              "B_T": -0.03641640341087981,
+              "step": 27692028.661552988
+            },
+            {
+              "B_T": -0.035128945847487374,
+              "step": 27694079.067121834
+            },
+            {
+              "B_T": -0.017985950045750137,
+              "step": 27721372.89072628
+            },
+            {
+              "B_T": -0.015927999172527407,
+              "step": 27724648.735997885
+            },
+            {
+              "B_T": -0.014204644488634795,
+              "step": 27727391.84258415
+            },
+            {
+              "B_T": 0.07380417336944295,
+              "step": 27867569.858553212
+            },
+            {
+              "B_T": 0.0759346910208209,
+              "step": 27870970.296920706
+            },
+            {
+              "B_T": 0.07597512782571664,
+              "step": 27871034.84090298
+            },
+            {
+              "B_T": 0.08275842071458388,
+              "step": 27881864.932472985
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0003290000000000237,
+          "remanence_signed": [
+            0.00527954,
+            0.0195783
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.05143456310313077,
+      "cycle_area_tolerance_T": 0.006306363580340386,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9797453703703703,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.11462126292004654,
+      "spin_norm_max_error": 4.7200021668913905e-12,
+      "input_sha256": "3fc2f0cb2bdc7bfd33e3a5378bce9b962bc244f62d0cb06d102ec663bf8c469f",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:48:57.731285+00:00",
+      "area_change_relative_V0_percent": -48.00154762305871
+    },
+    {
+      "case": {
+        "case_id": "W1_VC05_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC05",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC05",
+        "execution_order": 21,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.12661513691279092,
+          "area_V0_normalized_T": 0.12031368912662192,
+          "crossings_down": [
+            {
+              "B_T": 0.0013027435030677362,
+              "step": 2747926.6229996854
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.02029094415914386,
+              "step": 7782296.31352936
+            },
+            {
+              "B_T": 0.023806671140924617,
+              "step": 7787893.123930783
+            },
+            {
+              "B_T": 0.024914786645835147,
+              "step": 7789657.19892666
+            },
+            {
+              "B_T": 0.025459471474820642,
+              "step": 7790524.393368605
+            },
+            {
+              "B_T": 0.02839878110716955,
+              "step": 7795204.110043264
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 2.999999999997449e-05,
+          "remanence_signed": [
+            -0.0133652,
+            -0.150256
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.13411831615850067,
+          "area_V0_normalized_T": 0.1274434462570938,
+          "crossings_down": [
+            {
+              "B_T": -0.00898538155433014,
+              "step": 12764300.866724491
+            },
+            {
+              "B_T": -0.01052631005880761,
+              "step": 12766753.47773167
+            },
+            {
+              "B_T": -0.011846061729209172,
+              "step": 12768853.989701113
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.009464449039873311,
+              "step": 17734936.636042606
+            },
+            {
+              "B_T": -0.008606172915886695,
+              "step": 17736302.685156953
+            },
+            {
+              "B_T": -0.007992889667559594,
+              "step": 17737278.784549482
+            },
+            {
+              "B_T": -0.006809995749248053,
+              "step": 17739161.47164736
+            },
+            {
+              "B_T": 0.001160268827471163,
+              "step": 17751846.62136209
+            },
+            {
+              "B_T": 0.002409877945341298,
+              "step": 17753835.446819045
+            },
+            {
+              "B_T": 0.004093508379435499,
+              "step": 17756515.03752775
+            },
+            {
+              "B_T": 0.004811124268639524,
+              "step": 17757657.166476164
+            },
+            {
+              "B_T": 0.005054445552141343,
+              "step": 17758044.429584347
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0017139999999999933,
+          "remanence_signed": [
+            0.0764566,
+            -0.0155807
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.21238194077046002,
+          "area_V0_normalized_T": 0.20181200621822648,
+          "crossings_down": [
+            {
+              "B_T": 7.017183324670487e-05,
+              "step": 22749888.317964397
+            },
+            {
+              "B_T": -0.003655144196645753,
+              "step": 22755817.357986737
+            },
+            {
+              "B_T": -0.009019952332913835,
+              "step": 22764355.890325986
+            },
+            {
+              "B_T": -0.009624971874761015,
+              "step": 22765318.86778525
+            },
+            {
+              "B_T": -0.025580102559693712,
+              "step": 22790716.450501025
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.04827042267099029,
+              "step": 27826854.561298583
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0015089999999999826,
+          "remanence_signed": [
+            -0.00022648,
+            -0.141026
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.07826362461195935,
+      "cycle_area_tolerance_T": 0.010619097038523002,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.20237927947052078,
+      "spin_norm_max_error": 4.259703700881801e-12,
+      "input_sha256": "4522ada1f1840beaa7e74655a9b46a49bd6d16bca278acc1f1340fa615454837",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-21T15:15:42.623962+00:00",
+      "area_change_relative_V0_percent": 43.3989560546862
+    },
+    {
+      "case": {
+        "case_id": "W1_VR05_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR05",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 5,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 172,
+        "delete_Fe": 86,
+        "delete_Co": 86,
+        "actual_vacancy_percent": 4.976851851851852,
+        "remaining_atoms": 3284,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR05",
+        "execution_order": 22,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.1418317736617566,
+          "area_V0_normalized_T": 0.13477301640775713,
+          "crossings_down": [
+            {
+              "B_T": -0.02567897176294894,
+              "step": 2790873.860472773
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.013289609453237657,
+              "step": 7728848.30582009
+            },
+            {
+              "B_T": -0.012607305064141091,
+              "step": 7729934.259009803
+            },
+            {
+              "B_T": -0.007636428913506766,
+              "step": 7737846.126192095
+            },
+            {
+              "B_T": -0.007450853056040514,
+              "step": 7738141.488053413
+            },
+            {
+              "B_T": 0.000401875293345168,
+              "step": 7750639.604934676
+            },
+            {
+              "B_T": 0.005167629760837477,
+              "step": 7758224.570293068
+            },
+            {
+              "B_T": 0.0072471069042310925,
+              "step": 7761534.230310729
+            },
+            {
+              "B_T": 0.033004669463017715,
+              "step": 7802538.094382891
+            },
+            {
+              "B_T": 0.07228332806376309,
+              "step": 7865142.879131445
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.006000999999999923,
+          "remanence_signed": [
+            0.0768745,
+            -0.00755289
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.1864658673568652,
+          "area_V0_normalized_T": 0.17718573738424345,
+          "crossings_down": [
+            {
+              "B_T": -0.06316299770188952,
+              "step": 12850594.000481406
+            },
+            {
+              "B_T": -0.06372555595747895,
+              "step": 12851491.157826921
+            },
+            {
+              "B_T": -0.06414172161752639,
+              "step": 12852154.898911525
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.08348128626533588,
+              "step": 17616980.536231697
+            },
+            {
+              "B_T": -0.0834499073785295,
+              "step": 17617030.654242884
+            },
+            {
+              "B_T": -0.08191728357402953,
+              "step": 17619478.307930328
+            },
+            {
+              "B_T": -0.08094045731432165,
+              "step": 17621038.22878122
+            },
+            {
+              "B_T": -0.08018141377552157,
+              "step": 17622250.177589778
+            },
+            {
+              "B_T": -0.02108495521648255,
+              "step": 17716439.740183886
+            },
+            {
+              "B_T": 0.05784940356344356,
+              "step": 17842121.6380734
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.002042999999999906,
+          "remanence_signed": [
+            0.0526948,
+            -0.12887
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.23914871560558992,
+          "area_V0_normalized_T": 0.2272466383242932,
+          "crossings_down": [
+            {
+              "B_T": 0.002030211124043659,
+              "step": 22746768.810281314
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.03655187777417829,
+              "step": 27691812.9036882
+            }
+          ],
+          "Bc_T": 0.019291044449110974,
+          "closure_abs_M": 0.0009799999999999809,
+          "remanence_signed": [
+            -0.0212378,
+            0.0949978
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.05268284824872471,
+      "cycle_area_tolerance_T": 0.011957435780279496,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9502314814814815,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.21157433464888423,
+      "spin_norm_max_error": 4.21729318134112e-12,
+      "input_sha256": "2f5f5e79f508c5f165735d468464b9186ef89ea329d14b85428d6e1afbe68def",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:49:07.905708+00:00",
+      "area_change_relative_V0_percent": 61.47171475716409
+    },
+    {
+      "case": {
+        "case_id": "W1_VC08_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC08",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC08",
+        "execution_order": 23,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.1170328253136127,
+          "area_V0_normalized_T": 0.10768645384759501,
+          "crossings_down": [
+            {
+              "B_T": -0.01652099017677847,
+              "step": 2776295.1133027356
+            },
+            {
+              "B_T": -0.018827810724331658,
+              "step": 2779967.2249670993
+            },
+            {
+              "B_T": -0.019385557877161664,
+              "step": 2780855.074621397
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.031303058980132796,
+              "step": 7700171.534819085
+            },
+            {
+              "B_T": -0.03063615068626274,
+              "step": 7701233.358779836
+            },
+            {
+              "B_T": -0.02960000004130185,
+              "step": 7702883.280189009
+            },
+            {
+              "B_T": -0.021948726506072633,
+              "step": 7715064.746090301
+            },
+            {
+              "B_T": -0.01607193904451326,
+              "step": 7724419.64181997
+            },
+            {
+              "B_T": -0.015169797257332855,
+              "step": 7725855.623595458
+            },
+            {
+              "B_T": -0.014960791656633561,
+              "step": 7726188.29912998
+            },
+            {
+              "B_T": -0.013952597180642628,
+              "step": 7727793.064023173
+            },
+            {
+              "B_T": -0.010138209591075972,
+              "step": 7733864.221564419
+            },
+            {
+              "B_T": -0.004543755413913594,
+              "step": 7742768.370049953
+            },
+            {
+              "B_T": -0.0036990046476769634,
+              "step": 7744112.834989612
+            },
+            {
+              "B_T": -0.0003285588278043327,
+              "step": 7749477.0819428945
+            },
+            {
+              "B_T": 0.0024334910091194824,
+              "step": 7753873.028089381
+            },
+            {
+              "B_T": 0.0025449785036356855,
+              "step": 7754050.465532906
+            },
+            {
+              "B_T": 0.006125202768001052,
+              "step": 7759748.627674679
+            },
+            {
+              "B_T": 0.007242784565427632,
+              "step": 7761527.350891975
+            },
+            {
+              "B_T": 0.017277318066816743,
+              "step": 7777499.07364982
+            },
+            {
+              "B_T": 0.01777489750109418,
+              "step": 7778291.145337622
+            },
+            {
+              "B_T": 0.01991627479821723,
+              "step": 7781699.89620856
+            },
+            {
+              "B_T": 0.02042434548305077,
+              "step": 7782508.668390721
+            },
+            {
+              "B_T": 0.02441834959086807,
+              "step": 7788866.84111886
+            },
+            {
+              "B_T": 0.09108310080665892,
+              "step": 7895164.457098704
+            },
+            {
+              "B_T": 0.09532901479211861,
+              "step": 7901951.582401468
+            },
+            {
+              "B_T": 0.10725442092107706,
+              "step": 7921029.473473723
+            },
+            {
+              "B_T": 0.11027745987376299,
+              "step": 7925869.535798021
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.003114000000000061,
+          "remanence_signed": [
+            0.02437,
+            -0.00408205
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.2685157074070972,
+          "area_V0_normalized_T": 0.24707174466278037,
+          "crossings_down": [
+            {
+              "B_T": 0.05788308410961083,
+              "step": 12657824.67063668
+            },
+            {
+              "B_T": 0.05692885305261345,
+              "step": 12659345.842415728
+            },
+            {
+              "B_T": 0.05596087803777487,
+              "step": 12660888.92389961
+            },
+            {
+              "B_T": 0.05263165124951763,
+              "step": 12666195.456176067
+            },
+            {
+              "B_T": 0.050977827511501775,
+              "step": 12668831.03185418
+            },
+            {
+              "B_T": 0.04916094308692083,
+              "step": 12671726.349447226
+            },
+            {
+              "B_T": 0.03560684630797022,
+              "step": 12693317.970524017
+            },
+            {
+              "B_T": 0.022787432158646984,
+              "step": 12713729.493539244
+            },
+            {
+              "B_T": -0.06666825839512039,
+              "step": 12856184.65208984
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.014961288877695014,
+              "step": 17773812.492245257
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.003290000000000015,
+          "remanence_signed": [
+            0.0736261,
+            -0.153096
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.18840312474811305,
+          "area_V0_normalized_T": 0.17335704186892345,
+          "crossings_down": [
+            {
+              "B_T": 0.01416856300106545,
+              "step": 22727449.278890375
+            },
+            {
+              "B_T": 0.004541685650273361,
+              "step": 22742771.664225824
+            },
+            {
+              "B_T": 0.0041320981043653105,
+              "step": 22743423.54516112
+            },
+            {
+              "B_T": 0.003240459473813664,
+              "step": 22744842.64220876
+            },
+            {
+              "B_T": 0.0030896519543910945,
+              "step": 22745082.661773633
+            },
+            {
+              "B_T": 0.001952198819608693,
+              "step": 22746892.970429704
+            },
+            {
+              "B_T": -0.0329908303088095,
+              "step": 22802516.054003518
+            },
+            {
+              "B_T": -0.052004423536348356,
+              "step": 22832804.97774717
+            },
+            {
+              "B_T": -0.05232529417754275,
+              "step": 22833316.32538254
+            },
+            {
+              "B_T": -0.05306800599231509,
+              "step": 22834500.00955103
+            },
+            {
+              "B_T": -0.05362799952605869,
+              "step": 22835392.571766112
+            },
+            {
+              "B_T": -0.05503399765621743,
+              "step": 22837633.56336662
+            },
+            {
+              "B_T": -0.056238093001565695,
+              "step": 22839552.993785374
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.023415461032491775,
+              "step": 27787270.277077682
+            },
+            {
+              "B_T": 0.02505771799016943,
+              "step": 27789884.76037282
+            },
+            {
+              "B_T": 0.03361464361465496,
+              "step": 27803509.464354545
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.001727000000000034,
+          "remanence_signed": [
+            0.0134531,
+            -0.0547795
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.08011258265898413,
+      "cycle_area_tolerance_T": 0.01342578537035486,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.15678829202566336,
+      "spin_norm_max_error": 4.875211345733987e-12,
+      "input_sha256": "094ef73b7f4039b573ec00e361297b63e012af9ed4c92d2061ea7054e0c8f397",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:49:17.473497+00:00",
+      "area_change_relative_V0_percent": 23.180078799925298
+    },
+    {
+      "case": {
+        "case_id": "W1_VR08_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR08",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 8,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 276,
+        "delete_Fe": 138,
+        "delete_Co": 138,
+        "actual_vacancy_percent": 7.986111111111111,
+        "remaining_atoms": 3180,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR08",
+        "execution_order": 24,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.12272284075718887,
+          "area_V0_normalized_T": 0.11292205833560781,
+          "crossings_down": [
+            {
+              "B_T": -0.008130508307787459,
+              "step": 2762940.248778907
+            },
+            {
+              "B_T": -0.008988237043061576,
+              "step": 2764305.4115823293
+            },
+            {
+              "B_T": -0.0098302425541619,
+              "step": 2765645.596654509
+            },
+            {
+              "B_T": -0.02129661190577025,
+              "step": 2783897.185459679
+            },
+            {
+              "B_T": -0.030296415444172296,
+              "step": 2798225.6615353064
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.026652603233374116,
+              "step": 7792423.982221579
+            },
+            {
+              "B_T": 0.02856229349905753,
+              "step": 7795464.480094041
+            },
+            {
+              "B_T": 0.039243122387127606,
+              "step": 7812473.434831359
+            },
+            {
+              "B_T": 0.05521995983224211,
+              "step": 7837929.964667265
+            },
+            {
+              "B_T": 0.05535127410901747,
+              "step": 7838139.286001941
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.002898999999999985,
+          "remanence_signed": [
+            0.040516,
+            -0.12582
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.15555524153722788,
+          "area_V0_normalized_T": 0.14313242710890758,
+          "crossings_down": [
+            {
+              "B_T": 0.013600509866470186,
+              "step": 12728353.477850597
+            },
+            {
+              "B_T": 0.01249200893277824,
+              "step": 12730117.782660333
+            },
+            {
+              "B_T": 0.011647208925672838,
+              "step": 12731462.50369939
+            },
+            {
+              "B_T": 0.00966354968966969,
+              "step": 12734619.727995304
+            },
+            {
+              "B_T": 0.005503077394357913,
+              "step": 12741241.54096806
+            },
+            {
+              "B_T": -0.05051290506779399,
+              "step": 12830428.055884931
+            },
+            {
+              "B_T": -0.052158239830965514,
+              "step": 12833050.10331628
+            },
+            {
+              "B_T": -0.05435847249252992,
+              "step": 12836556.857654653
+            },
+            {
+              "B_T": -0.055103450203562665,
+              "step": 12837744.262358245
+            },
+            {
+              "B_T": -0.05786727723532443,
+              "step": 12842150.131094093
+            },
+            {
+              "B_T": -0.06613033453499306,
+              "step": 12855326.582445355
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.030488662883427522,
+              "step": 17798531.788030937
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.00041400000000002546,
+          "remanence_signed": [
+            -0.00561872,
+            -0.0654459
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.14203424667898334,
+          "area_V0_normalized_T": 0.1306912339233701,
+          "crossings_down": [
+            {
+              "B_T": 0.016481103187420312,
+              "step": 22723768.38079048
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.034273742176277176,
+              "step": 27695440.926618446
+            },
+            {
+              "B_T": -0.03229564971676991,
+              "step": 27698591.003635716
+            },
+            {
+              "B_T": 0.05429789308203976,
+              "step": 27836460.30137399
+            },
+            {
+              "B_T": 0.05569936581439394,
+              "step": 27838694.190681323
+            },
+            {
+              "B_T": 0.05624135320003208,
+              "step": 27839558.190977257
+            },
+            {
+              "B_T": 0.05695693565264014,
+              "step": 27840698.925000224
+            },
+            {
+              "B_T": 0.06009246586079654,
+              "step": 27845697.80908928
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0009170000000000567,
+          "remanence_signed": [
+            -0.0596018,
+            -0.0988266
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.01352099485824454,
+      "cycle_area_tolerance_T": 0.0077777620768613945,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.9201388888888888,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 1.9773505620220744,
+      "spin_norm_max_error": 4.75042227776612e-12,
+      "input_sha256": "b5d56718270c8ccc9455632920de4eb163652015cd0ede6861a7a329c5b83f8c",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:49:27.132229+00:00",
+      "area_change_relative_V0_percent": -7.136414422020221
+    },
+    {
+      "case": {
+        "case_id": "W1_VC11_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VC11",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": null,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VC",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VC11",
+        "execution_order": 25,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.16594453715331947,
+          "area_V0_normalized_T": 0.14769832068391514,
+          "crossings_down": [
+            {
+              "B_T": -0.02853647294436034,
+              "step": 2795423.3645610833
+            },
+            {
+              "B_T": -0.029319283432718755,
+              "step": 2796669.7714260765
+            },
+            {
+              "B_T": -0.030310944200975565,
+              "step": 2798248.796498369
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.07228870430116248,
+              "step": 7865151.459146445
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0010139999999999594,
+          "remanence_signed": [
+            0.150875,
+            -0.0916564
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.12530281021372147,
+          "area_V0_normalized_T": 0.11152530214624053,
+          "crossings_down": [
+            {
+              "B_T": 0.01457726371129517,
+              "step": 12726798.72081602
+            },
+            {
+              "B_T": 0.014299478722196385,
+              "step": 12727240.880735122
+            },
+            {
+              "B_T": 0.009916251156049882,
+              "step": 12734217.503651274
+            },
+            {
+              "B_T": 0.008825319722840399,
+              "step": 12735953.891160388
+            },
+            {
+              "B_T": 0.008739836004352509,
+              "step": 12736089.947470393
+            },
+            {
+              "B_T": 0.008006781094299883,
+              "step": 12737256.675005093
+            },
+            {
+              "B_T": 0.007174743470577757,
+              "step": 12738580.943067677
+            },
+            {
+              "B_T": 0.006481111638939261,
+              "step": 12739684.914072767
+            },
+            {
+              "B_T": 0.004524552180405006,
+              "step": 12742798.933360277
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.022340508910157358,
+              "step": 17785559.001608275
+            },
+            {
+              "B_T": 0.023706274451690115,
+              "step": 17787733.282043766
+            },
+            {
+              "B_T": 0.02512376480621082,
+              "step": 17789989.913717896
+            },
+            {
+              "B_T": 0.02832043481924886,
+              "step": 17795079.35480772
+            },
+            {
+              "B_T": 0.030151954364610017,
+              "step": 17797995.627969123
+            },
+            {
+              "B_T": 0.030158816021216027,
+              "step": 17798006.55417391
+            },
+            {
+              "B_T": 0.03484175017334061,
+              "step": 17805463.6149257
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.004017999999999966,
+          "remanence_signed": [
+            -0.0315088,
+            -0.178685
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.12843641121584426,
+          "area_V0_normalized_T": 0.11431435211225027,
+          "crossings_down": [
+            {
+              "B_T": -0.02372139373574617,
+              "step": 22787757.353503816
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.00032318749593728815,
+              "step": 27749485.63069029
+            },
+            {
+              "B_T": 0.014421116788684707,
+              "step": 27772952.7487881
+            },
+            {
+              "B_T": 0.014458076433059153,
+              "step": 27773011.581144452
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0019520000000000648,
+          "remanence_signed": [
+            0.0769274,
+            0.00709538
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.003133601002122788,
+      "cycle_area_tolerance_T": 0.006421820560792213,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.10501336589815924,
+      "spin_norm_max_error": 4.335865000371086e-12,
+      "input_sha256": "d1b8dd0013370ee0fb49d321b5a4df659a2894e08faad42d011d03ba4ffc177f",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:49:36.671798+00:00",
+      "area_change_relative_V0_percent": -18.773124244953753
+    },
+    {
+      "case": {
+        "case_id": "W1_VR11_angle090_500MHz_seed00",
+        "state": "PLANNED",
+        "config_id": "VR11",
+        "angle_deg": 90,
+        "easy_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "field_unit_vector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "frequency_MHz": 500,
+        "thermal_replica_index": 0,
+        "thermal_rng_seed": 913731,
+        "disorder_rng_seed": 2026111301,
+        "nominal_vacancy_percent": 11,
+        "morphology": "VR",
+        "reference_sites": 3456,
+        "vacancies": 380,
+        "delete_Fe": 190,
+        "delete_Co": 190,
+        "actual_vacancy_percent": 10.99537037037037,
+        "remaining_atoms": 3076,
+        "deletion_list": null,
+        "deletion_list_reused_across_angles": true,
+        "geometry_status": "TO_GENERATE_AND_VALIDATE",
+        "exchange_model_status": "TO_FREEZE_AFTER_PREFLIGHT",
+        "geometry": "W1_VR11",
+        "execution_order": 26,
+        "full_sweep_steps": 30000000,
+        "preparation_steps": 250000,
+        "ranks": 4,
+        "real_dump_interval_steps": 25000
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "area_retained_normalized_T": 0.1533562858460782,
+          "area_V0_normalized_T": 0.13649419423105802,
+          "crossings_down": [
+            {
+              "B_T": -0.054827785047786445,
+              "step": 2837304.885316842
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": 0.0033182905111451225,
+              "step": 7755281.2314162515
+            },
+            {
+              "B_T": 0.004627213813894093,
+              "step": 7757364.459922481
+            },
+            {
+              "B_T": 0.013261450092681936,
+              "step": 7771106.875843836
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.001755000000000062,
+          "remanence_signed": [
+            0.129293,
+            -0.0161539
+          ]
+        },
+        {
+          "cycle": 2,
+          "area_retained_normalized_T": 0.19368310514068854,
+          "area_V0_normalized_T": 0.172386930385636,
+          "crossings_down": [
+            {
+              "B_T": 0.09503165320056008,
+              "step": 12598523.815826442
+            },
+            {
+              "B_T": 0.09408209675020361,
+              "step": 12600041.891686326
+            },
+            {
+              "B_T": 0.09041507156124219,
+              "step": 12605903.193924816
+            },
+            {
+              "B_T": 0.0896080467321146,
+              "step": 12607192.798446605
+            },
+            {
+              "B_T": 0.029796620314113988,
+              "step": 12702570.190582622
+            },
+            {
+              "B_T": 0.027951363623393895,
+              "step": 12705508.257246627
+            },
+            {
+              "B_T": 0.023878809361819516,
+              "step": 12711992.025848743
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.022289918384827398,
+              "step": 17714521.543727387
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0019689999999999985,
+          "remanence_signed": [
+            -0.0470855,
+            0.0780635
+          ]
+        },
+        {
+          "cycle": 3,
+          "area_retained_normalized_T": 0.18116076472460585,
+          "area_V0_normalized_T": 0.16124146767734016,
+          "crossings_down": [
+            {
+              "B_T": -0.042814085912119694,
+              "step": 22818161.519694313
+            },
+            {
+              "B_T": -0.044807948667841095,
+              "step": 22821337.97780443
+            },
+            {
+              "B_T": -0.04536288068197159,
+              "step": 22822222.049835864
+            },
+            {
+              "B_T": -0.0694803771336651,
+              "step": 22860670.671878852
+            },
+            {
+              "B_T": -0.07003272904193836,
+              "step": 22861551.89700373
+            },
+            {
+              "B_T": -0.07200203085540711,
+              "step": 22864694.00168407
+            },
+            {
+              "B_T": -0.07240071360809107,
+              "step": 22865330.216418914
+            }
+          ],
+          "crossings_up": [
+            {
+              "B_T": -0.041590812754558774,
+              "step": 27683787.013771012
+            },
+            {
+              "B_T": -0.021766704096041745,
+              "step": 27715354.49841445
+            },
+            {
+              "B_T": -0.01700838226953519,
+              "step": 27722929.031726304
+            },
+            {
+              "B_T": -0.016843318416469633,
+              "step": 27723191.788576137
+            },
+            {
+              "B_T": -0.016249663083006412,
+              "step": 27724136.776885238
+            },
+            {
+              "B_T": -0.012730988119848227,
+              "step": 27729737.405507166
+            },
+            {
+              "B_T": -0.010274807515929836,
+              "step": 27733646.812802915
+            }
+          ],
+          "Bc_T": null,
+          "closure_abs_M": 0.0009629999999999361,
+          "remanence_signed": [
+            0.0867898,
+            0.0543913
+          ]
+        }
+      ],
+      "single_seed_cycle_diagnostic_passed": false,
+      "cycle2_3_area_difference_T": 0.012522340416082689,
+      "cycle_area_tolerance_T": 0.009684155257034428,
+      "independent_seed_convergence_claimed": false,
+      "normalization_V0_total_muB": 7744.5504,
+      "dilution": 0.8900462962962963,
+      "atom_positions_dynamic": true,
+      "spin_directions_dynamic": true,
+      "magnitudes_fixed": true,
+      "full_frames_verified": 1211,
+      "maximum_real_displacement_A": 0.7836638142692288,
+      "spin_norm_max_error": 4.268807529683727e-12,
+      "input_sha256": "046cf07e19f10508173b504602d34392667efafc740fd850acc482ee3773ce20",
+      "coarse_animation_frames": 401,
+      "dense_animation_frames": 201,
+      "no_interpolation": true,
+      "displacement_scale": 1,
+      "render_state": "EXPORTED_REAL_FRAMES_PYVISTA_RENDER_PENDING",
+      "finished_at": "2026-11-22T16:49:46.159715+00:00",
+      "area_change_relative_V0_percent": 14.571271407180419
+    }
+  ],
+  "all_same_platform": "m9",
+  "same_moving_model": true,
+  "normalization_V0_total_muB": 7744.5504,
+  "render_pending": true,
+  "old_frozen_baselines_excluded": true
+}

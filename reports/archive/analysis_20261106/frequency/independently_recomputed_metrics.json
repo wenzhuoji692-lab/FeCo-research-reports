@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "frequency_MHz": 500,
+      "completed": true,
+      "phase": 1.0,
+      "Bc_down_T": -0.7581446090952192,
+      "Bc_up_T": 0.8780144339678515,
+      "all_zero_crossings_T": [
+        [
+          -0.7581446090952192
+        ],
+        [
+          0.8780144339678515
+        ]
+      ],
+      "max_spin_length_error": 3.948619209381832e-12,
+      "Hc_mean_T": 0.8180795215315353,
+      "loop_area_normalized_T": 3.2213386685978898,
+      "closure_abs_M": 0.0019325292472588407
+    },
+    {
+      "frequency_MHz": 250,
+      "completed": true,
+      "phase": 1.0,
+      "Bc_down_T": -0.7413770736968535,
+      "Bc_up_T": 0.7043085128535927,
+      "all_zero_crossings_T": [
+        [
+          -0.7413770736968535
+        ],
+        [
+          0.7043085128535927
+        ]
+      ],
+      "max_spin_length_error": 4.9966697446279795e-12,
+      "Hc_mean_T": 0.722842793275223,
+      "loop_area_normalized_T": 2.854367000156232,
+      "closure_abs_M": 0.005131733553751405
+    },
+    {
+      "frequency_MHz": 125,
+      "completed": true,
+      "phase": 1.0,
+      "Bc_down_T": -0.6159751124400215,
+      "Bc_up_T": 0.565038890334873,
+      "all_zero_crossings_T": [
+        [
+          -0.6159751124400215
+        ],
+        [
+          0.565038890334873
+        ]
+      ],
+      "max_spin_length_error": 5.772049505026189e-12,
+      "Hc_mean_T": 0.5905070013874472,
+      "loop_area_normalized_T": 2.327484817630875,
+      "closure_abs_M": 0.0026612599879815013
+    },
+    {
+      "frequency_MHz": 62.5,
+      "completed": false,
+      "phase": 0.7840625,
+      "Bc_down_T": -0.6165426961811783,
+      "Bc_up_T": null,
+      "all_zero_crossings_T": [
+        [
+          -0.6165426961811783
+        ],
+        []
+      ],
+      "max_spin_length_error": 7.711387084441412e-12
+    }
+  ],
+  "frequency_converged": false
+}

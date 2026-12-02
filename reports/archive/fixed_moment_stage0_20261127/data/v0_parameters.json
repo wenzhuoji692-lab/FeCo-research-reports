@@ -1,0 +1,55 @@
+{
+  "frozen": {
+    "data": "next_stage_20261113/assets/geometries/W1_V0.data",
+    "data_sha256": "f0195bcda2fad0adde0cac7d2ce786622e24bdcf45f752b363b728e27587cff2",
+    "elapsed_seconds": 73071.75485134125,
+    "historical_ranks": 8,
+    "input": "next_stage_20261113/additional_20261115/baseline/W1/W1_V0_angle000_500MHz_seed00/in.lmp",
+    "input_sha256": "43af2d242e0ac210a806d68a8f9adf7eacf9272cbb48b5e0b0268cfd80a50f16",
+    "production_commands": [
+      "pair_style spin/exchange/table 7.8 /publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/frozen_CFR_table.dat",
+      "pair_coeff * * scale 2 offset yes",
+      "timestep 0.0002",
+      "fix aniso all precession/spin anisotropy 0.000035 0 0 1",
+      "fix field all precession/spin zeeman 1 0 0 1",
+      "fix integrate all nve/spin lattice frozen",
+      "fix bath all langevin/spin 10 0.5 913731 moments physical",
+      "variable b equal 1",
+      "fix sample all ave/time 1000 1 1000 v_b v_mp v_mxn v_myn v_mzn c_spin[4] c_maxerr file magnetic.dat",
+      "run 250000",
+      "fix field all precession/spin zeeman/cosine 1 2000 250000 0 0 1",
+      "variable b equal cos(2*PI*(step-250000)*0.0002/2000)",
+      "run 30000000"
+    ]
+  },
+  "moving": {
+    "data": "next_stage_20261113/moving_loops_v4_20261116/relaxed/W1_V0/relaxed.data",
+    "data_sha256": "5b5f5ae56008e7ccd9ef4c910ca3b2c7ea59f62f62763ee3ed3f97875b224758",
+    "elapsed_seconds": 443247.98002004623,
+    "historical_ranks": 8,
+    "input": "next_stage_20261113/moving_fast_20261117/production/W1_V0_angle000_500MHz_seed00/in.lmp",
+    "input_sha256": "9291e7a5fcb7f737ea8dd795065a4dee3a60b94768fdf2aeed1699f23af88464",
+    "production_commands": [
+      "pair_style hybrid/overlay meam spin/exchange/spline 7.8 /publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/exchange_spline.dat",
+      "pair_coeff * * meam /publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/library_choi.meam Co Fe /publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/CoFe.meam Fe Co",
+      "pair_coeff 1 1 spin/exchange/spline 0 2 offset yes",
+      "pair_coeff 1 2 spin/exchange/spline 1 2 offset yes",
+      "pair_coeff 2 2 spin/exchange/spline 2 2 offset yes",
+      "timestep 0.00020000000000000001",
+      "set group iron spin/atom 2.8821 0 0 1",
+      "set group cobalt spin/atom 1.5997 0 0 1",
+      "velocity all create 10 913748 mom yes rot no dist gaussian loop geom",
+      "fix aniso all precession/spin anisotropy 0.000035 0 0 1",
+      "fix field all precession/spin zeeman 1 0 0 1",
+      "fix integrate all nve/spin lattice moving",
+      "fix atomicbath all langevin 10 10 0.1 913765 zero yes",
+      "fix spinbath all langevin/spin 10 0.5 913731 moments physical",
+      "variable b equal 1",
+      "fix sample all ave/time 1000 1 1000 v_b v_mp v_mxn v_myn v_mzn c_maxerr c_thermo_temp file magnetic.dat",
+      "run 250000",
+      "fix field all precession/spin zeeman/cosine 1 2000 250000 0 0 1",
+      "variable b equal cos(2*PI*(step-250000)*0.0002/2000)",
+      "run 30000000"
+    ]
+  }
+}

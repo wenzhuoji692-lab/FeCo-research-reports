@@ -1,0 +1,1281 @@
+{
+  "model": "B2-Fe28Co26 frozen raw TB2J exchange, 8 A cutoff, no added anisotropy",
+  "composition": "Fe28Co26 (Fe51.8519Co48.1481), inherited Fe antisites",
+  "expected_cases": 25,
+  "validated_cases": 12,
+  "not_started_cases": [
+    "VR2_T1900",
+    "VR2_T2050",
+    "VR2_T2200",
+    "VR4_T0300",
+    "VR4_T1750",
+    "VR4_T1900",
+    "VR4_T2050",
+    "VR4_T2200",
+    "VC2_T0300",
+    "VC2_T1750",
+    "VC2_T1900",
+    "VC2_T2050",
+    "VC2_T2200"
+  ],
+  "validation_errors": [],
+  "original_controller_stage": "failed",
+  "controller_bug": "fix ave/time prepends TimeStep: original row[1],row[2],row[7] were v_st,v_tt,v_ex; required time/order/spin-T are named v_tt,v_nc,v_ts (indices 2,3,8).",
+  "limitations": [
+    "Single size and one seed; six time blocks are not independent seeds.",
+    "Only unit-moment collective time series was recorded; no species-resolved time series or DFT-moment-weighted time series can be reconstructed.",
+    "Susceptibility indicators are defined N*variance/T in K^-1 and are not SI susceptibilities.",
+    "Frozen high-temperature magnetism does not demonstrate structural stability."
+  ],
+  "cases": [
+    {
+      "case_id": "V0_T0300",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.9415385466666667,
+      "mean_spin_temperature_K": 299.4258933333333,
+      "final_snapshot": {
+        "atoms": 11664,
+        "max_spin_norm_error": 3.8191672047105385e-13,
+        "species": {
+          "Fe": {
+            "count": 6048,
+            "vector": [
+              0.2423211001654482,
+              0.008350978652397121,
+              0.9086122722528568
+            ],
+            "order_magnitude": 0.9404071010569548
+          },
+          "Co": {
+            "count": 5616,
+            "vector": [
+              0.24193154804415729,
+              0.011170004353825157,
+              0.9112301529918989
+            ],
+            "order_magnitude": 0.9428658624947381
+          }
+        },
+        "vector": [
+          0.2421335380329748,
+          0.009708287323455064,
+          0.9098727333494326
+        ]
+      },
+      "input_sha256": "988ca2443615bcda3603c0009b97e561ad9320ce646824ba7878495ef1fdd405",
+      "final_data_sha256": "bdce589748bda3233ab14be991e1c1cc3fc49f3c9eeadd75190825ced61d6524",
+      "magnetic_sha256": "d5ea3c6a5efcfaa28ada372b59ca47e756a0510cf32429c36b7f1a6fbb85f635",
+      "screen_sha256": "386cd8ad421f1fb0a94713e80e5bc5dc6d8788a7142c678f02c55c7079f9e995",
+      "lammps_loop_seconds": 24614.466,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "V0",
+      "temperature_K": 300,
+      "atoms": 11664,
+      "order": {
+        "mean": 0.9415385466666667,
+        "std": 0.0010566323964493526,
+        "six_5ps_block_means": [
+          0.9407451400000001,
+          0.9409202400000001,
+          0.9414601599999999,
+          0.9416824999999999,
+          0.94252902,
+          0.9418942199999999
+        ],
+        "block_sem": 0.00026746995149194496,
+        "estimated_integrated_autocorrelation_ps": 1.5241978613254934,
+        "estimated_effective_samples": 9.841241993972817
+      },
+      "spin_temperature": {
+        "mean": 299.4258933333333,
+        "std": 3.0503391502795196,
+        "six_5ps_block_means": [
+          300.02614,
+          300.11220000000003,
+          298.85612,
+          299.37278000000003,
+          298.35486000000003,
+          299.83326000000005
+        ],
+        "block_sem": 0.28704445540330353,
+        "estimated_integrated_autocorrelation_ps": 0.13523589658140134,
+        "estimated_effective_samples": 110.91729621484917
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.02641784579332419,
+        "std": 0.00026058195188182793,
+        "six_5ps_block_means": [
+          0.0264750634430727,
+          0.026503381344307266,
+          0.02637239368998628,
+          0.026406361454046637,
+          0.026316711248285322,
+          0.026433163580246912
+        ],
+        "block_sem": 2.7839303432157556e-05,
+        "estimated_integrated_autocorrelation_ps": 0.13499603246819392,
+        "estimated_effective_samples": 111.1143766653595
+      },
+      "chi_amplitude_indicator_K_inverse": 4.326373741132768e-05,
+      "chi_vector_indicator_K_inverse": 0.01633869088291096,
+      "heat_capacity_over_kB_per_atom": 1.1811303329905638,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6666649929959781,
+      "production_first_half_C": 0.9410418466666666,
+      "production_second_half_C": 0.9420352466666668,
+      "mean_C_20_40ps": 0.94133355
+    },
+    {
+      "case_id": "V0_T1750",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.39590817,
+      "mean_spin_temperature_K": 1750.6433333333334,
+      "final_snapshot": {
+        "atoms": 11664,
+        "max_spin_norm_error": 4.338751580235112e-13,
+        "species": {
+          "Fe": {
+            "count": 6048,
+            "vector": [
+              -0.0185662533037553,
+              -0.15237824697706695,
+              0.32468896800497554
+            ],
+            "order_magnitude": 0.35914727043050076
+          },
+          "Co": {
+            "count": 5616,
+            "vector": [
+              -0.015205074907067087,
+              -0.1669616857817414,
+              0.3356836490727516
+            ],
+            "order_magnitude": 0.3752211495595747
+          }
+        },
+        "vector": [
+          -0.01694790814979431,
+          -0.15939990269783613,
+          0.3299827033339047
+        ]
+      },
+      "input_sha256": "e8800c88c9f433b92929b2e0f5ec2dc99da981764c2c657b7208eb69293c1442",
+      "final_data_sha256": "9f12468e56f829da11f7f56e349126892a1e69638c317b7ba6e5ef96354f695b",
+      "magnetic_sha256": "977c938c2d2c885d85908d6abafcf243fbff770a1dffefc4a32ff9d7a8c46bdb",
+      "screen_sha256": "3288cc95668f20a227d5b308a410cf4687ff33630f7dc5f189c1d41c27ea457a",
+      "lammps_loop_seconds": 24581.99,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "V0",
+      "temperature_K": 1750,
+      "atoms": 11664,
+      "order": {
+        "mean": 0.39590817000000006,
+        "std": 0.013855719361253894,
+        "six_5ps_block_means": [
+          0.40422986,
+          0.4039037,
+          0.39643506,
+          0.38391917999999997,
+          0.39814466000000004,
+          0.38881656
+        ],
+        "block_sem": 0.0033290906598319047,
+        "estimated_integrated_autocorrelation_ps": 1.3529920130575626,
+        "estimated_effective_samples": 11.086539946457046
+      },
+      "spin_temperature": {
+        "mean": 1750.6433333333334,
+        "std": 18.366529983487265,
+        "six_5ps_block_means": [
+          1752.1988000000001,
+          1751.1241999999997,
+          1754.5481999999997,
+          1744.1322,
+          1753.8970000000002,
+          1747.9596
+        ],
+        "block_sem": 1.6133022206366328,
+        "estimated_integrated_autocorrelation_ps": 0.11235129656826143,
+        "estimated_effective_samples": 133.50980770289937
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.2024129972565158,
+        "std": 0.001902266529192591,
+        "six_5ps_block_means": [
+          0.20141411179698218,
+          0.2020616083676269,
+          0.202816340877915,
+          0.20260517832647462,
+          0.20290365226337445,
+          0.20267709190672153
+        ],
+        "block_sem": 0.00023319192904121944,
+        "estimated_integrated_autocorrelation_ps": 0.5046941210180752,
+        "estimated_effective_samples": 29.72097231832583
+      },
+      "chi_amplitude_indicator_K_inverse": 0.0012753152493127486,
+      "chi_vector_indicator_K_inverse": 0.027698405526601855,
+      "heat_capacity_over_kB_per_atom": 1.8497724302067298,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6650748752894636,
+      "production_first_half_C": 0.40152287333333336,
+      "production_second_half_C": 0.3902934666666667,
+      "mean_C_20_40ps": 0.390192835
+    },
+    {
+      "case_id": "V0_T1900",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.07820633296666667,
+      "mean_spin_temperature_K": 1899.5146333333332,
+      "final_snapshot": {
+        "atoms": 11664,
+        "max_spin_norm_error": 4.622968674539152e-13,
+        "species": {
+          "Fe": {
+            "count": 6048,
+            "vector": [
+              0.009808225983099198,
+              -0.03284054757486131,
+              0.027038558407076783
+            ],
+            "order_magnitude": 0.04365531471293242
+          },
+          "Co": {
+            "count": 5616,
+            "vector": [
+              0.019346532872169794,
+              -0.03356764635984444,
+              0.024274498629731196
+            ],
+            "order_magnitude": 0.04572008858301071
+          }
+        },
+        "vector": [
+          0.01440074411487393,
+          -0.03319063217503837,
+          0.025707714810577056
+        ]
+      },
+      "input_sha256": "054d94a03252de60daaea96cdfbd356c613dbb479c8f55adc67cb0c082ac1679",
+      "final_data_sha256": "2d3ccb2316e166cb692c73b7ab3a88ba80001fe23b3bf5a1d4bc5e1ea71aaf86",
+      "magnetic_sha256": "475b286d3660518553f05450d9783112151eb9ef01f595012ea3268c841c032e",
+      "screen_sha256": "49ffb6770946b7d8c759b957e5d4e9e7e50c59e1494e552a13ac98fb4ae08252",
+      "lammps_loop_seconds": 24571.267,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "V0",
+      "temperature_K": 1900,
+      "atoms": 11664,
+      "order": {
+        "mean": 0.07820633296666667,
+        "std": 0.02550645841439571,
+        "six_5ps_block_means": [
+          0.09528836800000001,
+          0.0572605318,
+          0.051882288,
+          0.089019466,
+          0.08793690800000001,
+          0.087850436
+        ],
+        "block_sem": 0.007589673929302662,
+        "estimated_integrated_autocorrelation_ps": 1.8894162854045775,
+        "estimated_effective_samples": 7.9389598342474725
+      },
+      "spin_temperature": {
+        "mean": 1899.5146333333337,
+        "std": 25.000675526636936,
+        "six_5ps_block_means": [
+          1906.4800000000002,
+          1897.1194,
+          1896.9588,
+          1901.3592,
+          1894.9676000000002,
+          1900.2028000000003
+        ],
+        "block_sem": 1.6865869997654543,
+        "estimated_integrated_autocorrelation_ps": 0.06949176274008338,
+        "estimated_effective_samples": 215.8529213901763
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.23441925297210786,
+        "std": 0.0017362710510580694,
+        "six_5ps_block_means": [
+          0.23497878943758577,
+          0.23419903978052128,
+          0.2343109053497942,
+          0.23510094307270232,
+          0.233582938957476,
+          0.2343429012345679
+        ],
+        "block_sem": 0.00022680874655039098,
+        "estimated_integrated_autocorrelation_ps": 0.43629591851917066,
+        "estimated_effective_samples": 34.38033537171608
+      },
+      "chi_amplitude_indicator_K_inverse": 0.00398055991413531,
+      "chi_vector_indicator_K_inverse": 0.032789784695645495,
+      "heat_capacity_over_kB_per_atom": 1.307312799871255,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.5670831644097473,
+      "production_first_half_C": 0.06814372926666667,
+      "production_second_half_C": 0.08826893666666666,
+      "mean_C_20_40ps": 0.15505177850000001
+    },
+    {
+      "case_id": "V0_T2050",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.04004258843333333,
+      "mean_spin_temperature_K": 2053.8054,
+      "final_snapshot": {
+        "atoms": 11664,
+        "max_spin_norm_error": 4.338751580235112e-13,
+        "species": {
+          "Fe": {
+            "count": 6048,
+            "vector": [
+              -0.03440820446973808,
+              0.0066870709073989665,
+              0.006223444120432425
+            ],
+            "order_magnitude": 0.035600178494946205
+          },
+          "Co": {
+            "count": 5616,
+            "vector": [
+              -0.04157205259128838,
+              0.015074295150572983,
+              -0.008937602064660037
+            ],
+            "order_magnitude": 0.0451148607623436
+          }
+        },
+        "vector": [
+          -0.03785746467641045,
+          0.010725364061519789,
+          -0.0010763188575750567
+        ]
+      },
+      "input_sha256": "48011e12f60769b2d807ebce0ad883570dca46a41eff72424adbad6365c0ab08",
+      "final_data_sha256": "8467b3f900c0a91980391ab3c4f073ff1759567a849af492e738d290f1cb8751",
+      "magnetic_sha256": "cbd23c6ad0aba8369b1f9b73010b496e3b87e47f422ac567e9ee9726b7e2078c",
+      "screen_sha256": "4d58b2c01b0fa6b295705b764d8ae166e1a09ef5ae997cf607c3735d624c65fd",
+      "lammps_loop_seconds": 24776.919,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "V0",
+      "temperature_K": 2050,
+      "atoms": 11664,
+      "order": {
+        "mean": 0.04004258843333333,
+        "std": 0.013803414312367483,
+        "six_5ps_block_means": [
+          0.029674972,
+          0.045513354,
+          0.054436729999999996,
+          0.033908640200000006,
+          0.0310809184,
+          0.045640916000000004
+        ],
+        "block_sem": 0.004057446570174595,
+        "estimated_integrated_autocorrelation_ps": 1.5924430576942337,
+        "estimated_effective_samples": 9.419489084726925
+      },
+      "spin_temperature": {
+        "mean": 2053.8054,
+        "std": 33.50926446307331,
+        "six_5ps_block_means": [
+          2047.6322,
+          2049.0758,
+          2058.8698,
+          2057.9772,
+          2048.7356000000004,
+          2060.5418
+        ],
+        "block_sem": 2.412547298327311,
+        "estimated_integrated_autocorrelation_ps": 0.17635951040263162,
+        "estimated_effective_samples": 85.05353618727314
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.2473047439414723,
+        "std": 0.0015702143789087686,
+        "six_5ps_block_means": [
+          0.2471143689986283,
+          0.24673768861454046,
+          0.24728086419753087,
+          0.24797035322359395,
+          0.24718263031550067,
+          0.2475425582990398
+        ],
+        "block_sem": 0.00017057429735993122,
+        "estimated_integrated_autocorrelation_ps": 0.28246493835743247,
+        "estimated_effective_samples": 53.103935968926976
+      },
+      "chi_amplitude_indicator_K_inverse": 0.001080479747195845,
+      "chi_vector_indicator_K_inverse": 0.007428925298793325,
+      "heat_capacity_over_kB_per_atom": 0.9184633785796309,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.534302588455078,
+      "production_first_half_C": 0.043208352,
+      "production_second_half_C": 0.036876824866666665,
+      "mean_C_20_40ps": 0.0577287192
+    },
+    {
+      "case_id": "V0_T2200",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.027360490466666665,
+      "mean_spin_temperature_K": 2202.2678333333333,
+      "final_snapshot": {
+        "atoms": 11664,
+        "max_spin_norm_error": 4.2077452633293433e-13,
+        "species": {
+          "Fe": {
+            "count": 6048,
+            "vector": [
+              0.03632922221428244,
+              -0.021454219071991777,
+              -0.019320461239691798
+            ],
+            "order_magnitude": 0.046404483891087096
+          },
+          "Co": {
+            "count": 5616,
+            "vector": [
+              0.037956176393446485,
+              -0.021438915584651903,
+              -0.01546438565338163
+            ],
+            "order_magnitude": 0.04625414199282882
+          }
+        },
+        "vector": [
+          0.03711257052276883,
+          -0.02144685072623554,
+          -0.017463832253690605
+        ]
+      },
+      "input_sha256": "7d7bf237c178d854eea970d948e27c3e2ecc2a2e3249ca29ec2cbaa2d4c0ca32",
+      "final_data_sha256": "84a2ae2c195e5a5a186ecccb46307cc8dd1f50a95db34677386cefeadeed4af2",
+      "magnetic_sha256": "98f64884dfb249265d8b7d4aac3bf485925ad5973704c486f97919d40d037d45",
+      "screen_sha256": "227dbfaf2bb744b4eb240311aceee0a5e00f44c4c5ba155bc796d2a8b2c87ef7",
+      "lammps_loop_seconds": 24912.144,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "V0",
+      "temperature_K": 2200,
+      "atoms": 11664,
+      "order": {
+        "mean": 0.027360490466666665,
+        "std": 0.01200564357854076,
+        "six_5ps_block_means": [
+          0.020810979400000002,
+          0.0241379102,
+          0.035568796,
+          0.02568158619999999,
+          0.024470792799999995,
+          0.0334928782
+        ],
+        "block_sem": 0.0023765005783669725,
+        "estimated_integrated_autocorrelation_ps": 0.6566276734453879,
+        "estimated_effective_samples": 22.843996082732204
+      },
+      "spin_temperature": {
+        "mean": 2202.267833333334,
+        "std": 38.60876929568351,
+        "six_5ps_block_means": [
+          2208.8954000000003,
+          2203.428,
+          2210.1202,
+          2193.4804,
+          2196.8876,
+          2200.7954
+        ],
+        "block_sem": 2.678707674192516,
+        "estimated_integrated_autocorrelation_ps": 0.09642014329973377,
+        "estimated_effective_samples": 155.56915273783272
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.25479144090077727,
+        "std": 0.0012445773544935222,
+        "six_5ps_block_means": [
+          0.2549196844993141,
+          0.2549283950617284,
+          0.2550032235939643,
+          0.25451256858710564,
+          0.25472887517146775,
+          0.25465589849108367
+        ],
+        "block_sem": 7.748349384292885e-05,
+        "estimated_integrated_autocorrelation_ps": 0.1768251075764411,
+        "estimated_effective_samples": 84.8295822102952
+      },
+      "chi_amplitude_indicator_K_inverse": 0.0007616328295119106,
+      "chi_vector_indicator_K_inverse": 0.004247588942979898,
+      "heat_capacity_over_kB_per_atom": 0.5010142682724943,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.4352801787793392,
+      "production_first_half_C": 0.026839228533333332,
+      "production_second_half_C": 0.027881752399999998,
+      "mean_C_20_40ps": 0.02920996
+    },
+    {
+      "case_id": "VR1_T0300",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.94107384,
+      "mean_spin_temperature_K": 300.05182,
+      "final_snapshot": {
+        "atoms": 11547,
+        "max_spin_norm_error": 3.630429290524262e-13,
+        "species": {
+          "Fe": {
+            "count": 5987,
+            "vector": [
+              -0.08888984178859602,
+              0.014970642952881887,
+              0.9353989433923114
+            ],
+            "order_magnitude": 0.9397322530503447
+          },
+          "Co": {
+            "count": 5560,
+            "vector": [
+              -0.08742468668725975,
+              0.01583956295152068,
+              0.9386928024677639
+            ],
+            "order_magnitude": 0.9428881932666486
+          }
+        },
+        "vector": [
+          -0.08818435444440015,
+          0.01538903692468683,
+          0.936984970625317
+        ]
+      },
+      "input_sha256": "df0205e537cdf59423e73bb835075efa613710954b8afa50070bc24eb573d1cb",
+      "final_data_sha256": "c1218ade5f1a1f73050cfb85ff3cc7f0849f16632395233ab11f1203c2525ddb",
+      "magnetic_sha256": "db570808d5c943bd15afe912c3cabb61cbe5c849f78fd1759c8193b934c3cdd1",
+      "screen_sha256": "935dc8ec18e776e419afff87cd59ce5f53172997d2e67e100aac84e8eddc988f",
+      "lammps_loop_seconds": 24475.899,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR1",
+      "temperature_K": 300,
+      "atoms": 11547,
+      "order": {
+        "mean": 0.9410738399999998,
+        "std": 0.0008765191119300202,
+        "six_5ps_block_means": [
+          0.9411638600000001,
+          0.94121104,
+          0.9403264600000001,
+          0.9411905199999999,
+          0.9413514399999999,
+          0.9411997199999999
+        ],
+        "block_sem": 0.0001518800032481551,
+        "estimated_integrated_autocorrelation_ps": 0.689147295493933,
+        "estimated_effective_samples": 21.766028972440555
+      },
+      "spin_temperature": {
+        "mean": 300.05182,
+        "std": 2.8245373778602705,
+        "six_5ps_block_means": [
+          300.09228,
+          299.77542,
+          300.27158,
+          299.90788,
+          300.39058,
+          299.87318000000005
+        ],
+        "block_sem": 0.09894741701192948,
+        "estimated_integrated_autocorrelation_ps": 0.07472111461572817,
+        "estimated_effective_samples": 200.74647008601536
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.026454212060852748,
+        "std": 0.0002398364499565968,
+        "six_5ps_block_means": [
+          0.026475231661903527,
+          0.026445937472936693,
+          0.02648583874599463,
+          0.026452874339655322,
+          0.02647181605611847,
+          0.026393574088507833
+        ],
+        "block_sem": 1.3539071218758447e-05,
+        "estimated_integrated_autocorrelation_ps": 0.10900252568734947,
+        "estimated_effective_samples": 137.6114902422014
+      },
+      "chi_amplitude_indicator_K_inverse": 2.9472747593055853e-05,
+      "chi_vector_indicator_K_inverse": 0.014790619851761801,
+      "heat_capacity_over_kB_per_atom": 0.9905152957610829,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6666655141844877,
+      "production_first_half_C": 0.9409004533333335,
+      "production_second_half_C": 0.9412472266666665,
+      "mean_C_20_40ps": 0.940237075
+    },
+    {
+      "case_id": "VR1_T1750",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.3478023433333333,
+      "mean_spin_temperature_K": 1747.2369666666666,
+      "final_snapshot": {
+        "atoms": 11547,
+        "max_spin_norm_error": 4.0611958240788226e-13,
+        "species": {
+          "Fe": {
+            "count": 5987,
+            "vector": [
+              0.002814594451340441,
+              -0.06002526978906192,
+              0.3303671882243986
+            ],
+            "order_magnitude": 0.33578778121079744
+          },
+          "Co": {
+            "count": 5560,
+            "vector": [
+              -0.001925408998225956,
+              -0.0668431365503026,
+              0.34487980868499696
+            ],
+            "order_magnitude": 0.35130299535058473
+          }
+        },
+        "vector": [
+          0.0005322337360387031,
+          -0.0633081431927597,
+          0.33735516516740777
+        ]
+      },
+      "input_sha256": "da53b85098135ef6a4852914728ada62024762bee7dca448aaa2f4418f62a99d",
+      "final_data_sha256": "6c9ce83541566a0b189ef4b9ae5e1b08123a23472fa99a4c8619801c8ec4b224",
+      "magnetic_sha256": "38bdc837bb117d78913239d88cc2fe621aae62871b172d0a6feb9afe513978a3",
+      "screen_sha256": "b47cdf5f40af79f505414acbc4e3689f6e9a514e034aa253ab96eac54daafb3d",
+      "lammps_loop_seconds": 24247.207,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR1",
+      "temperature_K": 1750,
+      "atoms": 11547,
+      "order": {
+        "mean": 0.3478023433333333,
+        "std": 0.015709585481017852,
+        "six_5ps_block_means": [
+          0.3540576200000001,
+          0.34858453999999994,
+          0.36525628,
+          0.33230634000000003,
+          0.33385294000000004,
+          0.35275633999999995
+        ],
+        "block_sem": 0.0051756940874370695,
+        "estimated_integrated_autocorrelation_ps": 1.6323995531730278,
+        "estimated_effective_samples": 9.188926798493226
+      },
+      "spin_temperature": {
+        "mean": 1747.2369666666668,
+        "std": 19.310654184040672,
+        "six_5ps_block_means": [
+          1747.6735999999999,
+          1745.2021999999997,
+          1743.3752,
+          1759.5249999999996,
+          1745.5812000000003,
+          1742.0646
+        ],
+        "block_sem": 2.5802769181706418,
+        "estimated_integrated_autocorrelation_ps": 0.14470094734109598,
+        "estimated_effective_samples": 103.66207184975289
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.20501684997546257,
+        "std": 0.0020275715511041156,
+        "six_5ps_block_means": [
+          0.20435247250368063,
+          0.20462270719667444,
+          0.20422017840131637,
+          0.20759797349961034,
+          0.20485793712652633,
+          0.2044498311249675
+        ],
+        "block_sem": 0.0005240990322899407,
+        "estimated_integrated_autocorrelation_ps": 0.9383930615201743,
+        "estimated_effective_samples": 15.984772922020927
+      },
+      "chi_amplitude_indicator_K_inverse": 0.0016229700376507517,
+      "chi_vector_indicator_K_inverse": 0.007389078914409745,
+      "heat_capacity_over_kB_per_atom": 2.0804132071653614,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6640014311807669,
+      "production_first_half_C": 0.35596614666666665,
+      "production_second_half_C": 0.33963854,
+      "mean_C_20_40ps": 0.369676295
+    },
+    {
+      "case_id": "VR1_T1900",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.06798473066666667,
+      "mean_spin_temperature_K": 1903.5809333333334,
+      "final_snapshot": {
+        "atoms": 11547,
+        "max_spin_norm_error": 3.772537837676282e-13,
+        "species": {
+          "Fe": {
+            "count": 5987,
+            "vector": [
+              0.07552149184461024,
+              -0.054584896395576066,
+              0.017851555252342347
+            ],
+            "order_magnitude": 0.0948772083794561
+          },
+          "Co": {
+            "count": 5560,
+            "vector": [
+              0.0824849734300004,
+              -0.056464574850624484,
+              0.026019252521743905
+            ],
+            "order_magnitude": 0.10329095099087782
+          }
+        },
+        "vector": [
+          0.07887448029310502,
+          -0.05548998102449,
+          0.02178438601512685
+        ]
+      },
+      "input_sha256": "c7ccf0c58f6729757960fea952498ce4fe0aff54fd02ecf80182214944bea915",
+      "final_data_sha256": "31b488b5b1f97f91e2b748dd91ecd48015d9d743f2e710cc5177a26c5a68cbe2",
+      "magnetic_sha256": "5864f79e1c386327e17f781b9d18ef6ae9829614e823f2977b334490aa029798",
+      "screen_sha256": "35fa2d9026c033a9db6bee35a659dddb05a03dfbd2836b95d20516b0a2411c30",
+      "lammps_loop_seconds": 24551.514,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR1",
+      "temperature_K": 1900,
+      "atoms": 11547,
+      "order": {
+        "mean": 0.06798473066666666,
+        "std": 0.036578309343464926,
+        "six_5ps_block_means": [
+          0.111419704,
+          0.10981421800000002,
+          0.044856968000000004,
+          0.041394476000000006,
+          0.02866502,
+          0.07175799799999999
+        ],
+        "block_sem": 0.01464981815759716,
+        "estimated_integrated_autocorrelation_ps": 3.68482590985779,
+        "estimated_effective_samples": 4.070748623393961
+      },
+      "spin_temperature": {
+        "mean": 1903.580933333333,
+        "std": 27.980556312686982,
+        "six_5ps_block_means": [
+          1896.6314000000002,
+          1905.8768000000002,
+          1903.0294000000004,
+          1912.0666,
+          1904.1673999999998,
+          1899.7140000000002
+        ],
+        "block_sem": 2.169292216778946,
+        "estimated_integrated_autocorrelation_ps": 0.11813123083910648,
+        "estimated_effective_samples": 126.97742919846357
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.2337453941860801,
+        "std": 0.0017213415475088958,
+        "six_5ps_block_means": [
+          0.23317810686758467,
+          0.23289425824889584,
+          0.23363697930198316,
+          0.23461432406685723,
+          0.23468329436217197,
+          0.2334654022689876
+        ],
+        "block_sem": 0.0003039239172360781,
+        "estimated_integrated_autocorrelation_ps": 0.4632625588010393,
+        "estimated_effective_samples": 32.37904664435047
+      },
+      "chi_amplitude_indicator_K_inverse": 0.008104248612474326,
+      "chi_vector_indicator_K_inverse": 0.02729845903650756,
+      "heat_capacity_over_kB_per_atom": 1.2720384010778094,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.39886631561376273,
+      "production_first_half_C": 0.08869696333333334,
+      "production_second_half_C": 0.047272498,
+      "mean_C_20_40ps": 0.1339824895
+    },
+    {
+      "case_id": "VR1_T2050",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.04723595,
+      "mean_spin_temperature_K": 2052.0757,
+      "final_snapshot": {
+        "atoms": 11547,
+        "max_spin_norm_error": 4.3520742565306136e-13,
+        "species": {
+          "Fe": {
+            "count": 5987,
+            "vector": [
+              -0.051155959266352025,
+              -0.029127077902221438,
+              0.0026828726505027677
+            ],
+            "order_magnitude": 0.05892806327414434
+          },
+          "Co": {
+            "count": 5560,
+            "vector": [
+              -0.044763614648802956,
+              -0.02944248588312142,
+              0.0023997193893317815
+            ],
+            "order_magnitude": 0.0536320783165436
+          }
+        },
+        "vector": [
+          -0.048077979178574,
+          -0.029278950109184625,
+          0.0025465314248934593
+        ]
+      },
+      "input_sha256": "38c32864ee9f72dfd16d2818bad63736e04a798c8635e1e6536e9dea784abad7",
+      "final_data_sha256": "8b6ee92c077fc16f200d9a59a9d7e56f18a2b4f67b92f8bc023b1686a615fe23",
+      "magnetic_sha256": "5f158d5f367f13b0aaf21ca245cbd18f3e7819630cc7be46d40255855538d0f6",
+      "screen_sha256": "aeab5df9d40f96de4e7ef925dbcc81ed91c302333c0862a5fab47de2e3cc9b14",
+      "lammps_loop_seconds": 24446.577,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR1",
+      "temperature_K": 2050,
+      "atoms": 11547,
+      "order": {
+        "mean": 0.04723595,
+        "std": 0.021695867411147457,
+        "six_5ps_block_means": [
+          0.079523066,
+          0.060343970000000004,
+          0.036925469999999995,
+          0.036199673999999994,
+          0.031872757,
+          0.038550763
+        ],
+        "block_sem": 0.007646008993971191,
+        "estimated_integrated_autocorrelation_ps": 2.65935422564835,
+        "estimated_effective_samples": 5.640467093601646
+      },
+      "spin_temperature": {
+        "mean": 2052.0757,
+        "std": 32.04908884032405,
+        "six_5ps_block_means": [
+          2048.8346,
+          2057.8474,
+          2053.4716000000003,
+          2057.8833999999997,
+          2046.8998,
+          2047.5174
+        ],
+        "block_sem": 2.058018512226418,
+        "estimated_integrated_autocorrelation_ps": 0.1119904703793673,
+        "estimated_effective_samples": 133.93996783108025
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.24544557027799427,
+        "std": 0.001412735995581611,
+        "six_5ps_block_means": [
+          0.24477136918680176,
+          0.24566320256343638,
+          0.24572217892093184,
+          0.2461115441240149,
+          0.24534504200225168,
+          0.24506008487052913
+        ],
+        "block_sem": 0.00019838089302782693,
+        "estimated_integrated_autocorrelation_ps": 0.23096072680664193,
+        "estimated_effective_samples": 64.94610667101794
+      },
+      "chi_amplitude_indicator_K_inverse": 0.002642526033679904,
+      "chi_vector_indicator_K_inverse": 0.008588933413165127,
+      "heat_capacity_over_kB_per_atom": 0.7360166197368858,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.43186340689690894,
+      "production_first_half_C": 0.058930835333333334,
+      "production_second_half_C": 0.035541064666666664,
+      "mean_C_20_40ps": 0.05820078199999999
+    },
+    {
+      "case_id": "VR1_T2200",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.029120962166666667,
+      "mean_spin_temperature_K": 2199.4544333333333,
+      "final_snapshot": {
+        "atoms": 11547,
+        "max_spin_norm_error": 3.8125058665627876e-13,
+        "species": {
+          "Fe": {
+            "count": 5987,
+            "vector": [
+              0.011538570780124924,
+              0.0019480750729708694,
+              -0.0161670045529007
+            ],
+            "order_magnitude": 0.019957596256849047
+          },
+          "Co": {
+            "count": 5560,
+            "vector": [
+              0.014544731422046257,
+              0.003815982976335501,
+              -0.025837887927388527
+            ],
+            "order_magnitude": 0.029894939216587008
+          }
+        },
+        "vector": [
+          0.012986068239991783,
+          0.0028474920594355226,
+          -0.02082363498176987
+        ]
+      },
+      "input_sha256": "d6918224e54c7bb32a11a2b1357777406138d93a278670533181fe65a27a31aa",
+      "final_data_sha256": "9c9e61355e799cafa015e69ca4c185fd9da23febc36c2978c1e66f0edfa9f655",
+      "magnetic_sha256": "6ecf546ddca79b4b4f7954f9455aa1153b2a2e0c9a1e56a4a4843d5f9481fa79",
+      "screen_sha256": "f49e7f7ec029b856422dab3937d255c43a51961ff62370a7a8b7289474e06837",
+      "lammps_loop_seconds": 24510.118,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR1",
+      "temperature_K": 2200,
+      "atoms": 11547,
+      "order": {
+        "mean": 0.029120962166666667,
+        "std": 0.014002123924474176,
+        "six_5ps_block_means": [
+          0.030898020799999995,
+          0.0235055632,
+          0.0317532254,
+          0.039973002,
+          0.028888228999999998,
+          0.0197077326
+        ],
+        "block_sem": 0.0028754667842316875,
+        "estimated_integrated_autocorrelation_ps": 0.6693466212876408,
+        "estimated_effective_samples": 22.409913672446844
+      },
+      "spin_temperature": {
+        "mean": 2199.454433333334,
+        "std": 40.79384866588926,
+        "six_5ps_block_means": [
+          2193.7154,
+          2202.8508,
+          2204.641,
+          2204.8525999999997,
+          2192.8019999999997,
+          2197.8648
+        ],
+        "block_sem": 2.215809037149008,
+        "estimated_integrated_autocorrelation_ps": 0.1241977514154977,
+        "estimated_effective_samples": 120.77513343875455
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.25265643890187933,
+        "std": 0.0012106020243552167,
+        "six_5ps_block_means": [
+          0.2525865592794665,
+          0.2525275136399065,
+          0.2527774486879709,
+          0.2530493288299991,
+          0.25237149043041485,
+          0.2526262925435178
+        ],
+        "block_sem": 9.532666347243573e-05,
+        "estimated_integrated_autocorrelation_ps": 0.1738595261144305,
+        "estimated_effective_samples": 86.2765494375461
+      },
+      "chi_amplitude_indicator_K_inverse": 0.0010256147371295143,
+      "chi_vector_indicator_K_inverse": 0.004431063635228427,
+      "heat_capacity_over_kB_per_atom": 0.4692786015998511,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.42842558482150117,
+      "production_first_half_C": 0.028718936466666664,
+      "production_second_half_C": 0.02952298786666667,
+      "mean_C_20_40ps": 0.024874003399999997
+    },
+    {
+      "case_id": "VR2_T0300",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.9398772566666667,
+      "mean_spin_temperature_K": 299.8573166666667,
+      "final_snapshot": {
+        "atoms": 11431,
+        "max_spin_norm_error": 3.745892485085278e-13,
+        "species": {
+          "Fe": {
+            "count": 5927,
+            "vector": [
+              0.19147997739516115,
+              0.10892515185337273,
+              0.9117701421719775
+            ],
+            "order_magnitude": 0.9380053638470517
+          },
+          "Co": {
+            "count": 5504,
+            "vector": [
+              0.190428975471315,
+              0.1069317722237215,
+              0.9158658994776231
+            ],
+            "order_magnitude": 0.9415455084253316
+          }
+        },
+        "vector": [
+          0.19097392240532218,
+          0.10796534418286267,
+          0.9137422398196263
+        ]
+      },
+      "input_sha256": "9d5452dd5e3b392b7adabbb53a0330255dd62a1c2c4236cbc5859392400b5ac8",
+      "final_data_sha256": "48c5573887b92eb35a63f305b05a31922d374eeb567ce8fca30b81ed16afb7ea",
+      "magnetic_sha256": "f6e2b09ebebe15627ff442797e480b9b867a1a6851838e85f020c61f91ca8e69",
+      "screen_sha256": "aeccfa4b5c4df74b71e1f183b25b749a4cdd563a49c6fd70756efc3fb1c22afd",
+      "lammps_loop_seconds": 24167.766,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR2",
+      "temperature_K": 300,
+      "atoms": 11431,
+      "order": {
+        "mean": 0.9398772566666665,
+        "std": 0.0010740703676378387,
+        "six_5ps_block_means": [
+          0.93876706,
+          0.9394542200000001,
+          0.9403166999999999,
+          0.9403541400000001,
+          0.9398204000000001,
+          0.94055102
+        ],
+        "block_sem": 0.00027623749001739047,
+        "estimated_integrated_autocorrelation_ps": 1.2293252662031524,
+        "estimated_effective_samples": 12.201815428660662
+      },
+      "spin_temperature": {
+        "mean": 299.8573166666667,
+        "std": 2.8990601400063207,
+        "six_5ps_block_means": [
+          299.43882,
+          299.92175999999995,
+          300.54078,
+          299.45941999999997,
+          300.30156000000005,
+          299.48156
+        ],
+        "block_sem": 0.19521624764461923,
+        "estimated_integrated_autocorrelation_ps": 0.07757284339990701,
+        "estimated_effective_samples": 193.36663892377035
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.026450016038258535,
+        "std": 0.0002524539730044464,
+        "six_5ps_block_means": [
+          0.026437167351937713,
+          0.02646250196833173,
+          0.026499790044615522,
+          0.02641417548770886,
+          0.02648535736156067,
+          0.02640110401539673
+        ],
+        "block_sem": 1.6046161613370878e-05,
+        "estimated_integrated_autocorrelation_ps": 0.08409131458710734,
+        "estimated_effective_samples": 178.37751822112392
+      },
+      "chi_amplitude_indicator_K_inverse": 4.381051654882599e-05,
+      "chi_vector_indicator_K_inverse": 0.030313921304265527,
+      "heat_capacity_over_kB_per_atom": 1.0864513668925264,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6666649314258828,
+      "production_first_half_C": 0.93951266,
+      "production_second_half_C": 0.9402418533333334,
+      "mean_C_20_40ps": 0.9402801849999999
+    },
+    {
+      "case_id": "VR2_T1750",
+      "status": "validated_completed",
+      "steps": 350000,
+      "sample_count": 701,
+      "production_samples": 300,
+      "production_window_ps": [
+        40,
+        70
+      ],
+      "mean_C_production": 0.33198468,
+      "mean_spin_temperature_K": 1754.3203,
+      "final_snapshot": {
+        "atoms": 11431,
+        "max_spin_norm_error": 3.9812597663058114e-13,
+        "species": {
+          "Fe": {
+            "count": 5927,
+            "vector": [
+              -0.012571136658773246,
+              0.01975404819799294,
+              0.34523718730146635
+            ],
+            "order_magnitude": 0.3460303041540292
+          },
+          "Co": {
+            "count": 5504,
+            "vector": [
+              -0.015372597842968646,
+              0.01941683423707423,
+              0.3469064700640657
+            ],
+            "order_magnitude": 0.34778934599631167
+          }
+        },
+        "vector": [
+          -0.013920033724455293,
+          0.01959168045755933,
+          0.3460409430818309
+        ]
+      },
+      "input_sha256": "f993628808382702abff2cda3da34ffa63ccb6111d51e7f9ffb838fc2ad7f5d8",
+      "final_data_sha256": "4879da856659c355a452ae7103b4b72fa47dbdaa2f00edf20cadf28e7750b88a",
+      "magnetic_sha256": "55a0d4a905f5377c75fb1eeda7952763ce4f003a46245d3cf048e6c2499b0a0c",
+      "screen_sha256": "e15a1ee3eaa26ee5bb511efe50be3dd82ee284865c6ac3c5b47f256cdd088d2b",
+      "lammps_loop_seconds": 23424.475,
+      "completion_evidence": "Full integration loops, clean wall-time marker, final data, consistent named-column samples; original subprocess exit code was not persisted.",
+      "configuration": "VR2",
+      "temperature_K": 1750,
+      "atoms": 11431,
+      "order": {
+        "mean": 0.33198468000000003,
+        "std": 0.0186181213157691,
+        "six_5ps_block_means": [
+          0.36183104,
+          0.33325394,
+          0.32383443999999995,
+          0.3222547,
+          0.31794623999999994,
+          0.33278772
+        ],
+        "block_sem": 0.006458167490164173,
+        "estimated_integrated_autocorrelation_ps": 2.1240996676057935,
+        "estimated_effective_samples": 7.0618155206000495
+      },
+      "spin_temperature": {
+        "mean": 1754.3202999999999,
+        "std": 19.944846684651335,
+        "six_5ps_block_means": [
+          1755.1304000000005,
+          1755.9575999999997,
+          1745.0783999999999,
+          1757.6842000000001,
+          1753.6453999999999,
+          1758.4258
+        ],
+        "block_sem": 1.9780139229372071,
+        "estimated_integrated_autocorrelation_ps": 0.10993077505677842,
+        "estimated_effective_samples": 136.44950644851374
+      },
+      "energy_eV_per_atom": {
+        "mean": 0.20664765695623014,
+        "std": 0.002106254776093743,
+        "six_5ps_block_means": [
+          0.20497086869040332,
+          0.2073892922753915,
+          0.20570265068672908,
+          0.20737312571078642,
+          0.20729052576327528,
+          0.20715947861079517
+        ],
+        "block_sem": 0.0004264670877269493,
+        "estimated_integrated_autocorrelation_ps": 0.4729731063832583,
+        "estimated_effective_samples": 31.714276768720207
+      },
+      "chi_amplitude_indicator_K_inverse": 0.0022566687835231763,
+      "chi_vector_indicator_K_inverse": 0.01825597814287871,
+      "heat_capacity_over_kB_per_atom": 2.222460695318546,
+      "scalar_binder_definition": "1 - <|m|^4>/(3 <|m|^2>^2)",
+      "scalar_binder": 0.6624436933115239,
+      "production_first_half_C": 0.3396398066666666,
+      "production_second_half_C": 0.3243295533333333,
+      "mean_C_20_40ps": 0.34103854
+    }
+  ],
+  "source_manifest_sha256": "0f2322233fb35a2668cbe7cffc8a25e019424b20405fde787b7058eaefe05a8a"
+}

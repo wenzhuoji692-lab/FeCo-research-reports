@@ -1,0 +1,80 @@
+{
+  "VC02": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC02.data",
+    "structure_sha256": "77faaa4150a96a9ca142d542caf0fc9107d66854c163e372cdb4972220e756e9",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC02.json",
+    "metadata_sha256": "ca0e6c20477773560ee1f5fe080417cfc74f3bdf8082de536960ca754c90f771",
+    "input_sha256": "6361ec131d6bbc8d34a9d1e69bf83c7e166b8a77e4dd2d5a99d489645d9ff711",
+    "atoms": 3386,
+    "vacancies": 70,
+    "percent": 2.025462962962963,
+    "thermal_seed": 913731,
+    "disorder_seed": "",
+    "sample_ms": 7587.6874
+  },
+  "VR02": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR02.data",
+    "structure_sha256": "42c532aa7f82a6873e61dba09eb854f285772384e8d5fb06cc7ec5ecc9b53a6c",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR02.json",
+    "metadata_sha256": "9f1b30b593d4c76979ba9b69e51982b2f8d06ba32f58f8b3f8eea92c06cddc21",
+    "input_sha256": "49fa7a020023c569b4251c25aa5a5ef766692341ef892474748e6013652fdca0",
+    "atoms": 3386,
+    "vacancies": 70,
+    "percent": 2.025462962962963,
+    "thermal_seed": 913731,
+    "disorder_seed": "2026111301",
+    "sample_ms": 7587.6874
+  },
+  "VC08": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC08.data",
+    "structure_sha256": "2411783b9321f0a2517bf0e864cda5b95e9a5b1f0e45a16a611670c260ff82a7",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC08.json",
+    "metadata_sha256": "14d123ac7c7ecdf642fa8e9db59aa0fd84bd05fe6cf07f66a633933e2f2fa38c",
+    "input_sha256": "3c1416ef509969d36c6984b5f1241ae93a14d1b489cdb65755754b7007c76eb1",
+    "atoms": 3180,
+    "vacancies": 276,
+    "percent": 7.986111111111111,
+    "thermal_seed": 913731,
+    "disorder_seed": "",
+    "sample_ms": 7126.062
+  },
+  "VR08": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR08.data",
+    "structure_sha256": "c9a41ada655ad3b23846383c110514cfbc3beec46533c998e42f2a80fd5cc179",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR08.json",
+    "metadata_sha256": "ef0bedf6555c4bfc1aa9a62af9eb15748fa9e1d96fa0a8627a982128efd8aaf4",
+    "input_sha256": "06206158070f262e342d05eb4e6c24e09a0088913e6e123e1dba859015f98dd4",
+    "atoms": 3180,
+    "vacancies": 276,
+    "percent": 7.986111111111111,
+    "thermal_seed": 913731,
+    "disorder_seed": "2026111301",
+    "sample_ms": 7126.062
+  },
+  "VC11": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC11.data",
+    "structure_sha256": "2cbf98a108d44e1c33a2440bf2945604c7339a32ae73b9fa2661f0dc95836479",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC11.json",
+    "metadata_sha256": "17d4b6ec7d5b9cef48d6c720f8afe25329def0979d8c26694149e7c286ec3524",
+    "input_sha256": "f80778f4755c4e8bd8cf1f60fef22e779467a3ce1c9a7ca366e7a2c8f3761c38",
+    "atoms": 3076,
+    "vacancies": 380,
+    "percent": 10.99537037037037,
+    "thermal_seed": 913731,
+    "disorder_seed": "",
+    "sample_ms": 6893.0084
+  },
+  "VR11": {
+    "structure": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR11.data",
+    "structure_sha256": "a492ba3094512a336e4097fb9cc698e88ed98f0f951ad7a2f5c0e235238e02a3",
+    "metadata": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR11.json",
+    "metadata_sha256": "e444e42b6d29849e347b8e2fcb88881b880a032b74a1d7fc58801eabcef865fa",
+    "input_sha256": "6e3e9b875f5286e50c64e4ca3104d5dde5c5be9ee086ff9110b89ab196b1b90a",
+    "atoms": 3076,
+    "vacancies": 380,
+    "percent": 10.99537037037037,
+    "thermal_seed": 913731,
+    "disorder_seed": "2026111301",
+    "sample_ms": 6893.0084
+  }
+}

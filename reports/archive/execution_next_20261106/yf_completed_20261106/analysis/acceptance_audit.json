@@ -1,0 +1,146 @@
+{
+  "V0": {
+    "job_id": "4791961",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 103758,
+    "started_local": "2026-11-05T10:41:37",
+    "finished_local": "2026-11-06T15:30:55",
+    "samples": 12001,
+    "spin_length_max_error": 3.99236e-12,
+    "field_roundtrip": "LAMMPS_default_6_significant_digit_roundtrip",
+    "plateau_last_two": [
+      0.99631,
+      0.99704
+    ],
+    "plateau_last_difference": 0.0007300000000000084,
+    "run_steps": [
+      200000,
+      50000,
+      30000000
+    ],
+    "RNG_scope": "one uninterrupted sweep run with one active thermostat; no independent bitwise RNG test",
+    "acceptance": "completed_and_protocol_validated_cycle_stability_diagnostic_failed",
+    "checks": {
+      "scheduler_success": true,
+      "completion_metadata": true,
+      "full_sampling": true,
+      "exact_step_grid": true,
+      "time_phase_consistency": true,
+      "one_continuous_sweep": true,
+      "actual_finish_markers": true,
+      "no_lammps_error": true,
+      "physical_moment_LLG": true,
+      "moments_weighted_magnetization": true,
+      "prefield_plateau": true,
+      "spin_length": true,
+      "all_cycles_full": true,
+      "all_peaks_saturated": true,
+      "one_zero_per_branch": true
+    },
+    "protocol_checks_passed": true,
+    "cycle2_to_3_branch_change_T": {
+      "Bc_down_all_T": 0.07107871837649371,
+      "Bc_up_all_T": 0.02395733384781462
+    },
+    "max_branch_change_T": 0.07107871837649371,
+    "branch_change_diagnostic_passed": false,
+    "all_closure_diagnostics_passed": true
+  },
+  "VR2": {
+    "job_id": "4791962",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 101967,
+    "started_local": "2026-11-05T10:41:37",
+    "finished_local": "2026-11-06T15:01:04",
+    "samples": 12001,
+    "spin_length_max_error": 3.73079e-12,
+    "field_roundtrip": "LAMMPS_default_6_significant_digit_roundtrip",
+    "plateau_last_two": [
+      0.996055,
+      0.995362
+    ],
+    "plateau_last_difference": 0.0006930000000000547,
+    "run_steps": [
+      200000,
+      50000,
+      30000000
+    ],
+    "RNG_scope": "one uninterrupted sweep run with one active thermostat; no independent bitwise RNG test",
+    "acceptance": "completed_and_protocol_validated_cycle_stability_diagnostic_failed",
+    "checks": {
+      "scheduler_success": true,
+      "completion_metadata": true,
+      "full_sampling": true,
+      "exact_step_grid": true,
+      "time_phase_consistency": true,
+      "one_continuous_sweep": true,
+      "actual_finish_markers": true,
+      "no_lammps_error": true,
+      "physical_moment_LLG": true,
+      "moments_weighted_magnetization": true,
+      "prefield_plateau": true,
+      "spin_length": true,
+      "all_cycles_full": true,
+      "all_peaks_saturated": true,
+      "one_zero_per_branch": true
+    },
+    "protocol_checks_passed": true,
+    "cycle2_to_3_branch_change_T": {
+      "Bc_down_all_T": 0.021762365547179696,
+      "Bc_up_all_T": 0.07897897605280091
+    },
+    "max_branch_change_T": 0.07897897605280091,
+    "branch_change_diagnostic_passed": false,
+    "all_closure_diagnostics_passed": true
+  },
+  "VC2": {
+    "job_id": "4791963",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 102642,
+    "started_local": "2026-11-05T10:41:37",
+    "finished_local": "2026-11-06T15:12:19",
+    "samples": 12001,
+    "spin_length_max_error": 4.57767e-12,
+    "field_roundtrip": "LAMMPS_default_6_significant_digit_roundtrip",
+    "plateau_last_two": [
+      0.996481,
+      0.995867
+    ],
+    "plateau_last_difference": 0.0006140000000000034,
+    "run_steps": [
+      200000,
+      50000,
+      30000000
+    ],
+    "RNG_scope": "one uninterrupted sweep run with one active thermostat; no independent bitwise RNG test",
+    "acceptance": "completed_and_protocol_validated_cycle_stability_diagnostic_failed",
+    "checks": {
+      "scheduler_success": true,
+      "completion_metadata": true,
+      "full_sampling": true,
+      "exact_step_grid": true,
+      "time_phase_consistency": true,
+      "one_continuous_sweep": true,
+      "actual_finish_markers": true,
+      "no_lammps_error": true,
+      "physical_moment_LLG": true,
+      "moments_weighted_magnetization": true,
+      "prefield_plateau": true,
+      "spin_length": true,
+      "all_cycles_full": true,
+      "all_peaks_saturated": true,
+      "one_zero_per_branch": true
+    },
+    "protocol_checks_passed": true,
+    "cycle2_to_3_branch_change_T": {
+      "Bc_down_all_T": 0.026479355335045196,
+      "Bc_up_all_T": 0.07166111734809066
+    },
+    "max_branch_change_T": 0.07166111734809066,
+    "branch_change_diagnostic_passed": false,
+    "all_closure_diagnostics_passed": true
+  }
+}

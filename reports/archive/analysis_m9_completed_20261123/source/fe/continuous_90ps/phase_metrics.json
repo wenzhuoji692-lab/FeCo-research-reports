@@ -1,0 +1,10 @@
+{
+  "blocks": 200,
+  "equivalent_cycles": 9,
+  "field_input_over_9_periods_eV": 7.114697646234324,
+  "terminal_field_jump_to_1T_included_in_work": true,
+  "independent_trajectories": 1,
+  "initial_mz": 0.9969030136420373,
+  "final_mz": 0.9965457447061133,
+  "note": "External field work; not heat unless the internal-energy change is accounted for."
+}

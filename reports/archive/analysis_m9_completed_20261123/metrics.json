@@ -1,0 +1,1886 @@
+{
+  "source_checked_at": "2026-11-23T01:58:09.506092+00:00",
+  "variable_moment": {
+    "metrics": {
+      "V0": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 23713.833333307706,
+          "signed_area_muB_T": -23713.833333307706,
+          "max_moment_muB": 2.88376,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 0.7999999999992724,
+          "positive_endpoint_muB": [
+            8082.56,
+            8083.36
+          ],
+          "negative_endpoint_muB": -8064.13,
+          "coercive_down_T": [
+            -0.7265874476317802
+          ],
+          "coercive_up_T": [
+            0.7745158979211567
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 23871.2338017528,
+          "signed_area_muB_T": -23871.2338017528,
+          "max_moment_muB": 2.88375,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 10.539999999999964,
+          "positive_endpoint_muB": [
+            8083.36,
+            8072.82
+          ],
+          "negative_endpoint_muB": -8084.4,
+          "coercive_down_T": [
+            -0.704024252290437
+          ],
+          "coercive_up_T": [
+            0.8074696461296632
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 24681.3554632494,
+          "signed_area_muB_T": -24681.3554632494,
+          "max_moment_muB": 2.88375,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 10.140000000000327,
+          "positive_endpoint_muB": [
+            8072.82,
+            8082.96
+          ],
+          "negative_endpoint_muB": -8083.97,
+          "coercive_down_T": [
+            -0.7212095329084274
+          ],
+          "coercive_up_T": [
+            0.835693838530807
+          ]
+        }
+      ],
+      "VC02": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 23913.154563504,
+          "signed_area_muB_T": -23913.154563504,
+          "max_moment_muB": 2.88382,
+          "min_moment_muB": 1.80262,
+          "closure_muB": 7.8200000000006185,
+          "positive_endpoint_muB": [
+            7915.56,
+            7907.74
+          ],
+          "negative_endpoint_muB": -7919.3,
+          "coercive_down_T": [
+            -0.7149066539547505
+          ],
+          "coercive_up_T": [
+            0.8324594916852992
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 22857.6240828828,
+          "signed_area_muB_T": -22857.6240828828,
+          "max_moment_muB": 2.88382,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 2.2399999999997817,
+          "positive_endpoint_muB": [
+            7907.74,
+            7909.98
+          ],
+          "negative_endpoint_muB": -7918.31,
+          "coercive_down_T": [
+            -0.717828852931258
+          ],
+          "coercive_up_T": [
+            0.7595701051908569
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23594.270282129,
+          "signed_area_muB_T": -23594.270282129,
+          "max_moment_muB": 2.88382,
+          "min_moment_muB": 1.80265,
+          "closure_muB": 12.139999999999418,
+          "positive_endpoint_muB": [
+            7909.98,
+            7897.84
+          ],
+          "negative_endpoint_muB": -7903.73,
+          "coercive_down_T": [
+            -0.7388411318412319
+          ],
+          "coercive_up_T": [
+            0.7849943915143953
+          ]
+        }
+      ],
+      "VC05": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 21373.7462603088,
+          "signed_area_muB_T": -21373.7462603088,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80263,
+          "closure_muB": 5.319999999999709,
+          "positive_endpoint_muB": [
+            7677.58,
+            7672.26
+          ],
+          "negative_endpoint_muB": -7654.44,
+          "coercive_down_T": [
+            -0.7034944647432566
+          ],
+          "coercive_up_T": [
+            0.721238898306209
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 21767.71628572695,
+          "signed_area_muB_T": -21767.71628572695,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80256,
+          "closure_muB": 8.11999999999989,
+          "positive_endpoint_muB": [
+            7672.26,
+            7680.38
+          ],
+          "negative_endpoint_muB": -7677.36,
+          "coercive_down_T": [
+            -0.684841919193752
+          ],
+          "coercive_up_T": [
+            0.7658233452712846
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 22984.8238045053,
+          "signed_area_muB_T": -22984.8238045053,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 16.920000000000073,
+          "positive_endpoint_muB": [
+            7680.38,
+            7663.46
+          ],
+          "negative_endpoint_muB": -7662.31,
+          "coercive_down_T": [
+            -0.7346658765640129
+          ],
+          "coercive_up_T": [
+            0.7920895916530278
+          ]
+        }
+      ],
+      "VC05_r1": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 23683.988393361,
+          "signed_area_muB_T": -23683.988393361,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80262,
+          "closure_muB": 4.510000000000218,
+          "positive_endpoint_muB": [
+            7668.88,
+            7673.39
+          ],
+          "negative_endpoint_muB": -7681.22,
+          "coercive_down_T": [
+            -0.8034263550473245
+          ],
+          "coercive_up_T": [
+            0.7743567386109748
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 23644.8609822478,
+          "signed_area_muB_T": -23644.8609822478,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80263,
+          "closure_muB": 7.160000000000764,
+          "positive_endpoint_muB": [
+            7673.39,
+            7666.23
+          ],
+          "negative_endpoint_muB": -7676.14,
+          "coercive_down_T": [
+            -0.7800430771611175
+          ],
+          "coercive_up_T": [
+            0.7859973970101523
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 22351.10143665025,
+          "signed_area_muB_T": -22351.10143665025,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 20.469999999999345,
+          "positive_endpoint_muB": [
+            7666.23,
+            7645.76
+          ],
+          "negative_endpoint_muB": -7680.6,
+          "coercive_down_T": [
+            -0.7748788833370028
+          ],
+          "coercive_up_T": [
+            0.7120441136093947
+          ]
+        }
+      ],
+      "VC05_r2": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 23443.938255552,
+          "signed_area_muB_T": -23443.938255552,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80257,
+          "closure_muB": 5.539999999999964,
+          "positive_endpoint_muB": [
+            7676.3,
+            7681.84
+          ],
+          "negative_endpoint_muB": -7666.09,
+          "coercive_down_T": [
+            -0.8184140889697201
+          ],
+          "coercive_up_T": [
+            0.7370198543758374
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 24027.8677085699,
+          "signed_area_muB_T": -24027.8677085699,
+          "max_moment_muB": 2.88387,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 5.0600000000004,
+          "positive_endpoint_muB": [
+            7681.84,
+            7676.78
+          ],
+          "negative_endpoint_muB": -7679.81,
+          "coercive_down_T": [
+            -0.8591329173256385
+          ],
+          "coercive_up_T": [
+            0.7331961840335043
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23831.6641790723,
+          "signed_area_muB_T": -23831.6641790723,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80259,
+          "closure_muB": 4.059999999999491,
+          "positive_endpoint_muB": [
+            7676.78,
+            7672.72
+          ],
+          "negative_endpoint_muB": -7674.45,
+          "coercive_down_T": [
+            -0.8339775531436576
+          ],
+          "coercive_up_T": [
+            0.7466179164021557
+          ]
+        }
+      ],
+      "VC08": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 21397.20901146175,
+          "signed_area_muB_T": -21397.20901146175,
+          "max_moment_muB": 2.88386,
+          "min_moment_muB": 1.80263,
+          "closure_muB": 12.149999999999636,
+          "positive_endpoint_muB": [
+            7437.96,
+            7425.81
+          ],
+          "negative_endpoint_muB": -7422.57,
+          "coercive_down_T": [
+            -0.7291945101798608
+          ],
+          "coercive_up_T": [
+            0.7460236239325067
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 21628.0396317605,
+          "signed_area_muB_T": -21628.0396317605,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80262,
+          "closure_muB": 5.3400000000001455,
+          "positive_endpoint_muB": [
+            7425.81,
+            7420.47
+          ],
+          "negative_endpoint_muB": -7387.83,
+          "coercive_down_T": [
+            -0.6904483294321521
+          ],
+          "coercive_up_T": [
+            0.7952813870244699
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23282.3596885762,
+          "signed_area_muB_T": -23282.3596885762,
+          "max_moment_muB": 2.88386,
+          "min_moment_muB": 1.80258,
+          "closure_muB": 17.75,
+          "positive_endpoint_muB": [
+            7420.47,
+            7438.22
+          ],
+          "negative_endpoint_muB": -7416.13,
+          "coercive_down_T": [
+            -0.7390722138549938
+          ],
+          "coercive_up_T": [
+            0.8564373677732017
+          ]
+        }
+      ],
+      "VC11": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 22911.30346672555,
+          "signed_area_muB_T": -22911.30346672555,
+          "max_moment_muB": 2.88387,
+          "min_moment_muB": 1.80253,
+          "closure_muB": 0.6599999999998545,
+          "positive_endpoint_muB": [
+            7192.82,
+            7192.16
+          ],
+          "negative_endpoint_muB": -7195.2,
+          "coercive_down_T": [
+            -0.7540448998075066
+          ],
+          "coercive_up_T": [
+            0.8744089594594594
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 21819.4935719348,
+          "signed_area_muB_T": -21819.4935719348,
+          "max_moment_muB": 2.88387,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 1.0600000000004002,
+          "positive_endpoint_muB": [
+            7192.16,
+            7193.22
+          ],
+          "negative_endpoint_muB": -7170.06,
+          "coercive_down_T": [
+            -0.7401646932833004
+          ],
+          "coercive_up_T": [
+            0.8066362790154112
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23135.74890932485,
+          "signed_area_muB_T": -23135.74890932485,
+          "max_moment_muB": 2.88387,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 21.039999999999964,
+          "positive_endpoint_muB": [
+            7193.22,
+            7172.18
+          ],
+          "negative_endpoint_muB": -7193.1,
+          "coercive_down_T": [
+            -0.7540623639007187
+          ],
+          "coercive_up_T": [
+            0.883694118755037
+          ]
+        }
+      ],
+      "VR02": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 24223.7449836912,
+          "signed_area_muB_T": -24223.7449836912,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80263,
+          "closure_muB": 1.6500000000005457,
+          "positive_endpoint_muB": [
+            7918.09,
+            7916.44
+          ],
+          "negative_endpoint_muB": -7916.86,
+          "coercive_down_T": [
+            -0.7464179851199816
+          ],
+          "coercive_up_T": [
+            0.8141759768831182
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 22860.9702736322,
+          "signed_area_muB_T": -22860.9702736322,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80261,
+          "closure_muB": 43.75999999999931,
+          "positive_endpoint_muB": [
+            7916.44,
+            7872.68
+          ],
+          "negative_endpoint_muB": -7911.3,
+          "coercive_down_T": [
+            -0.7083910435319625
+          ],
+          "coercive_up_T": [
+            0.7699128851578392
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 24446.4431316354,
+          "signed_area_muB_T": -24446.4431316354,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 42.659999999999854,
+          "positive_endpoint_muB": [
+            7872.68,
+            7915.34
+          ],
+          "negative_endpoint_muB": -7891.28,
+          "coercive_down_T": [
+            -0.7882170880325542
+          ],
+          "coercive_up_T": [
+            0.7945638990229668
+          ]
+        }
+      ],
+      "VR05": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 24970.200349291048,
+          "signed_area_muB_T": -24970.200349291048,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80253,
+          "closure_muB": 25.649999999999636,
+          "positive_endpoint_muB": [
+            7651.01,
+            7676.66
+          ],
+          "negative_endpoint_muB": -7671.43,
+          "coercive_down_T": [
+            -0.7486061325983864
+          ],
+          "coercive_up_T": [
+            0.907596027391784
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 24044.3205883219,
+          "signed_area_muB_T": -24044.3205883219,
+          "max_moment_muB": 2.88382,
+          "min_moment_muB": 1.80259,
+          "closure_muB": 15.899999999999636,
+          "positive_endpoint_muB": [
+            7676.66,
+            7660.76
+          ],
+          "negative_endpoint_muB": -7667.17,
+          "coercive_down_T": [
+            -0.771940487689282
+          ],
+          "coercive_up_T": [
+            0.8264244340468867
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23712.6344350201,
+          "signed_area_muB_T": -23712.6344350201,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80262,
+          "closure_muB": 7.369999999999891,
+          "positive_endpoint_muB": [
+            7660.76,
+            7668.13
+          ],
+          "negative_endpoint_muB": -7669.3,
+          "coercive_down_T": [
+            -0.7146508928743787
+          ],
+          "coercive_up_T": [
+            0.8623580115000083
+          ]
+        }
+      ],
+      "VR05_r1": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 25193.2058374117,
+          "signed_area_muB_T": -25193.2058374117,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80263,
+          "closure_muB": 6.210000000000036,
+          "positive_endpoint_muB": [
+            7680.15,
+            7673.94
+          ],
+          "negative_endpoint_muB": -7671.64,
+          "coercive_down_T": [
+            -0.8402176373440049
+          ],
+          "coercive_up_T": [
+            0.8307362531402129
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 24085.0191315587,
+          "signed_area_muB_T": -24085.0191315587,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 5.3200000000006185,
+          "positive_endpoint_muB": [
+            7673.94,
+            7679.26
+          ],
+          "negative_endpoint_muB": -7675.94,
+          "coercive_down_T": [
+            -0.8060529860540071
+          ],
+          "coercive_up_T": [
+            0.7928147649697393
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 24478.8124289872,
+          "signed_area_muB_T": -24478.8124289872,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80258,
+          "closure_muB": 1.1799999999993815,
+          "positive_endpoint_muB": [
+            7679.26,
+            7680.44
+          ],
+          "negative_endpoint_muB": -7671.57,
+          "coercive_down_T": [
+            -0.8030291319453363
+          ],
+          "coercive_up_T": [
+            0.8237041856662186
+          ]
+        }
+      ],
+      "VR05_r2": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 26796.8494897486,
+          "signed_area_muB_T": -26796.8494897486,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80257,
+          "closure_muB": 33.06999999999971,
+          "positive_endpoint_muB": [
+            7679.4,
+            7646.33
+          ],
+          "negative_endpoint_muB": -7670.47,
+          "coercive_down_T": [
+            -0.892986606120153
+          ],
+          "coercive_up_T": [
+            0.8738207640458024
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 26923.7424808387,
+          "signed_area_muB_T": -26923.7424808387,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.8026,
+          "closure_muB": 27.44000000000051,
+          "positive_endpoint_muB": [
+            7646.33,
+            7673.77
+          ],
+          "negative_endpoint_muB": -7676.53,
+          "coercive_down_T": [
+            -0.9040529614915951
+          ],
+          "coercive_up_T": [
+            0.8683768988855423
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 27059.2449820918,
+          "signed_area_muB_T": -27059.2449820918,
+          "max_moment_muB": 2.88381,
+          "min_moment_muB": 1.80264,
+          "closure_muB": 3.6099999999996726,
+          "positive_endpoint_muB": [
+            7673.77,
+            7677.38
+          ],
+          "negative_endpoint_muB": -7674.4,
+          "coercive_down_T": [
+            -0.8402102551647035
+          ],
+          "coercive_up_T": [
+            0.9406150208398856
+          ]
+        }
+      ],
+      "VR08": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 22662.0324873327,
+          "signed_area_muB_T": -22662.0324873327,
+          "max_moment_muB": 2.88385,
+          "min_moment_muB": 1.80257,
+          "closure_muB": 20.720000000000255,
+          "positive_endpoint_muB": [
+            7432.21,
+            7411.49
+          ],
+          "negative_endpoint_muB": -7433.73,
+          "coercive_down_T": [
+            -0.7684891864484023
+          ],
+          "coercive_up_T": [
+            0.7846584901830371
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 24190.6592738588,
+          "signed_area_muB_T": -24190.6592738588,
+          "max_moment_muB": 2.88384,
+          "min_moment_muB": 1.80258,
+          "closure_muB": 23.350000000000364,
+          "positive_endpoint_muB": [
+            7411.49,
+            7434.84
+          ],
+          "negative_endpoint_muB": -7431.3,
+          "coercive_down_T": [
+            -0.7728912945784248
+          ],
+          "coercive_up_T": [
+            0.8819424188321352
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 23015.94386640645,
+          "signed_area_muB_T": -23015.94386640645,
+          "max_moment_muB": 2.88384,
+          "min_moment_muB": 1.80259,
+          "closure_muB": 14.489999999999782,
+          "positive_endpoint_muB": [
+            7434.84,
+            7420.35
+          ],
+          "negative_endpoint_muB": -7425.45,
+          "coercive_down_T": [
+            -0.7740840807977608
+          ],
+          "coercive_up_T": [
+            0.8024467624646525
+          ]
+        }
+      ],
+      "VR11": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 22177.11040536565,
+          "signed_area_muB_T": -22177.11040536565,
+          "max_moment_muB": 2.88388,
+          "min_moment_muB": 1.80256,
+          "closure_muB": 2.119999999999891,
+          "positive_endpoint_muB": [
+            7184.35,
+            7186.47
+          ],
+          "negative_endpoint_muB": -7180.04,
+          "coercive_down_T": [
+            -0.779285410317674
+          ],
+          "coercive_up_T": [
+            0.7974877286645595
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 22064.9624115511,
+          "signed_area_muB_T": -22064.9624115511,
+          "max_moment_muB": 2.88388,
+          "min_moment_muB": 1.80252,
+          "closure_muB": 2.199999999999818,
+          "positive_endpoint_muB": [
+            7186.47,
+            7184.27
+          ],
+          "negative_endpoint_muB": -7192.3,
+          "coercive_down_T": [
+            -0.7880407072518395
+          ],
+          "coercive_up_T": [
+            0.7874312478642131
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 22632.0293915999,
+          "signed_area_muB_T": -22632.0293915999,
+          "max_moment_muB": 2.88387,
+          "min_moment_muB": 1.80253,
+          "closure_muB": 3.199999999999818,
+          "positive_endpoint_muB": [
+            7184.27,
+            7187.47
+          ],
+          "negative_endpoint_muB": -7192.12,
+          "coercive_down_T": [
+            -0.7857078158510669
+          ],
+          "coercive_up_T": [
+            0.8187582340621197
+          ]
+        }
+      ]
+    },
+    "concentration": {
+      "VC02": {
+        "area": 23225.9471825059,
+        "percent": -4.3266382530594
+      },
+      "VC05": {
+        "area": 22376.270045116125,
+        "percent": -7.8266663679440684
+      },
+      "VC08": {
+        "area": 22455.19966016835,
+        "percent": -7.501535962966399
+      },
+      "VC11": {
+        "area": 22477.621240629825,
+        "percent": -7.409175984638161
+      },
+      "VR02": {
+        "area": 23653.706702633797,
+        "percent": -2.5645920816671164
+      },
+      "VR05": {
+        "area": 23878.477511671,
+        "percent": -1.6387060993134472
+      },
+      "VR08": {
+        "area": 23603.301570132626,
+        "percent": -2.7722231607268055
+      },
+      "VR11": {
+        "area": 22348.4959015755,
+        "percent": -7.941074863808339
+      }
+    },
+    "repeats_05": {
+      "VC": {
+        "names": [
+          "VC05",
+          "VC05_r1",
+          "VC05_r2"
+        ],
+        "areas": [
+          [
+            21373.7462603088,
+            21767.71628572695,
+            22984.8238045053
+          ],
+          [
+            23683.988393361,
+            23644.8609822478,
+            22351.10143665025
+          ],
+          [
+            23443.938255552,
+            24027.8677085699,
+            23831.6641790723
+          ]
+        ],
+        "cycle_means": [
+          22833.8909697406,
+          23146.81499218155,
+          23055.86314007595
+        ],
+        "late_seed_means": [
+          22376.270045116125,
+          22997.981209449026,
+          23929.765943821098
+        ],
+        "late_mean": 23101.339066128752,
+        "late_sd": 781.8884266481772,
+        "late_vs_V0_pct": -4.839929586285862
+      },
+      "VR": {
+        "names": [
+          "VR05",
+          "VR05_r1",
+          "VR05_r2"
+        ],
+        "areas": [
+          [
+            24970.200349291048,
+            24044.3205883219,
+            23712.6344350201
+          ],
+          [
+            25193.2058374117,
+            24085.0191315587,
+            24478.8124289872
+          ],
+          [
+            26796.8494897486,
+            26923.7424808387,
+            27059.2449820918
+          ]
+        ],
+        "cycle_means": [
+          25653.418558817113,
+          25017.694066906435,
+          25083.5639486997
+        ],
+        "late_seed_means": [
+          23878.477511671,
+          24281.91578027295,
+          26991.49373146525
+        ],
+        "late_mean": 25050.62900780307,
+        "late_sd": 1692.899145197476,
+        "late_vs_V0_pct": 3.1896728352657666
+      }
+    },
+    "repeats_VR_above_VC_pct": [
+      12.347994447433152,
+      8.082663102274878,
+      8.794729550155832
+    ],
+    "repeats_late_VR_above_VC_pct": 8.437995460325375,
+    "v0_late_mean": 24276.2946325011,
+    "legacy_first_area": 25006.342153529098,
+    "current_first_area": 23713.833333307706
+  },
+  "moving_fixed_moment": {
+    "V0_saturation_muB": 7744.5504,
+    "cases": [
+      {
+        "angle": 0,
+        "config": "V0",
+        "area": [
+          3.1814965133960182,
+          3.0769394948730424,
+          2.986749467837731
+        ],
+        "diagnostic": false,
+        "drift": 0.0901900270353111,
+        "closure": [
+          8.700000000005925e-05,
+          0.00013900000000000023,
+          0.00012399999999990197
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 0.0,
+        "relative_V0_pct_2": 0.0,
+        "raw_area_3_muB_T": 23131.031785842486
+      },
+      {
+        "angle": 0,
+        "config": "VC02",
+        "area": [
+          3.109156970628724,
+          3.2196638524760948,
+          3.247326996269143
+        ],
+        "diagnostic": true,
+        "drift": 0.02823503394825,
+        "closure": [
+          0.0005630000000000912,
+          2.599999999997049e-05,
+          0.0009590000000000432
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 8.724452159024176,
+        "relative_V0_pct_2": 4.638516871744369,
+        "raw_area_3_muB_T": 25149.08758788699
+      },
+      {
+        "angle": 0,
+        "config": "VR02",
+        "area": [
+          3.3900665583366365,
+          3.0979334128906055,
+          3.312130712883814
+        ],
+        "diagnostic": false,
+        "drift": 0.2186254780793062,
+        "closure": [
+          0.0009040000000000159,
+          0.0008329999999999727,
+          0.0009409999999999696
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 10.894159304283523,
+        "relative_V0_pct_2": 0.6822986949384102,
+        "raw_area_3_muB_T": 25650.963237316628
+      },
+      {
+        "angle": 0,
+        "config": "VC05",
+        "area": [
+          3.213802812571968,
+          3.0762055760535616,
+          3.203793796322796
+        ],
+        "diagnostic": true,
+        "drift": 0.13427067273156856,
+        "closure": [
+          0.001758999999999955,
+          0.0005230000000000512,
+          0.001423000000000063
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 7.266907747779561,
+        "relative_V0_pct_2": -0.023852234361565472,
+        "raw_area_3_muB_T": 24811.94252682923
+      },
+      {
+        "angle": 0,
+        "config": "VR05",
+        "area": [
+          3.0525246702031144,
+          3.088499347165644,
+          3.0606393003766668
+        ],
+        "diagnostic": true,
+        "drift": 0.02931922098133466,
+        "closure": [
+          0.00045600000000001195,
+          0.0016450000000000076,
+          0.0017740000000000533
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 2.473921342737495,
+        "relative_V0_pct_2": 0.3756931948731168,
+        "raw_area_3_muB_T": 23703.275317987835
+      },
+      {
+        "angle": 0,
+        "config": "VC08",
+        "area": [
+          3.0010146450255624,
+          3.005924090094455,
+          2.9960091166768996
+        ],
+        "diagnostic": true,
+        "drift": 0.010775518280211838,
+        "closure": [
+          0.0020259999999999723,
+          0.002858000000000027,
+          0.0005190000000000472
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 0.31002429024862277,
+        "relative_V0_pct_2": -2.307988340262046,
+        "raw_area_3_muB_T": 23202.74360296373
+      },
+      {
+        "angle": 0,
+        "config": "VR08",
+        "area": [
+          3.0197985468249575,
+          2.9898750243477523,
+          3.023562444366666
+        ],
+        "diagnostic": true,
+        "drift": 0.03661123383187581,
+        "closure": [
+          0.00028799999999995496,
+          8.099999999999774e-05,
+          0.00018799999999996597
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 1.2325431685968002,
+        "relative_V0_pct_2": -2.829580193902459,
+        "raw_area_3_muB_T": 23416.13173794484
+      },
+      {
+        "angle": 0,
+        "config": "VC11",
+        "area": [
+          2.855865030848264,
+          2.7632176168864993,
+          2.671100088630724
+        ],
+        "diagnostic": true,
+        "drift": 0.10349745697397816,
+        "closure": [
+          0.00015900000000002024,
+          0.0013560000000000239,
+          0.0011240000000000139
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -10.568324615305691,
+        "relative_V0_pct_2": -10.195906630900053,
+        "raw_area_3_muB_T": 20686.46925984511
+      },
+      {
+        "angle": 0,
+        "config": "VR11",
+        "area": [
+          2.992782775568691,
+          2.9416337962365535,
+          2.725294478395034
+        ],
+        "diagnostic": false,
+        "drift": 0.24306524137200514,
+        "closure": [
+          0.0015800000000000258,
+          0.0021930000000000005,
+          0.00016599999999999948
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -8.753830619478709,
+        "relative_V0_pct_2": -4.39741174182795,
+        "raw_area_3_muB_T": 21106.180442772053
+      },
+      {
+        "angle": 45,
+        "config": "V0",
+        "area": [
+          1.020973286948536,
+          1.0527991185769918,
+          1.0248277326523523
+        ],
+        "diagnostic": false,
+        "drift": 0.02797138592463977,
+        "closure": [
+          0.016495999999999955,
+          0.005866999999999956,
+          0.013433000000000028
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "relative_V0_pct_3": 0.0,
+        "relative_V0_pct_2": 0.0,
+        "raw_area_3_muB_T": 7936.830026843868
+      },
+      {
+        "angle": 45,
+        "config": "VC02",
+        "area": [
+          1.007220026378969,
+          1.0367517565432287,
+          0.978982238933943
+        ],
+        "diagnostic": false,
+        "drift": 0.05896380769571463,
+        "closure": [
+          0.015378000000000003,
+          0.00011399999999994748,
+          0.010737999999999914
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -4.473482933542083,
+        "relative_V0_pct_2": -1.5242567884605984,
+        "raw_area_3_muB_T": 7581.7772901287635
+      },
+      {
+        "angle": 45,
+        "config": "VR02",
+        "area": [
+          0.9986076439313789,
+          1.0210698166325538,
+          1.0088001328230085
+        ],
+        "diagnostic": false,
+        "drift": 0.012523339411041778,
+        "closure": [
+          0.02101900000000001,
+          0.00542699999999996,
+          0.0009890000000000176
+        ],
+        "zero_crossings": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -1.563931119219697,
+        "relative_V0_pct_2": -3.013803999696041,
+        "raw_area_3_muB_T": 7812.703472174484
+      },
+      {
+        "angle": 45,
+        "config": "VC05",
+        "area": [
+          0.9656181375509985,
+          1.011352311211944,
+          0.945650884692625
+        ],
+        "diagnostic": false,
+        "drift": 0.06914254873653047,
+        "closure": [
+          0.02162200000000003,
+          0.012183999999999973,
+          0.0023050000000000015
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -7.725868986274397,
+        "relative_V0_pct_2": -3.9368201049663765,
+        "raw_area_3_muB_T": 7323.6409373066235
+      },
+      {
+        "angle": 45,
+        "config": "VR05",
+        "area": [
+          1.0022848082611955,
+          1.0014952304669538,
+          1.0071315739348057
+        ],
+        "diagnostic": false,
+        "drift": 0.005931547815133165,
+        "closure": [
+          0.02027599999999996,
+          0.013652999999999915,
+          0.02237699999999998
+        ],
+        "zero_crossings": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "relative_V0_pct_3": -1.7267447155969617,
+        "relative_V0_pct_2": -4.873093755946778,
+        "raw_area_3_muB_T": 7799.781233769429
+      },
+      {
+        "angle": 45,
+        "config": "VC08",
+        "area": [
+          0.9355186483480977,
+          0.9344726708538501,
+          0.9865449961391252
+        ],
+        "diagnostic": false,
+        "drift": 0.05659181012135539,
+        "closure": [
+          0.028343000000000007,
+          0.008749999999999925,
+          0.013801999999999981
+        ],
+        "zero_crossings": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -3.735528937546184,
+        "relative_V0_pct_2": -11.239223669096232,
+        "raw_area_3_muB_T": 7640.34744446726
+      },
+      {
+        "angle": 45,
+        "config": "VR08",
+        "area": [
+          0.9407857599897498,
+          0.9495121834795349,
+          0.9389202604807265
+        ],
+        "diagnostic": false,
+        "drift": 0.011511221976064023,
+        "closure": [
+          0.0015039999999999498,
+          0.00035199999999990794,
+          0.013267999999999947
+        ],
+        "zero_crossings": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -8.38262562911808,
+        "relative_V0_pct_2": -9.810697337690023,
+        "raw_area_3_muB_T": 7271.515278874115
+      },
+      {
+        "angle": 45,
+        "config": "VC11",
+        "area": [
+          0.9436853266477523,
+          0.8557452233722773,
+          0.9148191893969242
+        ],
+        "diagnostic": false,
+        "drift": 0.06637179017593586,
+        "closure": [
+          0.026926999999999923,
+          0.0065189999999999415,
+          0.020386000000000015
+        ],
+        "zero_crossings": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -10.734344880647939,
+        "relative_V0_pct_2": -18.71714097472469,
+        "raw_area_3_muB_T": 7084.863319171625
+      },
+      {
+        "angle": 45,
+        "config": "VR11",
+        "area": [
+          0.9187806194209778,
+          0.9279466242246235,
+          0.9069728024836177
+        ],
+        "diagnostic": false,
+        "drift": 0.023564866039309518,
+        "closure": [
+          0.025515999999999983,
+          0.00903200000000004,
+          0.007626000000000022
+        ],
+        "zero_crossings": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": -11.499974719040317,
+        "relative_V0_pct_2": -11.859099437803888,
+        "raw_area_3_muB_T": 7024.096580263622
+      },
+      {
+        "angle": 90,
+        "config": "V0",
+        "area": [
+          0.148617122638804,
+          0.23837134738643573,
+          0.14073464115126766
+        ],
+        "diagnostic": false,
+        "drift": 0.0976367062351684,
+        "closure": [
+          0.006732999999999989,
+          0.0026119999999999477,
+          0.009206999999999965
+        ],
+        "zero_crossings": [
+          [
+            1,
+            9
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "relative_V0_pct_3": 0.0,
+        "relative_V0_pct_2": 0.0,
+        "raw_area_3_muB_T": 1089.9265214219065
+      },
+      {
+        "angle": 90,
+        "config": "VC02",
+        "area": [
+          0.1263245173910693,
+          0.13281963041261802,
+          0.15515924991755325
+        ],
+        "diagnostic": false,
+        "drift": 0.022801454521280684,
+        "closure": [
+          0.0028850000000000264,
+          0.002842000000000011,
+          0.002846000000000015
+        ],
+        "zero_crossings": [
+          [
+            5,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 10.249508328785527,
+        "relative_V0_pct_2": -44.280370997233376,
+        "raw_area_3_muB_T": 1201.638631012687
+      },
+      {
+        "angle": 90,
+        "config": "VR02",
+        "area": [
+          0.17029687678408967,
+          0.12357261043421608,
+          0.0731798353569012
+        ],
+        "diagnostic": false,
+        "drift": 0.05143456310313077,
+        "closure": [
+          0.00019900000000006024,
+          0.0005950000000000122,
+          0.0003290000000000237
+        ],
+        "zero_crossings": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "relative_V0_pct_3": -48.00154762305866,
+        "relative_V0_pct_2": -48.159620781147694,
+        "raw_area_3_muB_T": 566.7449231852233
+      },
+      {
+        "angle": 90,
+        "config": "VC05",
+        "area": [
+          0.12031368912662166,
+          0.1274434462570937,
+          0.20181200621822648
+        ],
+        "diagnostic": false,
+        "drift": 0.07826362461195935,
+        "closure": [
+          2.999999999997449e-05,
+          0.0017139999999999933,
+          0.0015089999999999826
+        ],
+        "zero_crossings": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 43.39895605468609,
+        "relative_V0_pct_2": -46.535752868616065,
+        "raw_area_3_muB_T": 1562.9432534821683
+      },
+      {
+        "angle": 90,
+        "config": "VR05",
+        "area": [
+          0.13477301640775696,
+          0.17718573738424348,
+          0.22724663832429315
+        ],
+        "diagnostic": false,
+        "drift": 0.05268284824872471,
+        "closure": [
+          0.006000999999999923,
+          0.002042999999999906,
+          0.0009799999999999809
+        ],
+        "zero_crossings": [
+          [
+            1,
+            9
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "relative_V0_pct_3": 61.47171475716393,
+        "relative_V0_pct_2": -25.668189852952917,
+        "raw_area_3_muB_T": 1759.9230437330598
+      },
+      {
+        "angle": 90,
+        "config": "VC08",
+        "area": [
+          0.10768645384759523,
+          0.24707174466278037,
+          0.17335704186892353
+        ],
+        "diagnostic": false,
+        "drift": 0.08011258265898413,
+        "closure": [
+          0.003114000000000061,
+          0.003290000000000015,
+          0.001727000000000034
+        ],
+        "zero_crossings": [
+          [
+            3,
+            25
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            13,
+            3
+          ]
+        ],
+        "relative_V0_pct_3": 23.18007879992525,
+        "relative_V0_pct_2": 3.6499341769629767,
+        "raw_area_3_muB_T": 1342.5723479487885
+      },
+      {
+        "angle": 90,
+        "config": "VR08",
+        "area": [
+          0.11292205833560776,
+          0.14313242710890783,
+          0.13069123392337034
+        ],
+        "diagnostic": false,
+        "drift": 0.01352099485824454,
+        "closure": [
+          0.002898999999999985,
+          0.00041400000000002546,
+          0.0009170000000000567
+        ],
+        "zero_crossings": [
+          [
+            5,
+            5
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "relative_V0_pct_3": -7.13641442202011,
+        "relative_V0_pct_2": -39.95401348431836,
+        "raw_area_3_muB_T": 1012.1448479577314
+      },
+      {
+        "angle": 90,
+        "config": "VC11",
+        "area": [
+          0.14769832068391509,
+          0.11152530214624057,
+          0.11431435211225027
+        ],
+        "diagnostic": false,
+        "drift": 0.003133601002122788,
+        "closure": [
+          0.0010139999999999594,
+          0.004017999999999966,
+          0.0019520000000000648
+        ],
+        "zero_crossings": [
+          [
+            3,
+            1
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "relative_V0_pct_3": -18.77312424495382,
+        "relative_V0_pct_2": -53.21362933547491,
+        "raw_area_3_muB_T": 885.3132613766687
+      },
+      {
+        "angle": 90,
+        "config": "VR11",
+        "area": [
+          0.1364941942310579,
+          0.17238693038563602,
+          0.16124146767734016
+        ],
+        "diagnostic": false,
+        "drift": 0.012522340416082689,
+        "closure": [
+          0.001755000000000062,
+          0.0019689999999999985,
+          0.0009629999999999361
+        ],
+        "zero_crossings": [
+          [
+            1,
+            3
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "relative_V0_pct_3": 14.57127140718033,
+        "relative_V0_pct_2": -27.681354208158695,
+        "raw_area_3_muB_T": 1248.7426729971319
+      }
+    ],
+    "passed": 6
+  },
+  "pure_Fe": {
+    "phase_reset_work_eV": [
+      0.8000781211957032,
+      0.8175011536586502,
+      0.8479021313423202
+    ],
+    "continuous_work_eV": 7.114697646234321,
+    "continuous_nominal_cycles": 9,
+    "old_mean_work_eV": 0.8218271353988912,
+    "new_mean_work_eV": 0.7905219606927023,
+    "change_percent": -3.8092164833416264,
+    "phase_reset_polygon_area_T": [
+      2.8022545949058832,
+      2.8322728425543002,
+      3.0860774326100873
+    ],
+    "continuous_measured_blocks": 200
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "pairs": {
+    "Fe-Fe": {
+      "sample_count": 30,
+      "train_RMSE_meV": 0.07027485716149445,
+      "nested_outer_RMSE_meV": 0.29764911803605204,
+      "selection": {
+        "K": 12,
+        "sigma": 0.4,
+        "lambda": 9.999999999999999e-05,
+        "CV_mean_meV": 0.11842955018887114,
+        "CV_SE_meV": 0.026281269977829303,
+        "fold_RMSE_meV": [
+          0.19475883312682016,
+          0.06796071444354475,
+          0.1078907401310542,
+          0.05971778932869195,
+          0.1618196739142446
+        ],
+        "mean_curvature": 1211.6741948689546,
+        "candidate_count": 270,
+        "minimum_CV_mean_meV": 0.10431004199251077,
+        "one_SE_threshold_meV": 0.12276025494555055
+      },
+      "analytic_derivative_relative_check_error": 2.0415487122405706e-09,
+      "per_shell": [
+        {
+          "shell": 2,
+          "RMSE_meV": 0.07398292230863582
+        },
+        {
+          "shell": 3,
+          "RMSE_meV": 0.050432947135722585
+        },
+        {
+          "shell": 5,
+          "RMSE_meV": 0.10967437856503169
+        },
+        {
+          "shell": 6,
+          "RMSE_meV": 0.03404144217709458
+        },
+        {
+          "shell": 8,
+          "RMSE_meV": 0.061830074218588035
+        },
+        {
+          "shell": 9,
+          "RMSE_meV": 0.06785374836581981
+        }
+      ],
+      "partial_exchange_sums": [
+        {
+          "case": "a098",
+          "raw_pair_partial_exchange_sum_meV": 8.811031712459414,
+          "fit_pair_partial_exchange_sum_meV": 12.31442647081023,
+          "relative_error": 0.3976145896055249
+        },
+        {
+          "case": "a099",
+          "raw_pair_partial_exchange_sum_meV": 10.907555130929104,
+          "fit_pair_partial_exchange_sum_meV": 11.740101287636676,
+          "relative_error": 0.07632747638807083
+        },
+        {
+          "case": "a100",
+          "raw_pair_partial_exchange_sum_meV": 13.444879394403731,
+          "fit_pair_partial_exchange_sum_meV": 11.678071958268735,
+          "relative_error": 0.1314111777655967
+        },
+        {
+          "case": "a101",
+          "raw_pair_partial_exchange_sum_meV": 12.082130384220534,
+          "fit_pair_partial_exchange_sum_meV": 11.737155659025017,
+          "relative_error": 0.02855247495475297
+        },
+        {
+          "case": "a102",
+          "raw_pair_partial_exchange_sum_meV": 13.857025433049724,
+          "fit_pair_partial_exchange_sum_meV": 11.604020712119297,
+          "relative_error": 0.16258934731814045
+        }
+      ],
+      "fit_quality_gate_passed": false
+    },
+    "Fe-Co": {
+      "sample_count": 20,
+      "train_RMSE_meV": 0.03339702277402027,
+      "nested_outer_RMSE_meV": 0.12422505507164706,
+      "selection": {
+        "K": 8,
+        "sigma": 0.6,
+        "lambda": 9.999999999999999e-06,
+        "CV_mean_meV": 0.0557378394243059,
+        "CV_SE_meV": 0.01562735116292519,
+        "fold_RMSE_meV": [
+          0.10937933166305117,
+          0.06635964578586682,
+          0.018664406965415103,
+          0.03348363898482673,
+          0.0508021737223697
+        ],
+        "mean_curvature": 7405.000191764486,
+        "candidate_count": 162,
+        "minimum_CV_mean_meV": 0.0557378394243059,
+        "one_SE_threshold_meV": 0.07136519058723109
+      },
+      "analytic_derivative_relative_check_error": 2.694139704900133e-09,
+      "per_shell": [
+        {
+          "shell": 1,
+          "RMSE_meV": 0.06171838202888334
+        },
+        {
+          "shell": 4,
+          "RMSE_meV": 0.02260432370300686
+        },
+        {
+          "shell": 7,
+          "RMSE_meV": 0.009619192412905186
+        },
+        {
+          "shell": 10,
+          "RMSE_meV": 0.00698580901998561
+        }
+      ],
+      "partial_exchange_sums": [
+        {
+          "case": "a098",
+          "raw_pair_partial_exchange_sum_meV": 578.4684093080464,
+          "fit_pair_partial_exchange_sum_meV": 577.2587271507899,
+          "relative_error": 0.002091181018343685
+        },
+        {
+          "case": "a099",
+          "raw_pair_partial_exchange_sum_meV": 566.8234955212541,
+          "fit_pair_partial_exchange_sum_meV": 569.8888958127275,
+          "relative_error": 0.005408033216150256
+        },
+        {
+          "case": "a100",
+          "raw_pair_partial_exchange_sum_meV": 559.7068527447178,
+          "fit_pair_partial_exchange_sum_meV": 560.3970133816871,
+          "relative_error": 0.0012330751956757787
+        },
+        {
+          "case": "a101",
+          "raw_pair_partial_exchange_sum_meV": 548.2496068295194,
+          "fit_pair_partial_exchange_sum_meV": 548.970954178647,
+          "relative_error": 0.001315727982550037
+        },
+        {
+          "case": "a102",
+          "raw_pair_partial_exchange_sum_meV": 539.0982491188188,
+          "fit_pair_partial_exchange_sum_meV": 535.7972092930111,
+          "relative_error": 0.006123262005030481
+        }
+      ],
+      "fit_quality_gate_passed": true
+    },
+    "Co-Co": {
+      "sample_count": 30,
+      "train_RMSE_meV": 0.02134987097247212,
+      "nested_outer_RMSE_meV": 0.08646909473085175,
+      "selection": {
+        "K": 10,
+        "sigma": 0.25,
+        "lambda": 9.999999999999999e-06,
+        "CV_mean_meV": 0.029018143466959762,
+        "CV_SE_meV": 0.0035659325878748256,
+        "fold_RMSE_meV": [
+          0.03740395140890427,
+          0.022322624235244504,
+          0.021319990031127476,
+          0.026460737582463437,
+          0.03758341407705911
+        ],
+        "mean_curvature": 1121.2979279768276,
+        "candidate_count": 270,
+        "minimum_CV_mean_meV": 0.028924767015969476,
+        "one_SE_threshold_meV": 0.03310693667153189
+      },
+      "analytic_derivative_relative_check_error": 1.8425943417158462e-09,
+      "per_shell": [
+        {
+          "shell": 2,
+          "RMSE_meV": 0.019769752579072732
+        },
+        {
+          "shell": 3,
+          "RMSE_meV": 0.011801800526425661
+        },
+        {
+          "shell": 5,
+          "RMSE_meV": 0.004585944772181316
+        },
+        {
+          "shell": 6,
+          "RMSE_meV": 0.03287915521185425
+        },
+        {
+          "shell": 8,
+          "RMSE_meV": 0.024626742426840542
+        },
+        {
+          "shell": 9,
+          "RMSE_meV": 0.022276223896506887
+        }
+      ],
+      "partial_exchange_sums": [
+        {
+          "case": "a098",
+          "raw_pair_partial_exchange_sum_meV": 28.923232205178202,
+          "fit_pair_partial_exchange_sum_meV": 30.358469833207323,
+          "relative_error": 0.04962231115276828
+        },
+        {
+          "case": "a099",
+          "raw_pair_partial_exchange_sum_meV": 27.729864970770514,
+          "fit_pair_partial_exchange_sum_meV": 28.755870027329458,
+          "relative_error": 0.037000001898330005
+        },
+        {
+          "case": "a100",
+          "raw_pair_partial_exchange_sum_meV": 26.827163280401933,
+          "fit_pair_partial_exchange_sum_meV": 26.826348628566524,
+          "relative_error": 3.036667823928969e-05
+        },
+        {
+          "case": "a101",
+          "raw_pair_partial_exchange_sum_meV": 25.180012573379447,
+          "fit_pair_partial_exchange_sum_meV": 24.622092094482557,
+          "relative_error": 0.022157275627682903
+        },
+        {
+          "case": "a102",
+          "raw_pair_partial_exchange_sum_meV": 23.984666779816873,
+          "fit_pair_partial_exchange_sum_meV": 22.228211333920672,
+          "relative_error": 0.07323243061997677
+        }
+      ],
+      "fit_quality_gate_passed": true
+    }
+  },
+  "all_fit_quality_gates_passed": false,
+  "full_origin_exchange_sums": [
+    {
+      "case": "a098",
+      "origin_element": "Fe",
+      "raw_sum_meV": 298.0452363664826,
+      "fit_sum_meV": 300.9437900462052,
+      "relative_error": 0.00972521391403318
+    },
+    {
+      "case": "a098",
+      "origin_element": "Co",
+      "raw_sum_meV": 318.15743685920137,
+      "fit_sum_meV": 318.9878334086023,
+      "relative_error": 0.0026100177245531532
+    },
+    {
+      "case": "a099",
+      "origin_element": "Fe",
+      "raw_sum_meV": 294.31930289155616,
+      "fit_sum_meV": 296.6845491940004,
+      "relative_error": 0.008036327482454402
+    },
+    {
+      "case": "a099",
+      "origin_element": "Co",
+      "raw_sum_meV": 311.1416127313976,
+      "fit_sum_meV": 313.7003179336932,
+      "relative_error": 0.008223603329151993
+    },
+    {
+      "case": "a100",
+      "origin_element": "Fe",
+      "raw_sum_meV": 293.29830576676267,
+      "fit_sum_meV": 291.8765786491123,
+      "relative_error": 0.004847375827601883
+    },
+    {
+      "case": "a100",
+      "origin_element": "Co",
+      "raw_sum_meV": 306.68058965276083,
+      "fit_sum_meV": 307.02485531941005,
+      "relative_error": 0.0011225544695835368
+    },
+    {
+      "case": "a101",
+      "origin_element": "Fe",
+      "raw_sum_meV": 286.20693379898023,
+      "fit_sum_meV": 286.22263274834853,
+      "relative_error": 5.485174366644188e-05
+    },
+    {
+      "case": "a101",
+      "origin_element": "Co",
+      "raw_sum_meV": 299.3048159881391,
+      "fit_sum_meV": 299.1075691838061,
+      "relative_error": 0.0006590164734964908
+    },
+    {
+      "case": "a102",
+      "origin_element": "Fe",
+      "raw_sum_meV": 283.4061499924591,
+      "fit_sum_meV": 279.5026253586248,
+      "relative_error": 0.013773605950111435
+    },
+    {
+      "case": "a102",
+      "origin_element": "Co",
+      "raw_sum_meV": 293.53379133922624,
+      "fit_sum_meV": 290.1268159804262,
+      "relative_error": 0.011606756902692368
+    }
+  ],
+  "quality_thresholds": {
+    "train_and_outer_CV_and_each_shell_RMSE_meV": 0.2,
+    "full_origin_exchange_sum_relative_error": 0.02
+  },
+  "selection": "whole-volume CV, 1SE smallest K then smoothest curvature; nested outer volume validation",
+  "equal_weight_per_pair_shell_volume": true,
+  "sample_complexity_cap": "K <= half smallest fold training count",
+  "geometry_domain_fixed_by_prespecified_five_volume_design": true,
+  "derivative_meaning": "effective uniform-volume path, not independent bond partial derivative",
+  "cell_equivalence_gate_still_requires_independent_resolution": true,
+  "automatic_Tc_submission": false,
+  "not_full_DFT_or_TB2J_convergence": true
+}

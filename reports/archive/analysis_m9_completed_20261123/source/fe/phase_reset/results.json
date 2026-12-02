@@ -1,0 +1,37 @@
+{
+  "metrics": [
+    {
+      "cycle": 1,
+      "zero_crossings_T": [
+        -0.7397361604506524,
+        0.69043121384967
+      ],
+      "measured_both_reversals": true,
+      "loop_area_T": 2.8022545949058832,
+      "closure_delta_mz": 0.0012038617331663337
+    },
+    {
+      "cycle": 2,
+      "zero_crossings_T": [
+        -0.7326562230090798,
+        0.7070627554467918
+      ],
+      "measured_both_reversals": true,
+      "loop_area_T": 2.8322728425543002,
+      "closure_delta_mz": 0.00046833065752216463
+    },
+    {
+      "cycle": 3,
+      "zero_crossings_T": [
+        -0.7295851877647047,
+        0.8541513366708637
+      ],
+      "measured_both_reversals": true,
+      "loop_area_T": 3.0860774326100873,
+      "closure_delta_mz": -0.0012718188311245937
+    }
+  ],
+  "period_ps": 2000,
+  "N": 2000,
+  "note": "Sampled polygon area; interpolated crossings are limited by field-point spacing."
+}

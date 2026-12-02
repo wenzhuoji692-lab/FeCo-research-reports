@@ -1,0 +1,412 @@
+{
+  "composition": "Fe28Co26",
+  "Fe": 6048,
+  "Co": 5616,
+  "antisite_Fe": 216,
+  "atoms": 11664,
+  "spin": false,
+  "model": "Choi2017 2NN-MEAM, periodic flexible triclinic cell",
+  "dt_ps": 0.0005,
+  "heating_rate_K_ps": 10,
+  "ptm_rmsd_cutoff": 0.15,
+  "cases": [
+    {
+      "initial": "BCC",
+      "minimization_final_step": 16,
+      "first_saved_step": 200,
+      "frames": 2400,
+      "first": {
+        "frame": 0,
+        "step": 200,
+        "time_ps": 0.092,
+        "target_temperature_K": 300,
+        "nonaffine_MSD_reference_A2": 0.0,
+        "Other": 0.0,
+        "FCC": 0.0,
+        "HCP": 0.0,
+        "BCC": 1.0,
+        "ICO": 0.0,
+        "nonaffine_1ps_MSD_reference_A2": null
+      },
+      "final": {
+        "frame": 2399,
+        "step": 480000,
+        "time_ps": 239.99200000000002,
+        "target_temperature_K": 2199.92,
+        "nonaffine_MSD_reference_A2": 19.697842848909417,
+        "Other": 0.9977709190672154,
+        "FCC": 0.0003429355281207133,
+        "HCP": 0.001800411522633745,
+        "BCC": 8.573388203017832e-05,
+        "ICO": 0.0,
+        "nonaffine_1ps_MSD_reference_A2": 2.7970629751064604
+      },
+      "endpoints": [
+        {
+          "file": "before_minimize.dump",
+          "sha256": "439e641bf7472a20f51721f92e0a679416d1ed0a4d40b93cf4513c22765f9bad",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "after_minimize.data",
+          "sha256": "50cc2df4b72c43fed6236686f004799e4bd4f7e8078192d69d85cd5822e8ef31",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "after_preparation.data",
+          "sha256": "ac19129292509fb58cf10c603222940a5453da859128a89718b247193dbfcd43",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "final.data",
+          "sha256": "cb2bb7212bfb20837d2ccad7b7ecee4a1cf63ed2406add7ce5b5693a46be4fbe",
+          "ptm": {
+            "0.1": {
+              "Other": 1.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 0.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.9974279835390947,
+              "FCC": 0.0003429355281207133,
+              "HCP": 0.0021433470507544582,
+              "BCC": 8.573388203017832e-05,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.9304698216735254,
+              "FCC": 0.014917695473251029,
+              "HCP": 0.051611796982167356,
+              "BCC": 0.0030006858710562414,
+              "ICO": 0.0
+            }
+          }
+        }
+      ],
+      "events": {
+        "FCC": null,
+        "BCC": {
+          "first_frame": 0,
+          "last_frame": 2295,
+          "bracket_ps": [
+            0.092,
+            0.092
+          ],
+          "onset_target_temperature_bracket_K": [
+            300,
+            300
+          ],
+          "duration_ps": 229.5,
+          "note": "Heating trajectory only; no constant-temperature hold."
+        },
+        "Other": null
+      },
+      "thermo_final": {
+        "Step": 480016.0,
+        "Atoms": 11664.0,
+        "Temp": 2208.80064866245,
+        "PotEng": -45609.778017378,
+        "KinEng": 3329.90187182125,
+        "TotEng": -42279.8761455568,
+        "Enthalpy": -42416.0359057525,
+        "Press": -1411.69851894707,
+        "Volume": 154531.555500946,
+        "Lx": 53.5244204347946,
+        "Ly": 53.7840578394829,
+        "Lz": 53.6798925045473,
+        "Xy": -0.661343993399439,
+        "Xz": -2.00958498668391,
+        "Yz": -0.370973122864229,
+        "time_ps": 240.0,
+        "target_temperature_K": 2200.0,
+        "energy_eV_per_atom": -3.910303327964506,
+        "enthalpy_eV_per_atom": -3.636491418531593,
+        "volume_A3_per_atom": 13.24859014925806
+      },
+      "completed": {
+        "stage": "A",
+        "composition": "Fe28Co26",
+        "initial": "BCC",
+        "spin": false,
+        "preparation_ps": 50,
+        "heating_ps": 190,
+        "heating_rate_K_ps": 10,
+        "dt_fs": 0.5,
+        "seed": 842700,
+        "flexible_cell": "tri",
+        "exit_code": 0,
+        "seconds": 6165.460069010034
+      },
+      "nonaffine_MSD_definition": "COM-subtracted displacement in initial post-minimization cell after mapping instantaneous unwrapped fractional coordinates to it; Periodic Image included. No cell-basis flips.",
+      "late_20ps_MSD_slope_A2_ps": 0.8503968866742248,
+      "trajectory_sha256": "37aeb8f95f420476a5cd3503913c082a0f885faceb3c5361cb30b85fd36c4244"
+    },
+    {
+      "initial": "FCC",
+      "minimization_final_step": 440,
+      "first_saved_step": 600,
+      "frames": 2400,
+      "first": {
+        "frame": 0,
+        "step": 600,
+        "time_ps": 0.08,
+        "target_temperature_K": 300,
+        "nonaffine_MSD_reference_A2": 0.0,
+        "Other": 0.0,
+        "FCC": 0.0,
+        "HCP": 0.0,
+        "BCC": 1.0,
+        "ICO": 0.0,
+        "nonaffine_1ps_MSD_reference_A2": null
+      },
+      "final": {
+        "frame": 2399,
+        "step": 480400,
+        "time_ps": 239.98000000000002,
+        "target_temperature_K": 2199.8,
+        "nonaffine_MSD_reference_A2": 23.585764012248646,
+        "Other": 0.9985425240054869,
+        "FCC": 8.573388203017832e-05,
+        "HCP": 0.001286008230452675,
+        "BCC": 8.573388203017832e-05,
+        "ICO": 0.0,
+        "nonaffine_1ps_MSD_reference_A2": 2.759996690697788
+      },
+      "endpoints": [
+        {
+          "file": "before_minimize.dump",
+          "sha256": "39c578e51a67190e09bf8909acc1598e21555c448f44cb4c23c509d834c24661",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 1.0,
+              "HCP": 0.0,
+              "BCC": 0.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 1.0,
+              "HCP": 0.0,
+              "BCC": 0.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 1.0,
+              "HCP": 0.0,
+              "BCC": 0.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "after_minimize.data",
+          "sha256": "541941d0483b3e81385ae3cc03c0206833000a44442b738b9e6b87b7ee57d2be",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "after_preparation.data",
+          "sha256": "48c530dd5a3c770abee0f531a0972d18c45e5fbffbee095bb57cbb8c24e303ed",
+          "ptm": {
+            "0.1": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 1.0,
+              "ICO": 0.0
+            }
+          }
+        },
+        {
+          "file": "final.data",
+          "sha256": "3b492658cf6a2c6f8a1d3b072d04af1deb274ad0ccda7130dcc7f77f3bd0d065",
+          "ptm": {
+            "0.1": {
+              "Other": 1.0,
+              "FCC": 0.0,
+              "HCP": 0.0,
+              "BCC": 0.0,
+              "ICO": 0.0
+            },
+            "0.15": {
+              "Other": 0.9981995884773662,
+              "FCC": 0.000257201646090535,
+              "HCP": 0.0015432098765432098,
+              "BCC": 0.0,
+              "ICO": 0.0
+            },
+            "0.2": {
+              "Other": 0.9298696844993142,
+              "FCC": 0.014746227709190672,
+              "HCP": 0.051440329218107,
+              "BCC": 0.003943758573388203,
+              "ICO": 0.0
+            }
+          }
+        }
+      ],
+      "events": {
+        "FCC": null,
+        "BCC": {
+          "first_frame": 0,
+          "last_frame": 2284,
+          "bracket_ps": [
+            0.08,
+            0.08
+          ],
+          "onset_target_temperature_bracket_K": [
+            300,
+            300
+          ],
+          "duration_ps": 228.4,
+          "note": "Heating trajectory only; no constant-temperature hold."
+        },
+        "Other": null
+      },
+      "thermo_final": {
+        "Step": 480440.0,
+        "Atoms": 11664.0,
+        "Temp": 2172.81990219839,
+        "PotEng": -45629.9489424685,
+        "KinEng": 3275.65869914164,
+        "TotEng": -42354.2902433269,
+        "Enthalpy": -42547.69530623,
+        "Press": -2006.10548694999,
+        "Volume": 154462.987505001,
+        "Lx": 52.9063268203268,
+        "Ly": 53.1183773638094,
+        "Lz": 54.9632013046092,
+        "Xy": -0.415404871368281,
+        "Xz": 0.74171807519455,
+        "Yz": 0.651119995400832,
+        "time_ps": 240.0,
+        "target_temperature_K": 2200.0,
+        "energy_eV_per_atom": -3.9120326596766546,
+        "enthalpy_eV_per_atom": -3.647779090040295,
+        "volume_A3_per_atom": 13.242711548782664
+      },
+      "completed": {
+        "stage": "A",
+        "composition": "Fe28Co26",
+        "initial": "FCC",
+        "spin": false,
+        "preparation_ps": 50,
+        "heating_ps": 190,
+        "heating_rate_K_ps": 10,
+        "dt_fs": 0.5,
+        "seed": 842700,
+        "flexible_cell": "tri",
+        "exit_code": 0,
+        "seconds": 5596.806492024101
+      },
+      "nonaffine_MSD_definition": "COM-subtracted displacement in initial post-minimization cell after mapping instantaneous unwrapped fractional coordinates to it; Periodic Image included. No cell-basis flips.",
+      "late_20ps_MSD_slope_A2_ps": 1.0866652425532304,
+      "trajectory_sha256": "15e375690c48b8c0cab25e256948ac39ccb2446f030fbc191f1d83cd591d3e8c"
+    }
+  ]
+}

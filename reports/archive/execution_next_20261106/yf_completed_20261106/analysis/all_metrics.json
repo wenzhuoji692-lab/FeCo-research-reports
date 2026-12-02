@@ -1,0 +1,260 @@
+{
+  "V0": {
+    "input": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_next_20261106\\yf_completed_20261106\\raw\\20261106T083224Z\\A_Fe28Co26\\J_old_F28_raw\\hysteresis\\V0\\10K_0deg_500MHz_3cycles\\seed0\\hysteresis.dat",
+    "cycles_expected": 3,
+    "phase_start": 0.0,
+    "phase_end": 3.0,
+    "monotonic_phase": true,
+    "sampling_no_gaps": true,
+    "initial_marker_used": false,
+    "max_phase_gap": 0.00025000000000030553,
+    "amplitude_T": 1.0,
+    "cycles": [
+      {
+        "cycle": 1,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8323513602766044
+        ],
+        "Bc_up_all_T": [
+          0.7410310688092677
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.997524,
+        "Mr_up": -0.995031,
+        "area_normalized_T": 3.067450807675041,
+        "closure_abs_M": 0.0002809999999999757,
+        "M_at_positive_peak_start": 0.997745,
+        "M_at_negative_peak": -0.998022,
+        "M_at_positive_peak_end": 0.997464,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.7866912145429361
+      },
+      {
+        "cycle": 2,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8213104756053315
+        ],
+        "Bc_up_all_T": [
+          0.7684122362809648
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.997261,
+        "Mr_up": -0.984767,
+        "area_normalized_T": 3.106517452712015,
+        "closure_abs_M": 0.0002710000000000212,
+        "M_at_positive_peak_start": 0.997464,
+        "M_at_negative_peak": -0.996485,
+        "M_at_positive_peak_end": 0.997735,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.7948613559431481
+      },
+      {
+        "cycle": 3,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.7502317572288378
+        ],
+        "Bc_up_all_T": [
+          0.7923695701287794
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.993742,
+        "Mr_up": -0.994387,
+        "area_normalized_T": 3.016689807870865,
+        "closure_abs_M": 0.0005300000000000304,
+        "M_at_positive_peak_start": 0.997735,
+        "M_at_negative_peak": -0.995212,
+        "M_at_positive_peak_end": 0.997205,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.7713006636788087
+      }
+    ],
+    "area_units": "T, moment-normalized Mz versus B; not energy per volume",
+    "field_profile_max_residual_T": 4.998160155200715e-07,
+    "field_profile_check": "LAMMPS_default_6_significant_digit_roundtrip",
+    "cycle2_vs_cycle3": {
+      "Mz_RMS": 0.20922980247760584,
+      "Mz_max_difference": 1.516779,
+      "delta_Hc_mean_T": -0.023560692264339433,
+      "delta_area_normalized_T": -0.08982764484115036,
+      "delta_Mr_down": -0.003518999999999939,
+      "delta_Mr_up": -0.009620000000000073
+    },
+    "all_expected_cycles_complete": true,
+    "restart_noise_continuity_proven_by_table_alone": false
+  },
+  "VR2": {
+    "input": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_next_20261106\\yf_completed_20261106\\raw\\20261106T083224Z\\A_Fe28Co26\\J_old_F28_raw\\hysteresis\\VR2\\10K_0deg_500MHz_3cycles\\seed0\\hysteresis.dat",
+    "cycles_expected": 3,
+    "phase_start": 0.0,
+    "phase_end": 3.0,
+    "monotonic_phase": true,
+    "sampling_no_gaps": true,
+    "initial_marker_used": false,
+    "max_phase_gap": 0.00025000000000030553,
+    "amplitude_T": 1.0,
+    "cycles": [
+      {
+        "cycle": 1,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8797206091200032
+        ],
+        "Bc_up_all_T": [
+          0.7282229816790431
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.998153,
+        "Mr_up": -0.995691,
+        "area_normalized_T": 3.148056759592145,
+        "closure_abs_M": 9.80000000000425e-05,
+        "M_at_positive_peak_start": 0.995249,
+        "M_at_negative_peak": -0.997441,
+        "M_at_positive_peak_end": 0.995151,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.8039717953995231
+      },
+      {
+        "cycle": 2,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8870852502854326
+        ],
+        "Bc_up_all_T": [
+          0.7725633738601079
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.98797,
+        "Mr_up": -0.995755,
+        "area_normalized_T": 3.2661758655291253,
+        "closure_abs_M": 0.0007329999999999837,
+        "M_at_positive_peak_start": 0.995151,
+        "M_at_negative_peak": -0.997476,
+        "M_at_positive_peak_end": 0.995884,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.8298243120727702
+      },
+      {
+        "cycle": 3,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8653228847382529
+        ],
+        "Bc_up_all_T": [
+          0.8515423499129088
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.995484,
+        "Mr_up": -0.997855,
+        "area_normalized_T": 3.37938252435213,
+        "closure_abs_M": 0.00012000000000000899,
+        "M_at_positive_peak_start": 0.995884,
+        "M_at_negative_peak": -0.99749,
+        "M_at_positive_peak_end": 0.996004,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.8584326173255808
+      }
+    ],
+    "area_units": "T, moment-normalized Mz versus B; not energy per volume",
+    "field_profile_max_residual_T": 4.998160155200715e-07,
+    "field_profile_check": "LAMMPS_default_6_significant_digit_roundtrip",
+    "cycle2_vs_cycle3": {
+      "Mz_RMS": 0.24097438210733968,
+      "Mz_max_difference": 1.599834,
+      "delta_Hc_mean_T": 0.028608305252810662,
+      "delta_area_normalized_T": 0.11320665882300451,
+      "delta_Mr_down": 0.007514000000000021,
+      "delta_Mr_up": -0.002100000000000102
+    },
+    "all_expected_cycles_complete": true,
+    "restart_noise_continuity_proven_by_table_alone": false
+  },
+  "VC2": {
+    "input": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_next_20261106\\yf_completed_20261106\\raw\\20261106T083224Z\\A_Fe28Co26\\J_old_F28_raw\\hysteresis\\VC2\\10K_0deg_500MHz_3cycles\\seed0\\hysteresis.dat",
+    "cycles_expected": 3,
+    "phase_start": 0.0,
+    "phase_end": 3.0,
+    "monotonic_phase": true,
+    "sampling_no_gaps": true,
+    "initial_marker_used": false,
+    "max_phase_gap": 0.00025000000000030553,
+    "amplitude_T": 1.0,
+    "cycles": [
+      {
+        "cycle": 1,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.89298056355357
+        ],
+        "Bc_up_all_T": [
+          0.728677278839835
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.997061,
+        "Mr_up": -0.997701,
+        "area_normalized_T": 3.180347090835645,
+        "closure_abs_M": 0.0008310000000000262,
+        "M_at_positive_peak_start": 0.99636,
+        "M_at_negative_peak": -0.997149,
+        "M_at_positive_peak_end": 0.997191,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.8108289211967026
+      },
+      {
+        "cycle": 2,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8553902124248913
+        ],
+        "Bc_up_all_T": [
+          0.7928099503323708
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.986293,
+        "Mr_up": -0.997938,
+        "area_normalized_T": 3.23373888755784,
+        "closure_abs_M": 7.099999999993223e-05,
+        "M_at_positive_peak_start": 0.997191,
+        "M_at_negative_peak": -0.998055,
+        "M_at_positive_peak_end": 0.997262,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.824100081378631
+      },
+      {
+        "cycle": 3,
+        "complete": true,
+        "Bc_down_all_T": [
+          -0.8289108570898461
+        ],
+        "Bc_up_all_T": [
+          0.8644710676804614
+        ],
+        "unique_branch_crossings": true,
+        "Mr_down": 0.993441,
+        "Mr_up": -0.996791,
+        "area_normalized_T": 3.334563004020075,
+        "closure_abs_M": 0.0019569999999999865,
+        "M_at_positive_peak_start": 0.997262,
+        "M_at_negative_peak": -0.998125,
+        "M_at_positive_peak_end": 0.995305,
+        "peak_saturation_check": true,
+        "Hc_mean_T": 0.8466909623851537
+      }
+    ],
+    "area_units": "T, moment-normalized Mz versus B; not energy per volume",
+    "field_profile_max_residual_T": 4.998160155200715e-07,
+    "field_profile_check": "LAMMPS_default_6_significant_digit_roundtrip",
+    "cycle2_vs_cycle3": {
+      "Mz_RMS": 0.23944737300869817,
+      "Mz_max_difference": 1.6713040000000001,
+      "delta_Hc_mean_T": 0.022590881006522734,
+      "delta_area_normalized_T": 0.10082411646223521,
+      "delta_Mr_down": 0.007148000000000043,
+      "delta_Mr_up": 0.0011470000000000091
+    },
+    "all_expected_cycles_complete": true,
+    "restart_noise_continuity_proven_by_table_alone": false
+  }
+}

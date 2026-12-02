@@ -1,0 +1,39 @@
+{
+  "reference": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/stage1B_v0_20261127/cycle.in",
+  "reference_sha256": "6305ccd03c5c3b574a9c997255e6e7cac81a5a5626299ad8b860344bdea6fdaf",
+  "production_sources": {
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/build/lmp": "1dbae420528796b8ca67e191c38e7d0d4437d358dcd5ddb38de0081c0e64929a",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/build/liblammps.so.0": "92bdc6204054e84a275a5e4ce85517202ea9b753ca52197b81e338e980970f43",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/additional_20261115/baseline/W1/W1_V0_angle000_500MHz_seed00/in.lmp": "43af2d242e0ac210a806d68a8f9adf7eacf9272cbb48b5e0b0268cfd80a50f16",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/additional_20261115/baseline/W1/W1_V0_angle000_500MHz_seed00/run.json": "f7c5ef7072daa9977b096eac1c61dd689e799334b8074d65a1f819fc8caf1ba1",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_V0.data": "f0195bcda2fad0adde0cac7d2ce786622e24bdcf45f752b363b728e27587cff2",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/frozen_CFR_table.dat": "ae12b91a8949d0769da9a1d630767798377d739023eacf76be19bd47c3abe52f",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/additional_20261115/work.py": "13c3f8269f537a1eda534f26aa8ae964191f055aa25fbcf10aaef57695bd69b8",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/additional_20261115/trajectory.slurm": "e99a9f78d388df21104d39d6b367611bb96c2875acbd9ca1ecf5d8391f880ca1",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/build_result.json": "93e4b1d9cf21bccf76484742423977c90cc2fc4d8cbd34a048865cea3058a633",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/qualification8.json": "55de4f5f199e90be9abcf18241affd1440070a73e95c5b04709f93f61a8c1f92",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_nve_spin.cpp": "4b4da111a92fc9ab8a4fc2e3441d4531ba3cf34e541bf6ec89c4c1258586961d",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_precession_spin.cpp": "444ae21ee26b08616d11e0ea5d2ca6f102f3bdb12d5502c80a658d0a51a56cb1",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_langevin_spin.h": "5b9e24afcaf8ee74cfa0945c74c18e3f7940d2945203ae989b2ed30e8bf3ac41",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/pair_spin_exchange_table.cpp": "ae228d4dccf88e96c04e1348483bf6c0d23a3c73926f9afaebff7f1316ac8778",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/modify.cpp": "7f5aba8fe6b926478af76ce6632fa8fd0419ccd3b82cc3b918564615c9aabd4a",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/force.cpp": "3e5b6796dbbd2d9c648766b07e764ce8431815559042822eabfcf376779fb4a5",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_nve_spin.h": "8883e40381e847bfbdeb1257c2871d299f504780f8763dec5f68d86a46df5cb5",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_precession_spin.h": "bfedaeb7fb313a66b920fa4324713102d4a71f48c7e0e38ee19a99f7bc0e3a5e",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/lammps.cpp": "28390b34ae5150187ebe0d42ef689323934dd7880b4dfe288b39ff75d4a45c81",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/fix_langevin_spin.cpp": "ccd3f04ce5d7a234aad10aa18a57fea64e5f1dfe93a21fabaa2a0162ca8a69b9",
+    "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/redistribute_m9/source/pair_spin_exchange_table.h": "3d518bb15e103787411bb56fbc17c7cabb1e6838dcaf271f84ad65102db86ba5"
+  },
+  "inputs": {
+    "913731": "dbeb1b46c6120c1fd09f4725eaf0cb8be6bfa922f524208ab58937db72ea48f2",
+    "923731": "78093298a5e104c4ba1ee9080b4e9ba56c2c553ea0fde3ab9674057d3db4d5e1",
+    "933731": "d20e6d4b01a3ae304dd17a208287d6b869b3957ab26e24b31a59e32532d90e7f"
+  },
+  "seeds": [
+    913731,
+    923731,
+    933731
+  ],
+  "phase_origin_step": 250000,
+  "steps_per_cycle": 10000000
+}

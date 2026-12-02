@@ -1,0 +1,344 @@
+{
+  "sources": [
+    {
+      "case_id": "W1_V0_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\additional_20261115\\baseline\\W1\\W1_V0_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "5c5db5aa2b1ae447f011f2bbdbaafdd154560dbe13968306f107982e3b7847d7",
+      "run_sha256": "f7c5ef7072daa9977b096eac1c61dd689e799334b8074d65a1f819fc8caf1ba1",
+      "diagnostic_sha256": "3cedc637b04a39f7d57e7616fc78ba7e48ceea7ad9b19fc9cfca376f5789aac3"
+    },
+    {
+      "case_id": "W1_V0_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\additional_20261115\\baseline\\W1\\W1_V0_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "56996d8dc040bfaa04a0b22a2f8e94c5854642775bb56aee04ea4d8df74ac9a0",
+      "run_sha256": "de981ff56831771c36976ae27de7c6980bee0584cd5415054d67059adec2580f",
+      "diagnostic_sha256": "0df37a4c8191b1084a8e97c93fcce3d90b905334ec55c024e99439b56a281e0a"
+    },
+    {
+      "case_id": "W1_V0_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\additional_20261115\\baseline\\W1\\W1_V0_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "ca9e8d9c354a8601d825c7beb7ce88cab6bf30138dafd156eed8e8531dc58eae",
+      "run_sha256": "d3e72f362aaf96995cf11a1e21a5ed5af48e41e265193eb58d39de726c458636",
+      "diagnostic_sha256": "96dd9c57e066248a210af816d51a3691563d2668623e82130858bdacb82601a9"
+    },
+    {
+      "case_id": "W1_VC02_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC02_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "00b9011dff1cbc2f2cedd76f4661aec6b7bf8ec6bdab80fd51e8674a406e3dbc",
+      "run_sha256": "00b584c41979a32e86739b20f75f05e79103201aa7cbfe9397f7948f743ce3c1",
+      "diagnostic_sha256": "9bb813f81e379e3352c5e199fd98f18c9f9599d86fb2a291c86c52f5b81f46a3"
+    },
+    {
+      "case_id": "W1_VC02_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC02_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "a31e8f02fd92ce397d8b857e0fd866cbe7f005b79fff29720376c1d36a399b7c",
+      "run_sha256": "9b1479810148e238be19dbab961b9e107a294aa56ca5a1d0924ed2ed6e64f54e",
+      "diagnostic_sha256": "bde2b84ccda09c9e3a790654e0985225cefd22f7f6f516ae13c4b2e7baa4c93f"
+    },
+    {
+      "case_id": "W1_VC05_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC05_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "3d980d50bfcd4ced12ae0d041c5a1f20506b67f39a08e865218264359c3f0c93",
+      "run_sha256": "9f27ad48d178e5045b79359883f4ebe37b5c68ef087b939aaf1f93d78c6f529b",
+      "diagnostic_sha256": "934101ddea28546fe6facda22300e4a64b1fcd57db5966cdfdc9467dfa3e863e"
+    },
+    {
+      "case_id": "W1_VC05_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC05_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "022a02dd742a10af755051d4dc316327d8ea06d4d558cc02c41144ac83eeb5a8",
+      "run_sha256": "d24876995e509745bfb9e1b17e984db41a2cf869fa7ed5d0adddd68913ef4a79",
+      "diagnostic_sha256": "2bd99b788edf949d5ed0c4c8c984bbce2a9a906e44b43f3fa55ad5ca1ac67ae2"
+    },
+    {
+      "case_id": "W1_VC08_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC08_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "8c9290e995c4a1753cd785d273812b6700500cb906c06b903705c8059c283999",
+      "run_sha256": "c902fbaf55eaa6edec01c273b81f150b6d6e049da7a33ef12746e84b2ddf08fd",
+      "diagnostic_sha256": "86f47fc0d31e2dc7550432319998dcd62a6cc44fceb32868b57dbc3d45e5d526"
+    },
+    {
+      "case_id": "W1_VC08_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC08_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "73aa4a6f62233d34eea8afbfab4a027df7b8b894a97ee86cec8e97351b728377",
+      "run_sha256": "7126d73023de603405fed278ab8ead23739e1927ff59cbde58649af2d35a732c",
+      "diagnostic_sha256": "0b74b01b593ea250489aad25352144b107f29fb8b863fd904407709618e014cb"
+    },
+    {
+      "case_id": "W1_VC11_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC11_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "dce0d8425d67e719a31c51e3cf02ccd604e10709f4f4e7c340cb6b711983f6a8",
+      "run_sha256": "c276b75313112ccf5b1c0fc3cfcddbf4e07426dc5e7d4e8b2a3d2eb5417c6320",
+      "diagnostic_sha256": "ce8a4d1b089698aea9c4e5dc6e5db4cb51189cbdbaa9ffa96ae928d37e0e6dca"
+    },
+    {
+      "case_id": "W1_VC11_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC11_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "5fb1e0361caab1f677d2786a2dd294276caa61ee0b97d81fa086b6dfc26b6a5d",
+      "run_sha256": "bd6a59173b7fbf79f4cd9f92e250f9eb97fec59e3052d0349e60fdb5452836db",
+      "diagnostic_sha256": "f02a2640b5711704c0a070570c44ac74cbce100cf0b7c113fb81bdb514416480"
+    },
+    {
+      "case_id": "W1_VC11_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VC11_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "63df746ef17c8d34c4655d6ff60d9f9d6c78c3ac296f74e52d493a0d78dcece8",
+      "run_sha256": "a5e1cee58bf1275880491d157e87c5248cea018ff359a4ce95e0e08b8dda79fd",
+      "diagnostic_sha256": "41830defba17990e2e22aa7da23b484d8bb05ce34995336288eb779bd5aac6f9"
+    },
+    {
+      "case_id": "W1_VR02_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR02_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "bef234483613101d3582a4b4415f1d41c9397c1725bfd01b16b295b1ce0dc9ad",
+      "run_sha256": "227bf963e3687d91630aec196f73435ba7f50c3dcae1970101c14c754f6a80f5",
+      "diagnostic_sha256": "078f0c50d26dc3d56b520bcb3eb733e2d1d5d01e225354a5f22692a0777a909d"
+    },
+    {
+      "case_id": "W1_VR02_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR02_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "906625369dfdad5a153175f4eaf69117a3be243b9b21627af9e642dff8f3528a",
+      "run_sha256": "eede396a472209b06d1d38903096b61ab6a0c32e66636821af44801177cc5c5a",
+      "diagnostic_sha256": "c583f69c490020dfe8fcc301907100cf19191c8aa1d3beee4c1506846525ac71"
+    },
+    {
+      "case_id": "W1_VR05_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR05_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "aa19d8aa0b05066d550b0a736b641b55689a8a2230140c34f30e90beec4991ae",
+      "run_sha256": "05204db45e5fe4b00a3a5f203eb7ef37c843e188abbc13d37aa1e71e3ac28848",
+      "diagnostic_sha256": "957c438ae8cd6c8e9eb786b2d67563765ec1e7362516de4c4eb246803ea3e666"
+    },
+    {
+      "case_id": "W1_VR05_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR05_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "8eeed66dccd96c15c4bddbc960c8e9a12481abf2242915b9d21d0749f1558c88",
+      "run_sha256": "e3ae8bd63f69e401e82d555274a9d498bb4e7c7257f1bee4c0b11889102841a6",
+      "diagnostic_sha256": "2f9c45982d01065763294f902ac06513af3fafd6c060a79b2a2ba50c0afc908a"
+    },
+    {
+      "case_id": "W1_VR08_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR08_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "72005309f7db522acb20a117dfa8d7d97edc827f2ea42237513703ba4127be5c",
+      "run_sha256": "7c1a17d3de28dd49ec737d97063acd997984dffda132f846d89f41c978806674",
+      "diagnostic_sha256": "4cae93aba7107f7bba6b7ba372875347b1c7a6e532c8f23e2151bdd92864ec00"
+    },
+    {
+      "case_id": "W1_VR08_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR08_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "de31fcb49de2474e1aaf3171634b7900e1fe8cfe96af3918f255e0d736f7784e",
+      "run_sha256": "a53a12051a6253fd89d6b292e8480b872892a308d24fd36715214081952c2e47",
+      "diagnostic_sha256": "b73d13a0fc91ef076b0b6684564dce4775ecc26602388ddaec31d4dfed69accb"
+    },
+    {
+      "case_id": "W1_VR11_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR11_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "730e966183e4b60a7aba1993f743078d6dfb337576eeaeaca2fc67bbfd1f6ea6",
+      "run_sha256": "ccc59dae75e98deb367a294c9ef5e3d54095a8b31932c5a54ea3befadd1801ca",
+      "diagnostic_sha256": "9cddbebb9070607a4a2ac99ad839fc62c25fe22b1a91163ebaba1bcd96fc3317"
+    },
+    {
+      "case_id": "W1_VR11_angle045_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR11_angle045_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "6d331606079dbee2fcd28c7ca6e569a6f6c3fdabfd3e84424604b68a3876ff74",
+      "run_sha256": "8841394a6a8ccdb1e9be27efe2ad17e8c1588570ff3c4a95c8eb4d0aac1e9b58",
+      "diagnostic_sha256": "3a20e5b0a33b947dad037af6e0879006f26a0f98d3a88ca932efdc3109087862"
+    },
+    {
+      "case_id": "W1_VR11_angle090_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\analysis_20261116\\raw\\m9\\W1\\W1_VR11_angle090_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "4b38def7da1897c2da67ccd9adfd3d777b66d7d80153acd7e5404502e83ba1c9",
+      "run_sha256": "db5a2849e833d34e9b98bc954487c5045d333e13f2be70060320a3e7b3602591",
+      "diagnostic_sha256": "e855b38d188c436958b7502adb5768674b98352624f58ac8334f88d471d59f42"
+    },
+    {
+      "case_id": "W1_VC02_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VC02_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "c4ba2e0ba3e6c636a9f9959d528db3ae6cb14017b01cb3b211e76877b4c9fd69",
+      "run_sha256": "0c1e65a25cd57aaa6fab059d8dd5884c86b5b4dd56d79cca7fe5af1128f68a10",
+      "diagnostic_sha256": "5c9e5b236dfd3720bc1fa6aac9d0a4c967f5d58a652329a5c14ec3a6c7925ce3"
+    },
+    {
+      "case_id": "W1_VC05_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VC05_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "0c276639b3b6ccc2b51453929a9bca185ece4843df5fa113428d5b8ddd5a06d4",
+      "run_sha256": "fee72316aed0ba6ac819460cd1b36d30aba6220bbf9ac4c0fc05e9a98362f8a8",
+      "diagnostic_sha256": "4c0f01d789b876f473759438a98e33ed04b6f37d0636aa84eb718e5f910aa449"
+    },
+    {
+      "case_id": "W1_VC08_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VC08_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "cd4e401d9ca7d2f56d3e4a27ba5a7511df84d4db7a521251062bc63bfa58a008",
+      "run_sha256": "18df3bbbaf9a6cc7be6b5ea6baddcf1aef219fce9c3e8d20bec118ae05edebe9",
+      "diagnostic_sha256": "091605c5ab8adad67b6e0c4f1932911efdaebc63b1bb5928f9a5d3e2e331e71e"
+    },
+    {
+      "case_id": "W1_VR02_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VR02_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "a63d04ff4016fd3327248c62b10d1bf6d3cfb7fadb9c1772461f707377734d3a",
+      "run_sha256": "30dde545b7fc17b494fbee81686c36640b8633691eeb9678ae2852f9dd3c334d",
+      "diagnostic_sha256": "ea78e485632f0186509f8ed26e7e8f63d7ce6e5a8e3c94c987089aa10c33dfed"
+    },
+    {
+      "case_id": "W1_VR05_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VR05_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "d2bf8094721958f00de1cf9c1a63703c640f962038d5c3eff87a1ffbb6a13f0a",
+      "run_sha256": "df1f70d9cd2d14ff1de49afa73b38d6c18cd8c30a486ae0ff5e43fa0edc0426e",
+      "diagnostic_sha256": "60e64d9c5687339a6057b7b290a595adddcbc9875e34c5279fee4eab50d7f84d"
+    },
+    {
+      "case_id": "W1_VR08_angle000_500MHz_seed00",
+      "server": "m9",
+      "ranks": 8,
+      "magnetic_file": "D:\\claude\\fe\\FeCo研究总档案_20261120\\服务器证据\\数值时序和日志\\m9\\FeCo_three_tasks_20261104\\next_stage_20261113\\storage_retry_20261116\\W1\\W1_VR08_angle000_500MHz_seed00\\magnetic.dat",
+      "magnetic_sha256": "ebf3cc315556403947bd16af3c3db1731bee24f698c136c981f40407584e0120",
+      "run_sha256": "f47acf790856a2351c76ef5d6bb8e1da52ca06ea27aaefb432fe2e268836bc5e",
+      "diagnostic_sha256": "cb0b82c40a1f42a512cfc321377a8f59951e585473f4180a4a0f73974273d302"
+    }
+  ],
+  "geometry": {
+    "V0": {
+      "config": "V0",
+      "atoms": 3456,
+      "Fe": 1728,
+      "Co": 1728,
+      "saturation_moment_muB": 7744.550400000001,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_V0.data",
+      "sha256": "f0195bcda2fad0adde0cac7d2ce786622e24bdcf45f752b363b728e27587cff2"
+    },
+    "VC02": {
+      "config": "VC02",
+      "atoms": 3386,
+      "Fe": 1693,
+      "Co": 1693,
+      "saturation_moment_muB": 7587.687400000001,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VC02.data",
+      "sha256": "77faaa4150a96a9ca142d542caf0fc9107d66854c163e372cdb4972220e756e9"
+    },
+    "VC05": {
+      "config": "VC05",
+      "atoms": 3284,
+      "Fe": 1642,
+      "Co": 1642,
+      "saturation_moment_muB": 7359.115600000001,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VC05.data",
+      "sha256": "e3e37df6b032989026c4b93aa6ed7fa939d868cd0771bf22a7fbfe91958ce692"
+    },
+    "VC08": {
+      "config": "VC08",
+      "atoms": 3180,
+      "Fe": 1590,
+      "Co": 1590,
+      "saturation_moment_muB": 7126.062000000002,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VC08.data",
+      "sha256": "2411783b9321f0a2517bf0e864cda5b95e9a5b1f0e45a16a611670c260ff82a7"
+    },
+    "VC11": {
+      "config": "VC11",
+      "atoms": 3076,
+      "Fe": 1538,
+      "Co": 1538,
+      "saturation_moment_muB": 6893.008400000001,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VC11.data",
+      "sha256": "2cbf98a108d44e1c33a2440bf2945604c7339a32ae73b9fa2661f0dc95836479"
+    },
+    "VR02": {
+      "config": "VR02",
+      "atoms": 3386,
+      "Fe": 1693,
+      "Co": 1693,
+      "saturation_moment_muB": 7587.6874,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VR02.data",
+      "sha256": "42c532aa7f82a6873e61dba09eb854f285772384e8d5fb06cc7ec5ecc9b53a6c"
+    },
+    "VR05": {
+      "config": "VR05",
+      "atoms": 3284,
+      "Fe": 1642,
+      "Co": 1642,
+      "saturation_moment_muB": 7359.1156,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VR05.data",
+      "sha256": "b51c32423d0921eea145265c4c0df4f0e51dee7be572e265b4fab28d1075e7fe"
+    },
+    "VR08": {
+      "config": "VR08",
+      "atoms": 3180,
+      "Fe": 1590,
+      "Co": 1590,
+      "saturation_moment_muB": 7126.062,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VR08.data",
+      "sha256": "c9a41ada655ad3b23846383c110514cfbc3beec46533c998e42f2a80fd5cc179"
+    },
+    "VR11": {
+      "config": "VR11",
+      "atoms": 3076,
+      "Fe": 1538,
+      "Co": 1538,
+      "saturation_moment_muB": 6893.0084,
+      "source": "D:\\claude\\fe\\FeCo_three_tasks_20261104\\execution_five_tasks_20261113\\payload\\assets\\geometries\\W1_VR11.data",
+      "sha256": "a492ba3094512a336e4097fb9cc698e88ed98f0f951ad7a2f5c0e235238e02a3"
+    }
+  },
+  "cases": 27,
+  "analyzed_cycles": 81,
+  "diagnostic_passed": 5,
+  "diagnostic_not_passed": 22,
+  "retry_jobs": {
+    "W1_VC02_angle000_500MHz_seed00": "7335323_0",
+    "W1_VR02_angle000_500MHz_seed00": "7335323_1",
+    "W1_VC05_angle000_500MHz_seed00": "7335323_2",
+    "W1_VR05_angle000_500MHz_seed00": "7335323_3",
+    "W1_VC08_angle000_500MHz_seed00": "7335323_4",
+    "W1_VR08_angle000_500MHz_seed00": "7335323_5"
+  },
+  "failed_previous_array": "7333393",
+  "single_seed": 913731
+}

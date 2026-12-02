@@ -1,0 +1,101 @@
+[
+  {
+    "case": "V0_T300",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 0,
+    "distance_p95_A": 0.16765437932581065,
+    "COM_drift_A": [
+      4.599626429190225e-06,
+      1.3223876104979166e-05,
+      -5.824427513734928e-06
+    ]
+  },
+  {
+    "case": "V0_T800",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 0,
+    "distance_p95_A": 0.32976223094070095,
+    "COM_drift_A": [
+      1.0660206590965656e-05,
+      1.1626011089773195e-05,
+      2.722041845327884e-06
+    ]
+  },
+  {
+    "case": "V0_T1100",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 0,
+    "distance_p95_A": 0.41032750508493626,
+    "COM_drift_A": [
+      4.477484212039405e-05,
+      1.6030873761295275e-05,
+      6.251856709233891e-05
+    ]
+  },
+  {
+    "case": "VC2_T300",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 233,
+    "distance_p95_A": 0.17466907901537093,
+    "COM_drift_A": [
+      -3.4970826303518056e-06,
+      1.0714362453080788e-05,
+      -1.670790489255397e-06
+    ]
+  },
+  {
+    "case": "VC2_T800",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 233,
+    "distance_p95_A": 0.3342919059292191,
+    "COM_drift_A": [
+      -1.543051277261415e-06,
+      -2.454740308767458e-05,
+      -1.6506762439369832e-06
+    ]
+  },
+  {
+    "case": "VC2_T1100",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 233,
+    "distance_p95_A": 0.43650188271174106,
+    "COM_drift_A": [
+      7.334901089777184e-06,
+      3.589769853671703e-05,
+      -3.3020264916251105e-05
+    ]
+  },
+  {
+    "case": "VR2_T300",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 233,
+    "distance_p95_A": 0.21543295791015735,
+    "COM_drift_A": [
+      7.001555799945198e-06,
+      -5.696982649661263e-07,
+      -1.7473548068604959e-06
+    ]
+  },
+  {
+    "case": "VR2_T800",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 233,
+    "distance_p95_A": 0.7020309361767887,
+    "COM_drift_A": [
+      0.00017182252111284154,
+      0.00010933528390376318,
+      -2.8418389030377694e-05
+    ]
+  },
+  {
+    "case": "VR2_T1100",
+    "periodic_KDTree_final_vacancy_sites_match": true,
+    "vacancies": 239,
+    "distance_p95_A": 0.8035187995840594,
+    "COM_drift_A": [
+      -0.00047624318416180993,
+      0.0002994441171176355,
+      7.880696027669352e-05
+    ]
+  }
+]

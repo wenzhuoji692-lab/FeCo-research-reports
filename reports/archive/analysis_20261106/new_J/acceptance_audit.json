@@ -1,0 +1,61 @@
+{
+  "fullband_cell_equivalence_passed": true,
+  "fullband_maximum_exchange_sum_relative_difference": 1.6616702440928066e-06,
+  "default_five_volume_fit_quality_passed": false,
+  "fit_pair_metrics": {
+    "Fe-Fe": {
+      "train_RMSE_meV": 0.07027485716149445,
+      "nested_outer_RMSE_meV": 0.29764911803605204,
+      "fit_quality_gate_passed": false
+    },
+    "Fe-Co": {
+      "train_RMSE_meV": 0.03339702277402027,
+      "nested_outer_RMSE_meV": 0.12422505507164706,
+      "fit_quality_gate_passed": true
+    },
+    "Co-Co": {
+      "train_RMSE_meV": 0.02134987097247212,
+      "nested_outer_RMSE_meV": 0.08646909473085175,
+      "fit_quality_gate_passed": true
+    }
+  },
+  "slope_sign_mismatches": [
+    {
+      "pair": "Fe-Fe",
+      "shell": "3",
+      "five_volume_local_slope_meV_per_A": "0.12928329930117846",
+      "radial_model_derivative_meV_per_A": "-0.36854400477323235",
+      "same_sign": "False"
+    },
+    {
+      "pair": "Fe-Co",
+      "shell": "10",
+      "five_volume_local_slope_meV_per_A": "0.013605445358140473",
+      "radial_model_derivative_meV_per_A": "-0.05417109986548741",
+      "same_sign": "False"
+    },
+    {
+      "pair": "Co-Co",
+      "shell": "8",
+      "five_volume_local_slope_meV_per_A": "0.05822036036117679",
+      "radial_model_derivative_meV_per_A": "-0.18138028380431345",
+      "same_sign": "False"
+    },
+    {
+      "pair": "Co-Co",
+      "shell": "9",
+      "five_volume_local_slope_meV_per_A": "0.05168182264218205",
+      "radial_model_derivative_meV_per_A": "-0.18633542919183915",
+      "same_sign": "False"
+    }
+  ],
+  "raw_frozen_production_accepted": false,
+  "moving_production_accepted": false,
+  "reasons": [
+    "Complete-band agreement is conditional numerical cell equivalence, not integration convergence or physical validation.",
+    "Five-volume data use default band policy, not the complete-band diagnostic values. Do not transfer acceptance between them.",
+    "Complete-band nearest Fe-Co J changes sign and magnitude substantially; contour integration/band treatment need diagnosis.",
+    "Fe-Fe nested volume-validation RMSE exceeds prespecified 0.2 meV threshold.",
+    "Analytic derivative self-consistency does not validate a physical bond force or independent bond derivative."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "VC05": {
+    "geometry": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC05.data",
+    "geometry_sha256": "e3e37df6b032989026c4b93aa6ed7fa939d868cd0771bf22a7fbfe91958ce692",
+    "deletion_record": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VC05.json",
+    "deletion_sha256": "d20a1775f1bdba78f1b052ecf14580653d273d43e506b42de46f232eb4039b22",
+    "input_sha256": "587310aa9f83443b0461652715fe4bab6d3a4f6aec8c2f0ae8f4221991ffb201",
+    "N": 3284,
+    "Ms_muB": 7359.1156,
+    "thermal_seed": 913731
+  },
+  "VR05": {
+    "geometry": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR05.data",
+    "geometry_sha256": "b51c32423d0921eea145265c4c0df4f0e51dee7be572e265b4fab28d1075e7fe",
+    "deletion_record": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/assets/geometries/W1_VR05.json",
+    "deletion_sha256": "428f7a1e221c923edd599976f3e8cc8730e9c8b22296735decd9f9af58cc7f04",
+    "input_sha256": "2669d3562b6416f34fa97b183acd42316e6fcde1348d1edf6f73adf06afb4cdc",
+    "N": 3284,
+    "Ms_muB": 7359.1156,
+    "thermal_seed": 913731
+  }
+}

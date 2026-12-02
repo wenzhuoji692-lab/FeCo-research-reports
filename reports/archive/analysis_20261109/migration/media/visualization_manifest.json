@@ -1,0 +1,113 @@
+[
+  {
+    "configuration": "VC2",
+    "frames": 21,
+    "times_ps": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250
+    ],
+    "slab_thickness_A": 8,
+    "center_ref_A": [
+      25.18989914163092,
+      25.33613948497855,
+      25.336139484978588
+    ],
+    "camera_fov_A": 28,
+    "ovito_renderer": "Tachyon",
+    "actual_atoms": true,
+    "empty_site_counts_are_whole_cell": true
+  },
+  {
+    "configuration": "V0",
+    "frames": 21,
+    "times_ps": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250
+    ],
+    "slab_thickness_A": 8,
+    "center_ref_A": [
+      25.18989914163092,
+      25.33613948497855,
+      25.336139484978588
+    ],
+    "camera_fov_A": 28,
+    "ovito_renderer": "Tachyon",
+    "actual_atoms": true,
+    "empty_site_counts_are_whole_cell": true
+  },
+  {
+    "configuration": "VR2",
+    "frames": 21,
+    "times_ps": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250
+    ],
+    "slab_thickness_A": 8,
+    "center_ref_A": [
+      25.18989914163092,
+      25.33613948497855,
+      25.336139484978588
+    ],
+    "camera_fov_A": 28,
+    "ovito_renderer": "Tachyon",
+    "actual_atoms": true,
+    "empty_site_counts_are_whole_cell": true
+  }
+]

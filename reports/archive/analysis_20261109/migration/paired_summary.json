@@ -1,0 +1,1251 @@
+{
+  "cases": [
+    {
+      "case": "V0_T300_spin_on",
+      "configuration": "V0",
+      "temperature_K": 300,
+      "spin": "on",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.02176520810040385,
+      "reported_pressure_mean_GPa": 0.5416695380784787,
+      "temperature_mean_K": 299.8921530760063,
+      "final_BCC_fraction_cutoff015": 1.0,
+      "final_BCC_fraction_cutoff010": 1.0,
+      "final_BCC_fraction_cutoff020": 1.0
+    },
+    {
+      "case": "V0_T800_spin_on",
+      "configuration": "V0",
+      "temperature_K": 800,
+      "spin": "on",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.08587678714506215,
+      "reported_pressure_mean_GPa": 1.502637716482865,
+      "temperature_mean_K": 799.1055704243677,
+      "final_BCC_fraction_cutoff015": 0.9997427983539094,
+      "final_BCC_fraction_cutoff010": 0.9994855967078189,
+      "final_BCC_fraction_cutoff020": 0.9997427983539094
+    },
+    {
+      "case": "V0_T300_spin_off",
+      "configuration": "V0",
+      "temperature_K": 300,
+      "spin": "off",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.02116438287786964,
+      "reported_pressure_mean_GPa": -0.004690665089495185,
+      "temperature_mean_K": 299.8147786050296,
+      "final_BCC_fraction_cutoff015": 1.0,
+      "final_BCC_fraction_cutoff010": 1.0,
+      "final_BCC_fraction_cutoff020": 1.0
+    },
+    {
+      "case": "V0_T800_spin_off",
+      "configuration": "V0",
+      "temperature_K": 800,
+      "spin": "off",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.08406236315638335,
+      "reported_pressure_mean_GPa": 0.027554770490481554,
+      "temperature_mean_K": 800.0507046423544,
+      "final_BCC_fraction_cutoff015": 1.0,
+      "final_BCC_fraction_cutoff010": 0.9999142661179699,
+      "final_BCC_fraction_cutoff020": 1.0
+    },
+    {
+      "case": "V0_T1100_spin_off",
+      "configuration": "V0",
+      "temperature_K": 1100,
+      "spin": "off",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.12684314975133937,
+      "reported_pressure_mean_GPa": 0.005471827143562898,
+      "temperature_mean_K": 1099.998928974681,
+      "final_BCC_fraction_cutoff015": 0.9993998628257887,
+      "final_BCC_fraction_cutoff010": 0.9864540466392319,
+      "final_BCC_fraction_cutoff020": 0.9993998628257887
+    },
+    {
+      "case": "V0_T1100_spin_on",
+      "configuration": "V0",
+      "temperature_K": 1100,
+      "spin": "on",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 0,
+      "largest_cluster_at_50ps": 0,
+      "largest_cluster_at_250ps": 0,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 0,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 0,
+      "production_empty_sites_max": 0,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.14134109930447916,
+      "reported_pressure_mean_GPa": 2.17854534889566,
+      "temperature_mean_K": 1100.279754233805,
+      "final_BCC_fraction_cutoff015": 0.9969993141289437,
+      "final_BCC_fraction_cutoff010": 0.957218792866941,
+      "final_BCC_fraction_cutoff020": 0.9969993141289437
+    },
+    {
+      "case": "VR2_T300_spin_on",
+      "configuration": "VR2",
+      "temperature_K": 300,
+      "spin": "on",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 3,
+      "largest_cluster_at_250ps": 3,
+      "isolated_empty_sites_at_250ps": 206,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 233,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.024879726031192127,
+      "reported_pressure_mean_GPa": -1.3960637364017725,
+      "temperature_mean_K": 300.1801367396494,
+      "final_BCC_fraction_cutoff015": 0.7522526463126585,
+      "final_BCC_fraction_cutoff010": 0.7521651649024582,
+      "final_BCC_fraction_cutoff020": 0.7891698014171988
+    },
+    {
+      "case": "VR2_T300_spin_off",
+      "configuration": "VR2",
+      "temperature_K": 300,
+      "spin": "off",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 1,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 3,
+      "largest_cluster_at_250ps": 3,
+      "isolated_empty_sites_at_250ps": 208,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 233,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.02432547504624606,
+      "reported_pressure_mean_GPa": -1.9070943530118276,
+      "temperature_mean_K": 299.9544008211271,
+      "final_BCC_fraction_cutoff015": 0.7524276091330592,
+      "final_BCC_fraction_cutoff010": 0.7524276091330592,
+      "final_BCC_fraction_cutoff020": 0.7904820225702038
+    },
+    {
+      "case": "VR2_T800_spin_off",
+      "configuration": "VR2",
+      "temperature_K": 800,
+      "spin": "off",
+      "candidate_fills_observation": 5600,
+      "candidate_fills_preparation": 1027,
+      "unique_filling_atoms": 2209,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 2,
+      "largest_cluster_at_250ps": 2,
+      "isolated_empty_sites_at_250ps": 231,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 237,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 1.0609989647070581,
+      "reported_pressure_mean_GPa": -3.244627716818309,
+      "temperature_mean_K": 800.41949713529,
+      "final_BCC_fraction_cutoff015": 0.7267080745341615,
+      "final_BCC_fraction_cutoff010": 0.6462251771498556,
+      "final_BCC_fraction_cutoff020": 0.738693027731607
+    },
+    {
+      "case": "VR2_T800_spin_on",
+      "configuration": "VR2",
+      "temperature_K": 800,
+      "spin": "on",
+      "candidate_fills_observation": 5549,
+      "candidate_fills_preparation": 1758,
+      "unique_filling_atoms": 2417,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 1,
+      "largest_cluster_at_250ps": 3,
+      "isolated_empty_sites_at_250ps": 226,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 239,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 1.219210118979985,
+      "reported_pressure_mean_GPa": -2.128648186246183,
+      "temperature_mean_K": 800.2068644965843,
+      "final_BCC_fraction_cutoff015": 0.6942524713498381,
+      "final_BCC_fraction_cutoff010": 0.6009972880762838,
+      "final_BCC_fraction_cutoff020": 0.7049252033942787
+    },
+    {
+      "case": "VR2_T1100_spin_off",
+      "configuration": "VR2",
+      "temperature_K": 1100,
+      "spin": "off",
+      "candidate_fills_observation": 9496,
+      "candidate_fills_preparation": 2679,
+      "unique_filling_atoms": 3775,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 1,
+      "largest_cluster_at_250ps": 2,
+      "isolated_empty_sites_at_250ps": 235,
+      "final_empty_sites": 239,
+      "final_double_occupancy_excess": 6,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 241,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 2.5891276521830546,
+      "reported_pressure_mean_GPa": -3.4396038079336257,
+      "temperature_mean_K": 1099.9704014185656,
+      "final_BCC_fraction_cutoff015": 0.6415011809990377,
+      "final_BCC_fraction_cutoff010": 0.45866503368034295,
+      "final_BCC_fraction_cutoff020": 0.6596098329105066
+    },
+    {
+      "case": "VR2_T1100_spin_on",
+      "configuration": "VR2",
+      "temperature_K": 1100,
+      "spin": "on",
+      "candidate_fills_observation": 10922,
+      "candidate_fills_preparation": 3590,
+      "unique_filling_atoms": 5023,
+      "largest_cluster_at_0ps": 3,
+      "largest_cluster_at_50ps": 2,
+      "largest_cluster_at_250ps": 1,
+      "isolated_empty_sites_at_250ps": 236,
+      "final_empty_sites": 236,
+      "final_double_occupancy_excess": 3,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 245,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 3.4643834954760813,
+      "reported_pressure_mean_GPa": -1.315239321485274,
+      "temperature_mean_K": 1101.0096730503221,
+      "final_BCC_fraction_cutoff015": 0.6151692765287377,
+      "final_BCC_fraction_cutoff010": 0.34327705362610444,
+      "final_BCC_fraction_cutoff020": 0.6344151867728107
+    },
+    {
+      "case": "VC2_T300_spin_off",
+      "configuration": "VC2",
+      "temperature_K": 300,
+      "spin": "off",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 233,
+      "largest_cluster_at_250ps": 233,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 233,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.02186824342209215,
+      "reported_pressure_mean_GPa": -0.27499952238999,
+      "temperature_mean_K": 300.14104174154926,
+      "final_BCC_fraction_cutoff015": 0.9769049077071122,
+      "final_BCC_fraction_cutoff010": 0.9769049077071122,
+      "final_BCC_fraction_cutoff020": 0.9769049077071122
+    },
+    {
+      "case": "VC2_T300_spin_on",
+      "configuration": "VC2",
+      "temperature_K": 300,
+      "spin": "on",
+      "candidate_fills_observation": 0,
+      "candidate_fills_preparation": 0,
+      "unique_filling_atoms": 0,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 233,
+      "largest_cluster_at_250ps": 233,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 233,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.02302129532782499,
+      "reported_pressure_mean_GPa": 0.24095350968496934,
+      "temperature_mean_K": 300.13480872946946,
+      "final_BCC_fraction_cutoff015": 0.9769049077071122,
+      "final_BCC_fraction_cutoff010": 0.9769049077071122,
+      "final_BCC_fraction_cutoff020": 0.9769923891173126
+    },
+    {
+      "case": "VC2_T800_spin_off",
+      "configuration": "VC2",
+      "temperature_K": 800,
+      "spin": "off",
+      "candidate_fills_observation": 31,
+      "candidate_fills_preparation": 1,
+      "unique_filling_atoms": 18,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 233,
+      "largest_cluster_at_250ps": 233,
+      "isolated_empty_sites_at_250ps": 0,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 234,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.09168806395578197,
+      "reported_pressure_mean_GPa": -0.28903930808748995,
+      "temperature_mean_K": 800.377355607698,
+      "final_BCC_fraction_cutoff015": 0.9768174262969119,
+      "final_BCC_fraction_cutoff010": 0.9767299448867116,
+      "final_BCC_fraction_cutoff020": 0.9769049077071122
+    },
+    {
+      "case": "VC2_T800_spin_on",
+      "configuration": "VC2",
+      "temperature_K": 800,
+      "spin": "on",
+      "candidate_fills_observation": 209,
+      "candidate_fills_preparation": 23,
+      "unique_filling_atoms": 112,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 233,
+      "largest_cluster_at_250ps": 230,
+      "isolated_empty_sites_at_250ps": 3,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 234,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.14486875037957186,
+      "reported_pressure_mean_GPa": 0.9988535456179438,
+      "temperature_mean_K": 800.4326176842015,
+      "final_BCC_fraction_cutoff015": 0.9751552795031055,
+      "final_BCC_fraction_cutoff010": 0.973143207068498,
+      "final_BCC_fraction_cutoff020": 0.9753302423235063
+    },
+    {
+      "case": "VC2_T1100_spin_off",
+      "configuration": "VC2",
+      "temperature_K": 1100,
+      "spin": "off",
+      "candidate_fills_observation": 550,
+      "candidate_fills_preparation": 66,
+      "unique_filling_atoms": 200,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 229,
+      "largest_cluster_at_250ps": 229,
+      "isolated_empty_sites_at_250ps": 4,
+      "final_empty_sites": 233,
+      "final_double_occupancy_excess": 0,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 235,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 0.27229514922538633,
+      "reported_pressure_mean_GPa": -0.4227258733213122,
+      "temperature_mean_K": 1099.9546435857246,
+      "final_BCC_fraction_cutoff015": 0.9708686904032893,
+      "final_BCC_fraction_cutoff010": 0.9506604846470125,
+      "final_BCC_fraction_cutoff020": 0.9715685416848919
+    },
+    {
+      "case": "VC2_T1100_spin_on",
+      "configuration": "VC2",
+      "temperature_K": 1100,
+      "spin": "on",
+      "candidate_fills_observation": 3982,
+      "candidate_fills_preparation": 632,
+      "unique_filling_atoms": 1773,
+      "largest_cluster_at_0ps": 233,
+      "largest_cluster_at_50ps": 184,
+      "largest_cluster_at_250ps": 163,
+      "isolated_empty_sites_at_250ps": 70,
+      "final_empty_sites": 237,
+      "final_double_occupancy_excess": 4,
+      "production_empty_sites_min": 233,
+      "production_empty_sites_max": 243,
+      "production_mapping_valid_fraction": 1.0,
+      "observation_endpoint_atom_MSD_A2": 1.4491417997615532,
+      "reported_pressure_mean_GPa": 0.5775851583911304,
+      "temperature_mean_K": 1099.016044113967,
+      "final_BCC_fraction_cutoff015": 0.8793631353337416,
+      "final_BCC_fraction_cutoff010": 0.7658997463039104,
+      "final_BCC_fraction_cutoff020": 0.8856617968681655
+    }
+  ],
+  "pairs": [
+    {
+      "configuration": "V0",
+      "temperature_K": 300,
+      "off_candidates": 0,
+      "on_candidates": 0,
+      "on_over_off_candidate_ratio": null,
+      "off_observation_MSD_A2": 0.02116438287786964,
+      "on_observation_MSD_A2": 0.02176520810040385,
+      "off_largest_cluster_50ps": 0,
+      "on_largest_cluster_50ps": 0,
+      "off_largest_cluster_250ps": 0,
+      "on_largest_cluster_250ps": 0,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "V0",
+      "temperature_K": 800,
+      "off_candidates": 0,
+      "on_candidates": 0,
+      "on_over_off_candidate_ratio": null,
+      "off_observation_MSD_A2": 0.08406236315638335,
+      "on_observation_MSD_A2": 0.08587678714506215,
+      "off_largest_cluster_50ps": 0,
+      "on_largest_cluster_50ps": 0,
+      "off_largest_cluster_250ps": 0,
+      "on_largest_cluster_250ps": 0,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "V0",
+      "temperature_K": 1100,
+      "off_candidates": 0,
+      "on_candidates": 0,
+      "on_over_off_candidate_ratio": null,
+      "off_observation_MSD_A2": 0.12684314975133937,
+      "on_observation_MSD_A2": 0.14134109930447916,
+      "off_largest_cluster_50ps": 0,
+      "on_largest_cluster_50ps": 0,
+      "off_largest_cluster_250ps": 0,
+      "on_largest_cluster_250ps": 0,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 300,
+      "off_candidates": 0,
+      "on_candidates": 0,
+      "on_over_off_candidate_ratio": null,
+      "off_observation_MSD_A2": 0.02432547504624606,
+      "on_observation_MSD_A2": 0.024879726031192127,
+      "off_largest_cluster_50ps": 3,
+      "on_largest_cluster_50ps": 3,
+      "off_largest_cluster_250ps": 3,
+      "on_largest_cluster_250ps": 3,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 800,
+      "off_candidates": 5600,
+      "on_candidates": 5549,
+      "on_over_off_candidate_ratio": 0.9908928571428571,
+      "off_observation_MSD_A2": 1.0609989647070581,
+      "on_observation_MSD_A2": 1.219210118979985,
+      "off_largest_cluster_50ps": 2,
+      "on_largest_cluster_50ps": 1,
+      "off_largest_cluster_250ps": 2,
+      "on_largest_cluster_250ps": 3,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 1100,
+      "off_candidates": 9496,
+      "on_candidates": 10922,
+      "on_over_off_candidate_ratio": 1.1501684919966302,
+      "off_observation_MSD_A2": 2.5891276521830546,
+      "on_observation_MSD_A2": 3.4643834954760813,
+      "off_largest_cluster_50ps": 1,
+      "on_largest_cluster_50ps": 2,
+      "off_largest_cluster_250ps": 2,
+      "on_largest_cluster_250ps": 1,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 300,
+      "off_candidates": 0,
+      "on_candidates": 0,
+      "on_over_off_candidate_ratio": null,
+      "off_observation_MSD_A2": 0.02186824342209215,
+      "on_observation_MSD_A2": 0.02302129532782499,
+      "off_largest_cluster_50ps": 233,
+      "on_largest_cluster_50ps": 233,
+      "off_largest_cluster_250ps": 233,
+      "on_largest_cluster_250ps": 233,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 800,
+      "off_candidates": 31,
+      "on_candidates": 209,
+      "on_over_off_candidate_ratio": 6.741935483870968,
+      "off_observation_MSD_A2": 0.09168806395578197,
+      "on_observation_MSD_A2": 0.14486875037957186,
+      "off_largest_cluster_50ps": 233,
+      "on_largest_cluster_50ps": 233,
+      "off_largest_cluster_250ps": 233,
+      "on_largest_cluster_250ps": 230,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 1100,
+      "off_candidates": 550,
+      "on_candidates": 3982,
+      "on_over_off_candidate_ratio": 7.24,
+      "off_observation_MSD_A2": 0.27229514922538633,
+      "on_observation_MSD_A2": 1.4491417997615532,
+      "off_largest_cluster_50ps": 229,
+      "on_largest_cluster_50ps": 184,
+      "off_largest_cluster_250ps": 229,
+      "on_largest_cluster_250ps": 163,
+      "independent_seed_replicas": 1,
+      "diffusion_coefficient_A2_per_ps": null
+    }
+  ],
+  "paired_input_audit": [
+    {
+      "configuration": "V0",
+      "temperature_K": 300,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "75ff9b85743450312e84fcf5a03efce63fcdd3cb6b05cb3b21913b3facc30621",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.7357,
+        51.7357,
+        51.7357
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "V0",
+      "temperature_K": 800,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "3ef5726178a006ea759f6d93dbb1e8b55d533d78afff9caff8c91bec1c359a34",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.9984,
+        51.9984,
+        51.9984
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "V0",
+      "temperature_K": 1100,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "83e3427044337c52cb2a906c7823993b5d0d8d4a2dabfcde468bd3f86fe5a93a",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        52.1668,
+        52.1668,
+        52.1668
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 300,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "1628acf8178abee67954781e1bf2e38b151154018654a8e697144e0dcb630b29",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.7357,
+        51.7357,
+        51.7357
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 800,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "e33a4e627d803c08b5f799e2b08c78be056dfdd0d6e5b605ca0b400c321c6c85",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.9984,
+        51.9984,
+        51.9984
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VR2",
+      "temperature_K": 1100,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "18118d9e6da39f0bc840fdd6046207d6c434c17a2a820a195815c0c0f74a8456",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        52.1668,
+        52.1668,
+        52.1668
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 300,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "e0e399a53a58c66df0e2ee4ea0c7709feaddfc96c2ad936ac4fca731a5510b5d",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.7357,
+        51.7357,
+        51.7357
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 800,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "fd8a6f1bdf4a5837718e57eea57e07bee73cf4be53d0552f060ffb9bf7cc21bd",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        51.9984,
+        51.9984,
+        51.9984
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    },
+    {
+      "configuration": "VC2",
+      "temperature_K": 1100,
+      "common_initial_metadata_equal": true,
+      "paired_data_sha256": "a1bf302ed750940534eb88ae7f1303b27445429b673fc8c0525589b929d7ba63",
+      "coordinates_velocities_from_same_file": true,
+      "lattice_bath_commands_equal": true,
+      "dt_fs": 0.25,
+      "box_A": [
+        52.1668,
+        52.1668,
+        52.1668
+      ],
+      "protocol_ps": [
+        20,
+        30,
+        200
+      ]
+    }
+  ],
+  "independent_WS_checks": [
+    {
+      "case": "V0_T300_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "V0_T800_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "V0_T300_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "V0_T800_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "V0_T1100_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "V0_T1100_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 0,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T300_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T300_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T800_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T800_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T1100_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 239,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VR2_T1100_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 236,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T300_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T300_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T800_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T800_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T1100_spin_off",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 233,
+      "all_original_atom_ids_and_types_preserved": true
+    },
+    {
+      "case": "VC2_T1100_spin_on",
+      "independent_periodic_KDTree_matches": true,
+      "final_empty_sites": 237,
+      "all_original_atom_ids_and_types_preserved": true
+    }
+  ],
+  "legacy_off_regression": [
+    {
+      "case": "V0_T300_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "V0_T800_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "V0_T1100_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VR2_T300_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VR2_T800_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VR2_T1100_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VC2_T300_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VC2_T800_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    },
+    {
+      "case": "VC2_T1100_spin_off",
+      "legacy_off_full_frame_counts_identical": true
+    }
+  ],
+  "local_review": [
+    {
+      "case": "VR2_T800_spin_off",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 711,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 10,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.06894858317187191
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "140.4",
+          "filling_atom_id": 4195,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 10,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.04997634943646423
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "249.0",
+          "filling_atom_id": 6599,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 9,
+          "coordination_max": 14,
+          "max_abs_mean_bond_stretch": 0.10323473051301435
+        }
+      ],
+      "final_isolated_reference_sites": 0,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 0,
+      "elapsed_s": 28.176214748993516,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VR2_T800_spin_on",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 3840,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 9,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.0933887973483074
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "137.6",
+          "filling_atom_id": 9644,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 10,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.05894671006281915
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "249.0",
+          "filling_atom_id": 7936,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 10,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.06190706321894823
+        }
+      ],
+      "final_isolated_reference_sites": 0,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 0,
+      "elapsed_s": 28.373290955089033,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VR2_T1100_spin_off",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 2089,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 8,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.06415769006604455
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "139.8",
+          "filling_atom_id": 8588,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 8,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.08607007020677382
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "249.0",
+          "filling_atom_id": 7747,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 10,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.076808083883384
+        }
+      ],
+      "final_isolated_reference_sites": 0,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 0,
+      "elapsed_s": 28.70865521673113,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VR2_T1100_spin_on",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 1288,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 9,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.0721334588407494
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "143.20000000000002",
+          "filling_atom_id": 7968,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 9,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.046154808672529635
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "249.0",
+          "filling_atom_id": 10896,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 9,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.0575551574111095
+        }
+      ],
+      "final_isolated_reference_sites": 0,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 0,
+      "elapsed_s": 28.66082503274083,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VC2_T800_spin_off",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.5",
+          "filling_atom_id": 4676,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 6,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.07524068721724864
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "92.4",
+          "filling_atom_id": 6991,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 6,
+          "coordination_max": 9,
+          "max_abs_mean_bond_stretch": 0.10919649848646773
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "170.20000000000002",
+          "filling_atom_id": 5050,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 3,
+          "coordination_max": 8,
+          "max_abs_mean_bond_stretch": 0.08068954200882628
+        }
+      ],
+      "final_isolated_reference_sites": 0,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 0,
+      "elapsed_s": 30.587432370521128,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VC2_T800_spin_on",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 6930,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 4,
+          "coordination_max": 8,
+          "max_abs_mean_bond_stretch": 0.09210651612900955
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "145.70000000000002",
+          "filling_atom_id": 6991,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 6,
+          "coordination_max": 9,
+          "max_abs_mean_bond_stretch": 0.06543485064758481
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "246.20000000000002",
+          "filling_atom_id": 4674,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 4,
+          "coordination_max": 7,
+          "max_abs_mean_bond_stretch": 0.07342900691586607
+        }
+      ],
+      "final_isolated_reference_sites": 3,
+      "first_isolated_before_observation": 0,
+      "first_isolated_during_observation": 2,
+      "elapsed_s": 30.166135468520224,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VC2_T1100_spin_off",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.2",
+          "filling_atom_id": 4738,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 6,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.07790806755300639
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "173.6",
+          "filling_atom_id": 7010,
+          "source_destination_occupancy_consistent": false,
+          "coordination_min": 6,
+          "coordination_max": 10,
+          "max_abs_mean_bond_stretch": 0.1011497182094101
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "248.9",
+          "filling_atom_id": 7319,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 4,
+          "coordination_max": 9,
+          "max_abs_mean_bond_stretch": 0.09818358846107689
+        }
+      ],
+      "final_isolated_reference_sites": 4,
+      "first_isolated_before_observation": 1,
+      "first_isolated_during_observation": 3,
+      "elapsed_s": 30.10832881834358,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    },
+    {
+      "case": "VC2_T1100_spin_on",
+      "selected_events": 3,
+      "events": [
+        {
+          "review_id": "event00",
+          "onset_ps": "50.0",
+          "filling_atom_id": 5097,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 9,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.09511306619496551
+        },
+        {
+          "review_id": "event01",
+          "onset_ps": "148.9",
+          "filling_atom_id": 9150,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 9,
+          "coordination_max": 12,
+          "max_abs_mean_bond_stretch": 0.07382757630696402
+        },
+        {
+          "review_id": "event02",
+          "onset_ps": "249.0",
+          "filling_atom_id": 5084,
+          "source_destination_occupancy_consistent": true,
+          "coordination_min": 9,
+          "coordination_max": 13,
+          "max_abs_mean_bond_stretch": 0.07221044071600224
+        }
+      ],
+      "final_isolated_reference_sites": 70,
+      "first_isolated_before_observation": 8,
+      "first_isolated_during_observation": 37,
+      "elapsed_s": 30.20448669884354,
+      "scope": "Selected local occupancy/coordination review only. Repeated reverse fills and collective rearrangements are not independent diffusion hops."
+    }
+  ],
+  "cluster_topology": [
+    {
+      "case": "VC2_T300_spin_off",
+      "merge_events_observation": 0,
+      "split_events_observation": 0,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    },
+    {
+      "case": "VC2_T300_spin_on",
+      "merge_events_observation": 0,
+      "split_events_observation": 0,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    },
+    {
+      "case": "VC2_T800_spin_off",
+      "merge_events_observation": 0,
+      "split_events_observation": 0,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    },
+    {
+      "case": "VC2_T800_spin_on",
+      "merge_events_observation": 1,
+      "split_events_observation": 1,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    },
+    {
+      "case": "VC2_T1100_spin_off",
+      "merge_events_observation": 10,
+      "split_events_observation": 9,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    },
+    {
+      "case": "VC2_T1100_spin_on",
+      "merge_events_observation": 1068,
+      "split_events_observation": 1087,
+      "interpretation": "Graph topology diagnostics include thermal mapping fluctuations and repeated mergers/splits; not a count of escaped vacancies."
+    }
+  ],
+  "conclusions": {
+    "no_production_candidates": "All V0 and all 300K conditions have no 1ps persistent nearest-neighbor fill candidates within 200ps.",
+    "clustered_high_T": "VC2: candidate counts 31->209 at 800K and 550->3982 at 1100K. Strong descriptive response, not a statistical rate ratio.",
+    "random_high_T": "VR2: 5600->5549 at 800K and 9496->10922 at 1100K; no universal spin-enhancement trend established.",
+    "reconstruction": "VC2 1100K spin-on largest cluster is already 184 at 50ps (off229), then163 at250ps. Four final excess occupancies (maximum ten during observation) and local structural changes prevent interpreting all isolated empty sites as escaped physical vacancies."
+  },
+  "diffusion_coefficients_reported": false,
+  "limitations": [
+    "Global mapping-valid diagnostic does not guarantee each local vacancy identity or a lattice-hop mechanism.",
+    "Repeated, reverse and collective filling events are not independent diffusion jumps. No stable diffusive interval or multi-seed uncertainty was established.",
+    "PTM Other is not by itself melting; 0.10/0.15/0.20 sensitivity is included.",
+    "Pressure is reported as a code diagnostic at common fixed volume; it does not independently certify exchange virial or physical magnetostriction."
+  ]
+}

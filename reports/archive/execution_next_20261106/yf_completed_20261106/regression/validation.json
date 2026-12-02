@@ -1,0 +1,17 @@
+[
+  {
+    "frequency_MHz": 500.0,
+    "max_difference": 0.0,
+    "passed": true
+  },
+  {
+    "frequency_MHz": 250.0,
+    "max_difference": 0.0,
+    "passed": true
+  },
+  {
+    "frequency_MHz": 125.0,
+    "max_difference": 0.0,
+    "passed": true
+  }
+]

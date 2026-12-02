@@ -1,0 +1,1929 @@
+{
+  "checked_at": "2026-11-24T10:00:21+08:00",
+  "root": "/data/home/hujun/jwz/FeCo_VM_300K_64_20261122",
+  "production": "4832227",
+  "reference": {
+    "job": "4832227_0",
+    "state": "RUNNING"
+  },
+  "cases": {
+    "VC02": {
+      "job": "4832227_1",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T04:22:30",
+      "atoms": 3386,
+      "nominal_percent": 2,
+      "actual_percent": 2.025462962962963,
+      "phases": {
+        "1": {
+          "sha256": "18220048d066d3b37c74622c6d4ce0df45255291117dcf0958332d4ec937fc65",
+          "file": "VC02_cycle1.dat"
+        },
+        "2": {
+          "sha256": "dec9b81bf24721025a55c2eb08fef3ed1abec437c9b72e8ea1ebb0774d6f69c2",
+          "file": "VC02_cycle2.dat"
+        },
+        "3": {
+          "sha256": "1ab761c6e639e9a0260c3d5d8b2f6384ae1d1f09a8d693e39bc96da13c9ae6cb",
+          "file": "VC02_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 10194.47213296198,
+          "signed_area_muB_T": -10194.47213296198,
+          "max_moment_muB": 2.87585,
+          "min_moment_muB": 1.76561,
+          "closure_muB": 503.97999999999956,
+          "positive_endpoint_muB": [
+            7311.54,
+            6807.56
+          ],
+          "negative_endpoint_muB": -6813.03,
+          "coercive_down_T": [
+            -0.04770434829400201,
+            -0.055334139063570514,
+            -0.5330171967128385,
+            -0.5592701744573749,
+            -0.5678192684889221
+          ],
+          "coercive_up_T": [
+            0.32163809927741027
+          ],
+          "endpoint_projection_fraction": [
+            0.9290771670512651,
+            -0.8657634200363687,
+            0.8650485350533765
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 12332.415839672754,
+          "signed_area_muB_T": -12332.415839672754,
+          "max_moment_muB": 2.87588,
+          "min_moment_muB": 1.76676,
+          "closure_muB": 229.6299999999992,
+          "positive_endpoint_muB": [
+            6807.56,
+            7037.19
+          ],
+          "negative_endpoint_muB": -6816.17,
+          "coercive_down_T": [
+            -0.04370626124632736,
+            -0.06331234897048268,
+            -0.4424381358163531,
+            -0.44303805303500665,
+            -0.6624893893068957
+          ],
+          "coercive_up_T": [
+            0.40801781085070726,
+            0.4142582757241868,
+            0.42731038147749406
+          ],
+          "endpoint_projection_fraction": [
+            0.8650485350533765,
+            -0.8661558304582913,
+            0.89425870153635
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 6632.48486700451,
+          "signed_area_muB_T": -6632.48486700451,
+          "max_moment_muB": 2.8761,
+          "min_moment_muB": 1.767,
+          "closure_muB": 197.28999999999996,
+          "positive_endpoint_muB": [
+            7037.19,
+            6839.9
+          ],
+          "negative_endpoint_muB": -6629.24,
+          "coercive_down_T": [
+            0.016048443767411266
+          ],
+          "coercive_up_T": [
+            0.5782374102344813
+          ],
+          "endpoint_projection_fraction": [
+            0.89425870153635,
+            -0.8424062286753391,
+            0.8691514086431
+          ]
+        }
+      ]
+    },
+    "VR02": {
+      "job": "4832227_2",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T05:27:04",
+      "atoms": 3386,
+      "nominal_percent": 2,
+      "actual_percent": 2.025462962962963,
+      "phases": {
+        "1": {
+          "sha256": "52afdb6df13d57c06d9cf31c7d61c162159f7b2230ac2fbdf8ab442db677c81d",
+          "file": "VR02_cycle1.dat"
+        },
+        "2": {
+          "sha256": "1fcf9e4eb12b8066b056cfd15f730c5916def4ea8eb5bb56b4dd7984c1210f81",
+          "file": "VR02_cycle2.dat"
+        },
+        "3": {
+          "sha256": "5b427c7e010b833582ba83b41bf5710da1e426ef7fcbf7da6f24c8845463cdd7",
+          "file": "VR02_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8981.2251097338,
+          "signed_area_muB_T": -8981.2251097338,
+          "max_moment_muB": 2.87664,
+          "min_moment_muB": 1.76469,
+          "closure_muB": 26.270000000000437,
+          "positive_endpoint_muB": [
+            7184.5,
+            7158.23
+          ],
+          "negative_endpoint_muB": -7045.57,
+          "coercive_down_T": [
+            -0.37628177616807135
+          ],
+          "coercive_up_T": [
+            0.3015871629053702
+          ],
+          "endpoint_projection_fraction": [
+            0.9129399984497365,
+            -0.8952894683338415,
+            0.9096168752779719
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 11761.49451710627,
+          "signed_area_muB_T": -11761.49451710627,
+          "max_moment_muB": 2.87659,
+          "min_moment_muB": 1.7663,
+          "closure_muB": 86.85999999999967,
+          "positive_endpoint_muB": [
+            7158.23,
+            7071.37
+          ],
+          "negative_endpoint_muB": -7347.65,
+          "coercive_down_T": [
+            -0.48834867255970343,
+            -0.4987974977963382,
+            -0.5226438612212992,
+            -0.561147925491848,
+            -0.5639135883907495,
+            -0.5712852023574081,
+            -0.5855707526730684
+          ],
+          "coercive_up_T": [
+            0.3971412477531602,
+            0.3971529945559294,
+            0.41991040083012
+          ],
+          "endpoint_projection_fraction": [
+            0.9096168752779719,
+            -0.9336621044485756,
+            0.8985621978105761
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 9063.181263546925,
+          "signed_area_muB_T": -9063.181263546925,
+          "max_moment_muB": 2.87717,
+          "min_moment_muB": 1.76225,
+          "closure_muB": 313.3299999999999,
+          "positive_endpoint_muB": [
+            7071.37,
+            7384.7
+          ],
+          "negative_endpoint_muB": -6761.66,
+          "coercive_down_T": [
+            -0.42331939456876205,
+            -0.4864306313394165,
+            -0.49272684233389374,
+            -0.5007449755887808,
+            -0.5075467757751136,
+            -0.5102741546356456,
+            -0.5174651378211564
+          ],
+          "coercive_up_T": [
+            0.22290406067589652,
+            0.23890820099535928,
+            0.2467282471112304
+          ],
+          "endpoint_projection_fraction": [
+            0.8985621978105761,
+            -0.8592115746523653,
+            0.9383545281733808
+          ]
+        }
+      ]
+    },
+    "VC035": {
+      "job": "4832227_3",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T04:45:50",
+      "atoms": 3336,
+      "nominal_percent": 3.5,
+      "actual_percent": 3.4722222222222223,
+      "phases": {
+        "1": {
+          "sha256": "8cde85b3414e0337e893cfa3d5c4e47e6d88f535302cbad15ef10902531767f4",
+          "file": "VC035_cycle1.dat"
+        },
+        "2": {
+          "sha256": "b20b1cdf8bbcc00aa9c1b1c18c0e736d2a9424a9bd431ed4193addbb3d556e96",
+          "file": "VC035_cycle2.dat"
+        },
+        "3": {
+          "sha256": "eb8d4a86e1443bdd32e49a3fc1f49ef09a34c6d2e0910cf75f661177cecb9cec",
+          "file": "VC035_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 5668.2164888447505,
+          "signed_area_muB_T": -5668.2164888447505,
+          "max_moment_muB": 2.8756,
+          "min_moment_muB": 1.76563,
+          "closure_muB": 76.41999999999916,
+          "positive_endpoint_muB": [
+            7254.44,
+            7178.02
+          ],
+          "negative_endpoint_muB": -6524.38,
+          "coercive_down_T": [
+            -0.04762432249708917,
+            -0.05184769859479354,
+            -0.10211844757979417,
+            -0.11076581945704997,
+            -0.1463198673547241
+          ],
+          "coercive_up_T": [
+            0.311223831970428
+          ],
+          "endpoint_projection_fraction": [
+            0.9356281961166175,
+            -0.8414993396343226,
+            0.9257660957490714
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 6709.78988338152,
+          "signed_area_muB_T": -6709.78988338152,
+          "max_moment_muB": 2.87567,
+          "min_moment_muB": 1.76462,
+          "closure_muB": 102.8799999999992,
+          "positive_endpoint_muB": [
+            7178.02,
+            7280.9
+          ],
+          "negative_endpoint_muB": -6722.38,
+          "coercive_down_T": [
+            -0.07829744207069805,
+            -0.08278136760421907,
+            -0.10016569957391637,
+            -0.12217568885004952,
+            -0.14539504127542988
+          ],
+          "coercive_up_T": [
+            0.427276011870536
+          ],
+          "endpoint_projection_fraction": [
+            0.9257660957490714,
+            -0.8670000167663837,
+            0.9391001746407224
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 10994.2162458539,
+          "signed_area_muB_T": -10994.2162458539,
+          "max_moment_muB": 2.87548,
+          "min_moment_muB": 1.76475,
+          "closure_muB": 91.22999999999956,
+          "positive_endpoint_muB": [
+            7280.9,
+            7189.67
+          ],
+          "negative_endpoint_muB": -6464.46,
+          "coercive_down_T": [
+            -0.5139190860152627
+          ],
+          "coercive_up_T": [
+            0.3216396592623299
+          ],
+          "endpoint_projection_fraction": [
+            0.9391001746407224,
+            -0.8337731483272842,
+            0.9272913466461854
+          ]
+        }
+      ]
+    },
+    "VR035": {
+      "job": "4832227_4",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T05:23:27",
+      "atoms": 3336,
+      "nominal_percent": 3.5,
+      "actual_percent": 3.4722222222222223,
+      "phases": {
+        "1": {
+          "sha256": "8bc8dde1cd9bc140df4cc32ea1d8fa3b33666c3481bd4943e38289bc27d545d2",
+          "file": "VR035_cycle1.dat"
+        },
+        "2": {
+          "sha256": "684444aa3c9c9fe32d7e8cb5b00c9acc4cf93780be0d90c5fe80b07abc4f14e4",
+          "file": "VR035_cycle2.dat"
+        },
+        "3": {
+          "sha256": "64ab3901bb81f0b94a9dc870ca30b3773f28e9f88ce47f2e20b08973391670b0",
+          "file": "VR035_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 12120.8282222231,
+          "signed_area_muB_T": -12120.8282222231,
+          "max_moment_muB": 2.87714,
+          "min_moment_muB": 1.76505,
+          "closure_muB": 25.520000000000437,
+          "positive_endpoint_muB": [
+            6878.93,
+            6853.41
+          ],
+          "negative_endpoint_muB": -6423.59,
+          "coercive_down_T": [
+            -0.39935384632717674
+          ],
+          "coercive_up_T": [
+            0.539603391694017
+          ],
+          "endpoint_projection_fraction": [
+            0.8872157856111972,
+            -0.8284569391566327,
+            0.8839494039212348
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 9762.9738424397,
+          "signed_area_muB_T": -9762.9738424397,
+          "max_moment_muB": 2.87675,
+          "min_moment_muB": 1.7605,
+          "closure_muB": 494.34000000000015,
+          "positive_endpoint_muB": [
+            6853.41,
+            6359.07
+          ],
+          "negative_endpoint_muB": -6721.05,
+          "coercive_down_T": [
+            -0.25859514755154855,
+            -0.27394831125513214,
+            -0.3333593118058555
+          ],
+          "coercive_up_T": [
+            0.4426961753572729
+          ],
+          "endpoint_projection_fraction": [
+            0.8839494039212348,
+            -0.8668430175869417,
+            0.8201664046307485
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 13227.087379372799,
+          "signed_area_muB_T": -13227.087379372799,
+          "max_moment_muB": 2.87688,
+          "min_moment_muB": 1.76432,
+          "closure_muB": 116.48999999999978,
+          "positive_endpoint_muB": [
+            6359.07,
+            6242.58
+          ],
+          "negative_endpoint_muB": -6218.48,
+          "coercive_down_T": [
+            -0.6063500949632177,
+            -0.6418800399742874,
+            -0.6901012016571884
+          ],
+          "coercive_up_T": [
+            0.20399602597273542,
+            0.2137675420463059,
+            0.4586986661660875
+          ],
+          "endpoint_projection_fraction": [
+            0.8201664046307485,
+            -0.8020388632511923,
+            0.805128509373807
+          ]
+        }
+      ]
+    },
+    "VC05": {
+      "job": "4832227_5",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T03:56:12",
+      "atoms": 3284,
+      "nominal_percent": 5,
+      "actual_percent": 4.976851851851852,
+      "phases": {
+        "1": {
+          "sha256": "c01c4eda9f356d71db3e3fcde0502e7fb8b926acca5caffe5d5270973819c805",
+          "file": "VC05_cycle1.dat"
+        },
+        "2": {
+          "sha256": "b67b6ae693001e9fbc322b8917551c936958c7cfcc6f2f5960df1501382db53c",
+          "file": "VC05_cycle2.dat"
+        },
+        "3": {
+          "sha256": "c68eecb483292f8f4c9d4774677254bef568c75ae773f0d949b5687560120dc3",
+          "file": "VC05_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 11562.73380313255,
+          "signed_area_muB_T": -11562.73380313255,
+          "max_moment_muB": 2.87705,
+          "min_moment_muB": 1.76674,
+          "closure_muB": 429.3900000000003,
+          "positive_endpoint_muB": [
+            6936.81,
+            6507.42
+          ],
+          "negative_endpoint_muB": -6726.47,
+          "coercive_down_T": [
+            -0.4547924051883994,
+            -0.5136874656072001,
+            -0.5198496744932621
+          ],
+          "coercive_up_T": [
+            0.40522945531902954
+          ],
+          "endpoint_projection_fraction": [
+            0.9088944909291496,
+            -0.8813185574952701,
+            0.85257675905485
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 11396.0959065209,
+          "signed_area_muB_T": -11396.0959065209,
+          "max_moment_muB": 2.87644,
+          "min_moment_muB": 1.76604,
+          "closure_muB": 153.85000000000036,
+          "positive_endpoint_muB": [
+            6507.42,
+            6661.27
+          ],
+          "negative_endpoint_muB": -6765.1,
+          "coercive_down_T": [
+            -0.45157368023337907
+          ],
+          "coercive_up_T": [
+            0.4015512584492167
+          ],
+          "endpoint_projection_fraction": [
+            0.85257675905485,
+            -0.8863753092113539,
+            0.8727370155988377
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 13649.6236878093,
+          "signed_area_muB_T": -13649.6236878093,
+          "max_moment_muB": 2.87689,
+          "min_moment_muB": 1.76502,
+          "closure_muB": 33.650000000000546,
+          "positive_endpoint_muB": [
+            6661.27,
+            6627.62
+          ],
+          "negative_endpoint_muB": -6894.12,
+          "coercive_down_T": [
+            -0.4557951857128857
+          ],
+          "coercive_up_T": [
+            0.6034945851883898
+          ],
+          "endpoint_projection_fraction": [
+            0.8727370155988377,
+            -0.9033318133932923,
+            0.8683021414019665
+          ]
+        }
+      ]
+    },
+    "VR05": {
+      "job": "4832227_6",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T05:16:02",
+      "atoms": 3284,
+      "nominal_percent": 5,
+      "actual_percent": 4.976851851851852,
+      "phases": {
+        "1": {
+          "sha256": "1f8b493b3a866c3ce909e3aeb1e9ddefd1a5baead22e1600ce63f4c98c1406ef",
+          "file": "VR05_cycle1.dat"
+        },
+        "2": {
+          "sha256": "feeac5b3c4ca4e95c12bc7d2f50ceb7c5c0de485073812e8af7297459ab0b5db",
+          "file": "VR05_cycle2.dat"
+        },
+        "3": {
+          "sha256": "fbf635acd21a136dd095d9d6880a614d5b431cbf35fed711ff009a7a5533a162",
+          "file": "VR05_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 10725.70686881055,
+          "signed_area_muB_T": -10725.70686881055,
+          "max_moment_muB": 2.87754,
+          "min_moment_muB": 1.76164,
+          "closure_muB": 227.41000000000076,
+          "positive_endpoint_muB": [
+            7124.64,
+            6897.23
+          ],
+          "negative_endpoint_muB": -7114.87,
+          "coercive_down_T": [
+            -0.4086373361228543
+          ],
+          "coercive_up_T": [
+            0.48513082376094246
+          ],
+          "endpoint_projection_fraction": [
+            0.9334437363743082,
+            -0.9321954619659922,
+            0.9036706383001024
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 12721.2361603691,
+          "signed_area_muB_T": -12721.2361603691,
+          "max_moment_muB": 2.87719,
+          "min_moment_muB": 1.76399,
+          "closure_muB": 29.950000000000728,
+          "positive_endpoint_muB": [
+            6897.23,
+            6927.18
+          ],
+          "negative_endpoint_muB": -7042.51,
+          "coercive_down_T": [
+            -0.36215898891917375
+          ],
+          "coercive_up_T": [
+            0.607868623842578
+          ],
+          "endpoint_projection_fraction": [
+            0.9036706383001024,
+            -0.9227099661706248,
+            0.9075708861655046
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 9070.4075376821,
+          "signed_area_muB_T": -9070.4075376821,
+          "max_moment_muB": 2.8777,
+          "min_moment_muB": 1.76086,
+          "closure_muB": 115.79999999999927,
+          "positive_endpoint_muB": [
+            6927.18,
+            7042.98
+          ],
+          "negative_endpoint_muB": -6922.11,
+          "coercive_down_T": [
+            -0.3798965872695012
+          ],
+          "coercive_up_T": [
+            0.3735039444391056
+          ],
+          "endpoint_projection_fraction": [
+            0.9075708861655046,
+            -0.9068602983080157,
+            0.9227473659110501
+          ]
+        }
+      ]
+    },
+    "VC065": {
+      "job": "4832227_7",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T04:56:58",
+      "atoms": 3232,
+      "nominal_percent": 6.5,
+      "actual_percent": 6.481481481481482,
+      "phases": {
+        "1": {
+          "sha256": "2f5e3518943cf42f326eef7f51eb839096e7a4e9631f6411413285101c42df93",
+          "file": "VC065_cycle1.dat"
+        },
+        "2": {
+          "sha256": "ed15cdb285eabfc7976be2218fae683db6207b11ee1f0970de714c610918c811",
+          "file": "VC065_cycle2.dat"
+        },
+        "3": {
+          "sha256": "deb6c943d9c3105dbc896f0d78827b77bcce7eca5f3f0f47b1b3cebe40d51119",
+          "file": "VC065_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8359.52909943585,
+          "signed_area_muB_T": -8359.52909943585,
+          "max_moment_muB": 2.87734,
+          "min_moment_muB": 1.76557,
+          "closure_muB": 130.13999999999942,
+          "positive_endpoint_muB": [
+            6527.77,
+            6657.91
+          ],
+          "negative_endpoint_muB": -6684.05,
+          "coercive_down_T": [
+            -0.45906125373665246,
+            -0.4622525505977652,
+            -0.46563018242094634
+          ],
+          "coercive_up_T": [
+            0.1490685531078877,
+            0.15652623136483493,
+            0.16593481422393805,
+            0.17337326610125353,
+            0.2723721554000822,
+            0.2774341285684285,
+            0.27966546710599327,
+            0.29082410090852395,
+            0.30037190546741227,
+            0.3041582407163431,
+            0.31107373378798947
+          ],
+          "endpoint_projection_fraction": [
+            0.8690275547887396,
+            -0.8898126268845475,
+            0.8863433648487817
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 14267.1787220669,
+          "signed_area_muB_T": -14267.1787220669,
+          "max_moment_muB": 2.87681,
+          "min_moment_muB": 1.76339,
+          "closure_muB": 98.80999999999949,
+          "positive_endpoint_muB": [
+            6657.91,
+            6559.1
+          ],
+          "negative_endpoint_muB": -6783.61,
+          "coercive_down_T": [
+            -0.4694522845842104
+          ],
+          "coercive_up_T": [
+            0.6734956670585255
+          ],
+          "endpoint_projection_fraction": [
+            0.8863433648487817,
+            -0.903091776120476,
+            0.8732030981662882
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 13143.18419992555,
+          "signed_area_muB_T": -13143.18419992555,
+          "max_moment_muB": 2.8775,
+          "min_moment_muB": 1.76588,
+          "closure_muB": 70.32999999999993,
+          "positive_endpoint_muB": [
+            6559.1,
+            6629.43
+          ],
+          "negative_endpoint_muB": -7031.3,
+          "coercive_down_T": [
+            -0.49246847289933793
+          ],
+          "coercive_up_T": [
+            0.5700860180657832
+          ],
+          "endpoint_projection_fraction": [
+            0.8732030981662882,
+            -0.9360377114847765,
+            0.8825683749760368
+          ]
+        }
+      ]
+    },
+    "VR065": {
+      "job": "4832227_8",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T04:15:41",
+      "atoms": 3232,
+      "nominal_percent": 6.5,
+      "actual_percent": 6.481481481481482,
+      "phases": {
+        "1": {
+          "sha256": "571db7aeedf82807de6e76a1b0f58e4ce340af68e7e299fba3c3ed647f2a2385",
+          "file": "VR065_cycle1.dat"
+        },
+        "2": {
+          "sha256": "0b5bed5e34314b99b1972077a9b575a888c200192df8a392f75960ae509b3471",
+          "file": "VR065_cycle2.dat"
+        },
+        "3": {
+          "sha256": "4ed62830557a71025ac8e28173d562a83c4453a2b1978f74ba65981fcccd6a94",
+          "file": "VR065_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 10884.425393482,
+          "signed_area_muB_T": -10884.425393482,
+          "max_moment_muB": 2.87691,
+          "min_moment_muB": 1.76261,
+          "closure_muB": 14.760000000000218,
+          "positive_endpoint_muB": [
+            6893.92,
+            6879.16
+          ],
+          "negative_endpoint_muB": -6972.5,
+          "coercive_down_T": [
+            -0.4279236816741651
+          ],
+          "coercive_up_T": [
+            0.45315358364998903
+          ],
+          "endpoint_projection_fraction": [
+            0.9177197580940387,
+            -0.9282099957799559,
+            0.9157914775730159
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 1203.6526996044329,
+          "signed_area_muB_T": -1203.6526996044329,
+          "max_moment_muB": 2.87719,
+          "min_moment_muB": 1.76174,
+          "closure_muB": 114.71000000000004,
+          "positive_endpoint_muB": [
+            6879.16,
+            6993.87
+          ],
+          "negative_endpoint_muB": -6685.74,
+          "coercive_down_T": [
+            0.06459457938510783
+          ],
+          "coercive_up_T": [
+            0.12872804704948262,
+            0.14235834237611303,
+            0.14650118460983874
+          ],
+          "endpoint_projection_fraction": [
+            0.9157914775730159,
+            -0.890086189681202,
+            0.9310883312254543
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 6762.5586511909005,
+          "signed_area_muB_T": -6762.5586511909005,
+          "max_moment_muB": 2.87709,
+          "min_moment_muB": 1.76023,
+          "closure_muB": 279.4300000000003,
+          "positive_endpoint_muB": [
+            6993.87,
+            6714.44
+          ],
+          "negative_endpoint_muB": -6833.72,
+          "coercive_down_T": [
+            -0.3630387313960368,
+            -0.37794387538582297,
+            -0.3805201979347148
+          ],
+          "coercive_up_T": [
+            0.14151568883692386,
+            0.15501415166297589,
+            0.15694375016844983
+          ],
+          "endpoint_projection_fraction": [
+            0.9310883312254543,
+            -0.909739833566968,
+            0.8938570987358487
+          ]
+        }
+      ]
+    },
+    "VC08": {
+      "job": "4832227_9",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T03:46:40",
+      "atoms": 3180,
+      "nominal_percent": 8,
+      "actual_percent": 7.986111111111111,
+      "phases": {
+        "1": {
+          "sha256": "62a46ac2c78013414f3a3c8a1112ae5edbe5486c9629df35815831ea30c7585d",
+          "file": "VC08_cycle1.dat"
+        },
+        "2": {
+          "sha256": "4ac999ace2552c145d730fdc0b156cc1d201760a13589c00a54519a7503c88c2",
+          "file": "VC08_cycle2.dat"
+        },
+        "3": {
+          "sha256": "ef6979acdac7064259c0f0de26176cca7f18c7e79a8b8bd35313be329751bf2d",
+          "file": "VC08_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 12197.9488945072,
+          "signed_area_muB_T": -12197.9488945072,
+          "max_moment_muB": 2.87686,
+          "min_moment_muB": 1.76443,
+          "closure_muB": 491.8699999999999,
+          "positive_endpoint_muB": [
+            6688.63,
+            6196.76
+          ],
+          "negative_endpoint_muB": -6074.85,
+          "coercive_down_T": [
+            -0.41907922789684615
+          ],
+          "coercive_up_T": [
+            0.5810028697514008
+          ],
+          "endpoint_projection_fraction": [
+            0.9049695575700176,
+            -0.8219286507724968,
+            0.8384435222756972
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 11480.0639251795,
+          "signed_area_muB_T": -11480.0639251795,
+          "max_moment_muB": 2.87706,
+          "min_moment_muB": 1.76499,
+          "closure_muB": 90.51000000000022,
+          "positive_endpoint_muB": [
+            6196.76,
+            6287.27
+          ],
+          "negative_endpoint_muB": -6735.75,
+          "coercive_down_T": [
+            -0.4417770141275431
+          ],
+          "coercive_up_T": [
+            0.5100311646556341
+          ],
+          "endpoint_projection_fraction": [
+            0.8384435222756972,
+            -0.9114003693906407,
+            0.8506990532709308
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 11497.8039265666,
+          "signed_area_muB_T": -11497.8039265666,
+          "max_moment_muB": 2.87677,
+          "min_moment_muB": 1.76595,
+          "closure_muB": 130.05000000000018,
+          "positive_endpoint_muB": [
+            6287.27,
+            6157.22
+          ],
+          "negative_endpoint_muB": -5882.58,
+          "coercive_down_T": [
+            -0.38621491498170424
+          ],
+          "coercive_up_T": [
+            0.531144508936015
+          ],
+          "endpoint_projection_fraction": [
+            0.8506990532709308,
+            -0.7959510894199817,
+            0.8330417723659733
+          ]
+        }
+      ]
+    },
+    "VR08": {
+      "job": "4832227_10",
+      "started": "2026-11-22T19:04:33",
+      "finished": "2026-11-24T02:51:08",
+      "atoms": 3180,
+      "nominal_percent": 8,
+      "actual_percent": 7.986111111111111,
+      "phases": {
+        "1": {
+          "sha256": "4a9acee23b4436614a99f673aadb7e6447431d98b0eeb296596a995739f16c8b",
+          "file": "VR08_cycle1.dat"
+        },
+        "2": {
+          "sha256": "eb557bf1013bc25fe8965ba7c7710736c7ffbd8f862f7f7d6d41daf16d8158f4",
+          "file": "VR08_cycle2.dat"
+        },
+        "3": {
+          "sha256": "6a468d2cd631fc3e8f91a8e203f32d874b5e75f5c43a984fa882c452c8cffaa2",
+          "file": "VR08_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8516.5523485035,
+          "signed_area_muB_T": -8516.5523485035,
+          "max_moment_muB": 2.87744,
+          "min_moment_muB": 1.76106,
+          "closure_muB": 30.079999999999927,
+          "positive_endpoint_muB": [
+            6691.8,
+            6721.88
+          ],
+          "negative_endpoint_muB": -6068.83,
+          "coercive_down_T": [
+            -0.32462026417339807
+          ],
+          "coercive_up_T": [
+            0.33683039879170434,
+            0.3454300929691988,
+            0.38359916391557736
+          ],
+          "endpoint_projection_fraction": [
+            0.9054180580285868,
+            -0.8211463627162858,
+            0.9095285710999647
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 7509.381930232716,
+          "signed_area_muB_T": -7509.381930232716,
+          "max_moment_muB": 2.8772,
+          "min_moment_muB": 1.76069,
+          "closure_muB": 64.47000000000025,
+          "positive_endpoint_muB": [
+            6721.88,
+            6657.41
+          ],
+          "negative_endpoint_muB": -6627.17,
+          "coercive_down_T": [
+            -0.23155032805549533
+          ],
+          "coercive_up_T": [
+            0.40293494429026167
+          ],
+          "endpoint_projection_fraction": [
+            0.9095285710999647,
+            -0.8966977149475552,
+            0.9007381891095458
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 7313.566368468401,
+          "signed_area_muB_T": -7313.566368468401,
+          "max_moment_muB": 2.87731,
+          "min_moment_muB": 1.75871,
+          "closure_muB": 12.770000000000437,
+          "positive_endpoint_muB": [
+            6657.41,
+            6670.18
+          ],
+          "negative_endpoint_muB": -6798.38,
+          "coercive_down_T": [
+            -0.22577906753479657
+          ],
+          "coercive_up_T": [
+            0.4079547932463704,
+            0.4098961713979514,
+            0.4301035116967583
+          ],
+          "endpoint_projection_fraction": [
+            0.9007381891095458,
+            -0.9198796835401075,
+            0.902542883161061
+          ]
+        }
+      ]
+    },
+    "VC095": {
+      "job": "4832227_11",
+      "started": "2026-11-22T19:12:33",
+      "finished": "2026-11-24T03:46:02",
+      "atoms": 3128,
+      "nominal_percent": 9.5,
+      "actual_percent": 9.49074074074074,
+      "phases": {
+        "1": {
+          "sha256": "6be7b057b3cff0204b3a9e64ed6ce3b7bb0dd265b1e254490b3de40329ce48de",
+          "file": "VC095_cycle1.dat"
+        },
+        "2": {
+          "sha256": "0b3a39b416327c78603317cddf09bd86a3e8c957b576abac936efa884988cb84",
+          "file": "VC095_cycle2.dat"
+        },
+        "3": {
+          "sha256": "694f8060e9663399510bcd39afa99d54b05007cf85117b50323e5e57ce6c375a",
+          "file": "VC095_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8936.9738602529,
+          "signed_area_muB_T": -8936.9738602529,
+          "max_moment_muB": 2.87698,
+          "min_moment_muB": 1.76554,
+          "closure_muB": 374.02000000000044,
+          "positive_endpoint_muB": [
+            6437.57,
+            6811.59
+          ],
+          "negative_endpoint_muB": -6461.32,
+          "coercive_down_T": [
+            -0.17282022979416267,
+            -0.20201051194147718,
+            -0.328727190364184
+          ],
+          "coercive_up_T": [
+            0.4137988107677535
+          ],
+          "endpoint_projection_fraction": [
+            0.8855235158099477,
+            -0.8888051314571362,
+            0.9369462681516756
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 9471.6982757102,
+          "signed_area_muB_T": -9471.6982757102,
+          "max_moment_muB": 2.87732,
+          "min_moment_muB": 1.76549,
+          "closure_muB": 18.949999999999818,
+          "positive_endpoint_muB": [
+            6811.59,
+            6830.54
+          ],
+          "negative_endpoint_muB": -6510.84,
+          "coercive_down_T": [
+            -0.40198805454487274
+          ],
+          "coercive_up_T": [
+            0.4104155780369114
+          ],
+          "endpoint_projection_fraction": [
+            0.9369462681516756,
+            -0.8955898920066191,
+            0.9395438276988085
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 9972.7576358605,
+          "signed_area_muB_T": -9972.7576358605,
+          "max_moment_muB": 2.87684,
+          "min_moment_muB": 1.7651,
+          "closure_muB": 48.69999999999982,
+          "positive_endpoint_muB": [
+            6830.54,
+            6781.84
+          ],
+          "negative_endpoint_muB": -6162.96,
+          "coercive_down_T": [
+            -0.4130038548653122
+          ],
+          "coercive_up_T": [
+            0.4127842206979764
+          ],
+          "endpoint_projection_fraction": [
+            0.9395438276988085,
+            -0.8477213986737332,
+            0.9328695011052468
+          ]
+        }
+      ]
+    },
+    "VR095": {
+      "job": "4832227_12",
+      "started": "2026-11-22T20:33:33",
+      "finished": "2026-11-24T03:21:24",
+      "atoms": 3128,
+      "nominal_percent": 9.5,
+      "actual_percent": 9.49074074074074,
+      "phases": {
+        "1": {
+          "sha256": "1698d4c22c74cb88568cf82496d9a5dc481ad2332d25d5c3f5e3892a3c1034c8",
+          "file": "VR095_cycle1.dat"
+        },
+        "2": {
+          "sha256": "623a3e792ce639b79bcff1061d124c3aba259a5bfd00bed53aefffab0e3d6403",
+          "file": "VR095_cycle2.dat"
+        },
+        "3": {
+          "sha256": "799606d444d351dce4e1cd69467a8b23e38982418cb7cbf9aedd7f820e083663",
+          "file": "VR095_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8050.4126753879,
+          "signed_area_muB_T": -8050.4126753879,
+          "max_moment_muB": 2.87812,
+          "min_moment_muB": 1.75619,
+          "closure_muB": 387.53000000000065,
+          "positive_endpoint_muB": [
+            6350.68,
+            5963.15
+          ],
+          "negative_endpoint_muB": -5213.23,
+          "coercive_down_T": [
+            -0.4236480247280901
+          ],
+          "coercive_up_T": [
+            0.2885939765364276
+          ],
+          "endpoint_projection_fraction": [
+            0.8735424750654399,
+            -0.7171314357402648,
+            0.8202644092883012
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 7777.0755630631,
+          "signed_area_muB_T": -7777.0755630631,
+          "max_moment_muB": 2.87762,
+          "min_moment_muB": 1.75671,
+          "closure_muB": 139.55000000000018,
+          "positive_endpoint_muB": [
+            5963.15,
+            6102.7
+          ],
+          "negative_endpoint_muB": -6201.54,
+          "coercive_down_T": [
+            -0.2940300313945987,
+            -0.3134465003668008,
+            -0.34128409035485036
+          ],
+          "coercive_up_T": [
+            0.33280572683627535,
+            0.34883955355874396,
+            0.3512120820339376
+          ],
+          "endpoint_projection_fraction": [
+            0.8202644092883012,
+            -0.8530738798620013,
+            0.8394695249191508
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 7759.518197858601,
+          "signed_area_muB_T": -7759.518197858601,
+          "max_moment_muB": 2.87805,
+          "min_moment_muB": 1.75832,
+          "closure_muB": 421.53999999999996,
+          "positive_endpoint_muB": [
+            6102.7,
+            6524.24
+          ],
+          "negative_endpoint_muB": -6168.02,
+          "coercive_down_T": [
+            -0.4423446036617417,
+            -0.44337228625317854,
+            -0.4587558479989476
+          ],
+          "coercive_up_T": [
+            0.17622651257190858
+          ],
+          "endpoint_projection_fraction": [
+            0.8394695249191508,
+            -0.8484442488101461,
+            0.8974232355841908
+          ]
+        }
+      ]
+    },
+    "VC11": {
+      "job": "4832227_13",
+      "started": "2026-11-22T21:19:33",
+      "finished": "2026-11-24T04:57:09",
+      "atoms": 3076,
+      "nominal_percent": 11,
+      "actual_percent": 10.99537037037037,
+      "phases": {
+        "1": {
+          "sha256": "858abcd9b658e71df72dae779af923bd0e9458e68c047eb44618c9d10cd12e51",
+          "file": "VC11_cycle1.dat"
+        },
+        "2": {
+          "sha256": "6f5f5c98b63caae3481d87397d8c5f49b8eded97d5a6874c999cc9ffeca6e31e",
+          "file": "VC11_cycle2.dat"
+        },
+        "3": {
+          "sha256": "35fc7f5783e8b7772947c0093fd3ab003bbb2d8fc50ab97a4a568e1d3a725cca",
+          "file": "VC11_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 7100.874824257499,
+          "signed_area_muB_T": -7100.874824257499,
+          "max_moment_muB": 2.87689,
+          "min_moment_muB": 1.7661,
+          "closure_muB": 59.8100000000004,
+          "positive_endpoint_muB": [
+            6537.12,
+            6596.93
+          ],
+          "negative_endpoint_muB": -6565.93,
+          "coercive_down_T": [
+            -0.12431886726849925
+          ],
+          "coercive_up_T": [
+            0.43089947603745843
+          ],
+          "endpoint_projection_fraction": [
+            0.9144040117218372,
+            -0.918437771890413,
+            0.9227662860116267
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 8357.2688842642,
+          "signed_area_muB_T": -8357.2688842642,
+          "max_moment_muB": 2.8769,
+          "min_moment_muB": 1.76576,
+          "closure_muB": 184.47000000000025,
+          "positive_endpoint_muB": [
+            6596.93,
+            6412.46
+          ],
+          "negative_endpoint_muB": -6264.23,
+          "coercive_down_T": [
+            -0.1446569052072189
+          ],
+          "coercive_up_T": [
+            0.5026745665234805
+          ],
+          "endpoint_projection_fraction": [
+            0.9227662860116267,
+            -0.8762312807557916,
+            0.896954183364456
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 8301.889724845601,
+          "signed_area_muB_T": -8301.889724845601,
+          "max_moment_muB": 2.87725,
+          "min_moment_muB": 1.76447,
+          "closure_muB": 263.1999999999998,
+          "positive_endpoint_muB": [
+            6412.46,
+            6675.66
+          ],
+          "negative_endpoint_muB": -6413.55,
+          "coercive_down_T": [
+            -0.14133924031198672
+          ],
+          "coercive_up_T": [
+            0.5492376611416162,
+            0.5533831882633221,
+            0.5610979819742508,
+            0.5630668412985956,
+            0.5751425921527067,
+            0.581457880234438,
+            0.5924781407069878
+          ],
+          "endpoint_projection_fraction": [
+            0.896954183364456,
+            -0.8970953555902446,
+            0.9337854226377564
+          ]
+        }
+      ]
+    },
+    "VR11": {
+      "job": "4832227_14",
+      "started": "2026-11-22T21:31:33",
+      "finished": "2026-11-24T03:05:11",
+      "atoms": 3076,
+      "nominal_percent": 11,
+      "actual_percent": 10.99537037037037,
+      "phases": {
+        "1": {
+          "sha256": "53bbaaf54e27f36d230cf6126e3800dd7ae64fa244704d67a9e2b8b6fb60af41",
+          "file": "VR11_cycle1.dat"
+        },
+        "2": {
+          "sha256": "e609870c5f8534762892d263fbd0c674ccdc507ddcb25d0e8eab52ee14515e3e",
+          "file": "VR11_cycle2.dat"
+        },
+        "3": {
+          "sha256": "bd9c29271320e01adf36da4d9834fa9eaf4f9a316762ef6c4aa63e2bd3d5e14f",
+          "file": "VR11_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 8005.59539823814,
+          "signed_area_muB_T": -8005.59539823814,
+          "max_moment_muB": 2.87798,
+          "min_moment_muB": 1.75745,
+          "closure_muB": 107.49000000000069,
+          "positive_endpoint_muB": [
+            6353.86,
+            6461.35
+          ],
+          "negative_endpoint_muB": -6388.89,
+          "coercive_down_T": [
+            -0.366503054900894
+          ],
+          "coercive_up_T": [
+            0.30880048740040655,
+            0.3209807236144186,
+            0.3493760181386939,
+            0.36324874643945476,
+            0.36993359486848915,
+            0.3779511908967391,
+            0.3814203019686411
+          ],
+          "endpoint_projection_fraction": [
+            0.888792214713654,
+            -0.8936922898304208,
+            0.9038028722617069
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 9555.27093014415,
+          "signed_area_muB_T": -9555.27093014415,
+          "max_moment_muB": 2.87808,
+          "min_moment_muB": 1.75538,
+          "closure_muB": 232.8700000000008,
+          "positive_endpoint_muB": [
+            6461.35,
+            6228.48
+          ],
+          "negative_endpoint_muB": -6547.67,
+          "coercive_down_T": [
+            -0.280100781730529
+          ],
+          "coercive_up_T": [
+            0.5477512771641192
+          ],
+          "endpoint_projection_fraction": [
+            0.9038028722617069,
+            -0.9159066366011829,
+            0.8712537785692004
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 5522.896797582221,
+          "signed_area_muB_T": -5522.896797582221,
+          "max_moment_muB": 2.87732,
+          "min_moment_muB": 1.75807,
+          "closure_muB": 200.54000000000087,
+          "positive_endpoint_muB": [
+            6228.48,
+            6429.02
+          ],
+          "negative_endpoint_muB": -6345.62,
+          "coercive_down_T": [
+            -0.4233644633445134
+          ],
+          "coercive_up_T": [
+            -0.004342464387090415,
+            0.022574908572188704,
+            0.05358291528579051
+          ],
+          "endpoint_projection_fraction": [
+            0.8712537785692004,
+            -0.887623443838299,
+            0.8993460212210869
+          ]
+        }
+      ]
+    },
+    "VC14": {
+      "job": "4832227_15",
+      "started": "2026-11-22T22:52:34",
+      "finished": "2026-11-24T06:03:28",
+      "atoms": 2972,
+      "nominal_percent": 14,
+      "actual_percent": 14.00462962962963,
+      "phases": {
+        "1": {
+          "sha256": "e2ea7cc1e38f061bfdc226d2c9104efce60bee5ede27910312b494bdd563114a",
+          "file": "VC14_cycle1.dat"
+        },
+        "2": {
+          "sha256": "8625c00e2d0e556be070242ff30c4037e66f91f1187b942c31cd9d2d4494cfbf",
+          "file": "VC14_cycle2.dat"
+        },
+        "3": {
+          "sha256": "0d40e811396ce0832b1829f854e8ccfadd61949e7763dafca3794cc08f8ebbee",
+          "file": "VC14_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 9254.4739327596,
+          "signed_area_muB_T": -9254.4739327596,
+          "max_moment_muB": 2.87681,
+          "min_moment_muB": 1.76462,
+          "closure_muB": 139.32999999999993,
+          "positive_endpoint_muB": [
+            6311.52,
+            6450.85
+          ],
+          "negative_endpoint_muB": -6454.98,
+          "coercive_down_T": [
+            -0.35980374778283913
+          ],
+          "coercive_up_T": [
+            0.48385320017044414
+          ],
+          "endpoint_projection_fraction": [
+            0.9136881237568294,
+            -0.9344913050779734,
+            0.933901514603137
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 7470.0117701562995,
+          "signed_area_muB_T": -7470.0117701562995,
+          "max_moment_muB": 2.87704,
+          "min_moment_muB": 1.76472,
+          "closure_muB": 203.92000000000007,
+          "positive_endpoint_muB": [
+            6450.85,
+            6246.93
+          ],
+          "negative_endpoint_muB": -6515.21,
+          "coercive_down_T": [
+            -0.18513184884062275
+          ],
+          "coercive_up_T": [
+            0.49787374593107114
+          ],
+          "endpoint_projection_fraction": [
+            0.933901514603137,
+            -0.9432545358729203,
+            0.9044267749230498
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 6519.7266050442,
+          "signed_area_muB_T": -6519.7266050442,
+          "max_moment_muB": 2.87695,
+          "min_moment_muB": 1.76409,
+          "closure_muB": 22.710000000000036,
+          "positive_endpoint_muB": [
+            6246.93,
+            6224.22
+          ],
+          "negative_endpoint_muB": -6507.37,
+          "coercive_down_T": [
+            -0.17361265081821298
+          ],
+          "coercive_up_T": [
+            0.3619888230546913
+          ],
+          "endpoint_projection_fraction": [
+            0.9044267749230498,
+            -0.9420949308995937,
+            0.9010944783854997
+          ]
+        }
+      ]
+    },
+    "VR14": {
+      "job": "4832227_16",
+      "started": "2026-11-22T23:28:34",
+      "finished": "2026-11-24T03:32:51",
+      "atoms": 2972,
+      "nominal_percent": 14,
+      "actual_percent": 14.00462962962963,
+      "phases": {
+        "1": {
+          "sha256": "54dc9c45c13b73f6f36d20f6989c7b45a0164c8f22cdbb26c014771fa2e630a1",
+          "file": "VR14_cycle1.dat"
+        },
+        "2": {
+          "sha256": "dea3c03a7e9082d24948de49465aa516484d46dc06a768b6b893df987d6bf08f",
+          "file": "VR14_cycle2.dat"
+        },
+        "3": {
+          "sha256": "b4fa695fbc02ff41cde1265a5260744f777cfcd1dfddb1129bb12136c38e3baa",
+          "file": "VR14_cycle3.dat"
+        }
+      },
+      "cycles": [
+        {
+          "samples": 1001,
+          "first_step": 50000,
+          "last_step": 2050000,
+          "area_muB_T": 7987.9072568711,
+          "signed_area_muB_T": -7987.9072568711,
+          "max_moment_muB": 2.87895,
+          "min_moment_muB": 1.75768,
+          "closure_muB": 53.36999999999989,
+          "positive_endpoint_muB": [
+            6106.66,
+            6160.03
+          ],
+          "negative_endpoint_muB": -6076.4,
+          "coercive_down_T": [
+            -0.28304765389329667
+          ],
+          "coercive_up_T": [
+            0.39513838941892065,
+            0.4114814695052348,
+            0.43814107080734027,
+            0.47859421106438144,
+            0.5145862257469602
+          ],
+          "endpoint_projection_fraction": [
+            0.8840635310365994,
+            -0.8797502808761017,
+            0.8918648136431486
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 2050000,
+          "last_step": 4050000,
+          "area_muB_T": 6269.72020837981,
+          "signed_area_muB_T": -6269.72020837981,
+          "max_moment_muB": 2.879,
+          "min_moment_muB": 1.75783,
+          "closure_muB": 26.090000000000146,
+          "positive_endpoint_muB": [
+            6160.03,
+            6186.12
+          ],
+          "negative_endpoint_muB": -6186.21,
+          "coercive_down_T": [
+            -0.3326864600838816,
+            -0.3529819057733583,
+            -0.36451127276571543
+          ],
+          "coercive_up_T": [
+            0.08114737906511375,
+            0.08203841046633792,
+            0.1030647472273137,
+            0.21364115308999854,
+            0.27523900338893675
+          ],
+          "endpoint_projection_fraction": [
+            0.8918648136431486,
+            -0.8957213598980656,
+            0.8955799513274912
+          ]
+        },
+        {
+          "samples": 1001,
+          "first_step": 4050000,
+          "last_step": 6050000,
+          "area_muB_T": 6389.349816626397,
+          "signed_area_muB_T": -6389.349816626397,
+          "max_moment_muB": 2.87846,
+          "min_moment_muB": 1.75821,
+          "closure_muB": 102.84000000000015,
+          "positive_endpoint_muB": [
+            6186.12,
+            6288.96
+          ],
+          "negative_endpoint_muB": -5963.07,
+          "coercive_down_T": [
+            -0.3326394171396861,
+            -0.3335461721825749,
+            -0.36061661494613567,
+            -0.3722129503461548,
+            -0.38296949163774957
+          ],
+          "coercive_up_T": [
+            0.10926741764994982,
+            0.11873241068937221,
+            0.1472729336571625,
+            0.16798982955193012,
+            0.1712558662270551,
+            0.1964934344846066,
+            0.20304205947062087,
+            0.21343252245620156,
+            0.2606297029972481
+          ],
+          "endpoint_projection_fraction": [
+            0.8955799513274912,
+            -0.8632809502783226,
+            0.9105184443051335
+          ]
+        }
+      ]
+    }
+  },
+  "pairs": {
+    "2": {
+      "VC_area": [
+        10194.47213296198,
+        12332.415839672754,
+        6632.48486700451
+      ],
+      "VR_area": [
+        8981.2251097338,
+        11761.49451710627,
+        9063.181263546925
+      ],
+      "VR_vs_VC_percent": [
+        -11.901028394647007,
+        -4.629436194730474,
+        36.64835194173932
+      ],
+      "late_mean_VC_VR": [
+        9482.450353338632,
+        10412.337890326598
+      ],
+      "late_VR_vs_VC_percent": 9.80640554221901
+    },
+    "3.5": {
+      "VC_area": [
+        5668.2164888447505,
+        6709.78988338152,
+        10994.2162458539
+      ],
+      "VR_area": [
+        12120.8282222231,
+        9762.9738424397,
+        13227.087379372799
+      ],
+      "VR_vs_VC_percent": [
+        113.83848422298821,
+        45.503421301167094,
+        20.30950714072912
+      ],
+      "late_mean_VC_VR": [
+        8852.003064617711,
+        11495.03061090625
+      ],
+      "late_VR_vs_VC_percent": 29.857960136197505
+    },
+    "5": {
+      "VC_area": [
+        11562.73380313255,
+        11396.0959065209,
+        13649.6236878093
+      ],
+      "VR_area": [
+        10725.70686881055,
+        12721.2361603691,
+        9070.4075376821
+      ],
+      "VR_vs_VC_percent": [
+        -7.239005485841377,
+        11.628019496483422,
+        -33.54829594472244
+      ],
+      "late_mean_VC_VR": [
+        12522.8597971651,
+        10895.8218490256
+      ],
+      "late_VR_vs_VC_percent": -12.992543033244086
+    },
+    "6.5": {
+      "VC_area": [
+        8359.52909943585,
+        14267.1787220669,
+        13143.18419992555
+      ],
+      "VR_area": [
+        10884.425393482,
+        1203.6526996044329,
+        6762.5586511909005
+      ],
+      "VR_vs_VC_percent": [
+        30.203810095194793,
+        -91.56348481327457,
+        -48.54702978879952
+      ],
+      "late_mean_VC_VR": [
+        13705.181460996224,
+        3983.105675397667
+      ],
+      "late_VR_vs_VC_percent": -70.93722774314777
+    },
+    "8": {
+      "VC_area": [
+        12197.9488945072,
+        11480.0639251795,
+        11497.8039265666
+      ],
+      "VR_area": [
+        8516.5523485035,
+        7509.381930232716,
+        7313.566368468401
+      ],
+      "VR_vs_VC_percent": [
+        -30.18045556545538,
+        -34.587629658035205,
+        -36.39162386853877
+      ],
+      "late_mean_VC_VR": [
+        11488.93392587305,
+        7411.474149350559
+      ],
+      "late_VR_vs_VC_percent": -35.49032314773839
+    },
+    "9.5": {
+      "VC_area": [
+        8936.9738602529,
+        9471.6982757102,
+        9972.7576358605
+      ],
+      "VR_area": [
+        8050.4126753879,
+        7777.0755630631,
+        7759.518197858601
+      ],
+      "VR_vs_VC_percent": [
+        -9.920149691921686,
+        -17.891434707046074,
+        -22.1928529581771
+      ],
+      "late_mean_VC_VR": [
+        9722.22795578535,
+        7768.29688046085
+      ],
+      "late_VR_vs_VC_percent": -20.097564922470124
+    },
+    "11": {
+      "VC_area": [
+        7100.874824257499,
+        8357.2688842642,
+        8301.889724845601
+      ],
+      "VR_area": [
+        8005.59539823814,
+        9555.27093014415,
+        5522.896797582221
+      ],
+      "VR_vs_VC_percent": [
+        12.740973420486146,
+        14.334851043690279,
+        -33.47422116372504
+      ],
+      "late_mean_VC_VR": [
+        8329.5793045549,
+        7539.083863863185
+      ],
+      "late_VR_vs_VC_percent": -9.490220475594068
+    },
+    "14": {
+      "VC_area": [
+        9254.4739327596,
+        7470.0117701562995,
+        6519.7266050442
+      ],
+      "VR_area": [
+        7987.9072568711,
+        6269.72020837981,
+        6389.349816626397
+      ],
+      "VR_vs_VC_percent": [
+        -13.685993229772075,
+        -16.068134813010804,
+        -1.9997278462095758
+      ],
+      "late_mean_VC_VR": [
+        6994.86918760025,
+        6329.535012503104
+      ],
+      "late_VR_vs_VC_percent": -9.511745784704296
+    }
+  }
+}

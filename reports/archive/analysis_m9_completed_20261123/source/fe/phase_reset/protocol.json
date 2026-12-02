@@ -1,0 +1,510 @@
+{
+  "frequency_MHz": 500,
+  "period_ps": 2000,
+  "hold_ps": 90,
+  "last_hold_ps": 20,
+  "tail_ps": 30,
+  "dt_fs": 0.1,
+  "cycles": 3,
+  "preparation_ps": 1000,
+  "post_hold_ps": 90,
+  "atoms": 2000,
+  "ranks": 32,
+  "temperature_K": 10,
+  "amplitude_T": 1,
+  "angle_deg": 0,
+  "seed": 20261120,
+  "binary_sha256": "92be259f1b4cf7aa8443c35f65cb0bf332d69d90e5e49c1155363f12379d3128",
+  "stages": [
+    {
+      "cycle": 1,
+      "phase_ps": 0,
+      "B_T": 1.0,
+      "hold_ps": 90,
+      "end_step": 10900000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 90,
+      "B_T": 0.9602936856769431,
+      "hold_ps": 90,
+      "end_step": 11800000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 180,
+      "B_T": 0.8443279255020151,
+      "hold_ps": 90,
+      "end_step": 12700000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 270,
+      "B_T": 0.6613118653236519,
+      "hold_ps": 90,
+      "end_step": 13600000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 360,
+      "B_T": 0.42577929156507266,
+      "hold_ps": 90,
+      "end_step": 14500000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 450,
+      "B_T": 0.15643446504023092,
+      "hold_ps": 90,
+      "end_step": 15400000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 540,
+      "B_T": -0.12533323356430415,
+      "hold_ps": 90,
+      "end_step": 16300000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 630,
+      "B_T": -0.3971478906347807,
+      "hold_ps": 90,
+      "end_step": 17200000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 720,
+      "B_T": -0.6374239897486897,
+      "hold_ps": 90,
+      "end_step": 18100000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 810,
+      "B_T": -0.8270805742745616,
+      "hold_ps": 90,
+      "end_step": 19000000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 900,
+      "B_T": -0.9510565162951535,
+      "hold_ps": 90,
+      "end_step": 19900000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 990,
+      "B_T": -0.9995065603657316,
+      "hold_ps": 90,
+      "end_step": 20800000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1080,
+      "B_T": -0.9685831611286312,
+      "hold_ps": 90,
+      "end_step": 21700000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1170,
+      "B_T": -0.8607420270039436,
+      "hold_ps": 90,
+      "end_step": 22600000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1260,
+      "B_T": -0.6845471059286886,
+      "hold_ps": 90,
+      "end_step": 23500000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1350,
+      "B_T": -0.4539904997395469,
+      "hold_ps": 90,
+      "end_step": 24400000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1440,
+      "B_T": -0.18738131458572463,
+      "hold_ps": 90,
+      "end_step": 25300000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1530,
+      "B_T": 0.0941083133185136,
+      "hold_ps": 90,
+      "end_step": 26200000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1620,
+      "B_T": 0.3681245526846774,
+      "hold_ps": 90,
+      "end_step": 27100000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1710,
+      "B_T": 0.6129070536529762,
+      "hold_ps": 90,
+      "end_step": 28000000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1800,
+      "B_T": 0.8090169943749473,
+      "hold_ps": 90,
+      "end_step": 28900000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1890,
+      "B_T": 0.9408807689542251,
+      "hold_ps": 90,
+      "end_step": 29800000
+    },
+    {
+      "cycle": 1,
+      "phase_ps": 1980,
+      "B_T": 0.9980267284282716,
+      "hold_ps": 20,
+      "end_step": 30000000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 0,
+      "B_T": 1.0,
+      "hold_ps": 90,
+      "end_step": 30900000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 90,
+      "B_T": 0.9602936856769431,
+      "hold_ps": 90,
+      "end_step": 31800000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 180,
+      "B_T": 0.8443279255020151,
+      "hold_ps": 90,
+      "end_step": 32700000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 270,
+      "B_T": 0.6613118653236519,
+      "hold_ps": 90,
+      "end_step": 33600000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 360,
+      "B_T": 0.42577929156507266,
+      "hold_ps": 90,
+      "end_step": 34500000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 450,
+      "B_T": 0.15643446504023092,
+      "hold_ps": 90,
+      "end_step": 35400000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 540,
+      "B_T": -0.12533323356430415,
+      "hold_ps": 90,
+      "end_step": 36300000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 630,
+      "B_T": -0.3971478906347807,
+      "hold_ps": 90,
+      "end_step": 37200000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 720,
+      "B_T": -0.6374239897486897,
+      "hold_ps": 90,
+      "end_step": 38100000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 810,
+      "B_T": -0.8270805742745616,
+      "hold_ps": 90,
+      "end_step": 39000000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 900,
+      "B_T": -0.9510565162951535,
+      "hold_ps": 90,
+      "end_step": 39900000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 990,
+      "B_T": -0.9995065603657316,
+      "hold_ps": 90,
+      "end_step": 40800000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1080,
+      "B_T": -0.9685831611286312,
+      "hold_ps": 90,
+      "end_step": 41700000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1170,
+      "B_T": -0.8607420270039436,
+      "hold_ps": 90,
+      "end_step": 42600000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1260,
+      "B_T": -0.6845471059286886,
+      "hold_ps": 90,
+      "end_step": 43500000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1350,
+      "B_T": -0.4539904997395469,
+      "hold_ps": 90,
+      "end_step": 44400000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1440,
+      "B_T": -0.18738131458572463,
+      "hold_ps": 90,
+      "end_step": 45300000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1530,
+      "B_T": 0.0941083133185136,
+      "hold_ps": 90,
+      "end_step": 46200000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1620,
+      "B_T": 0.3681245526846774,
+      "hold_ps": 90,
+      "end_step": 47100000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1710,
+      "B_T": 0.6129070536529762,
+      "hold_ps": 90,
+      "end_step": 48000000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1800,
+      "B_T": 0.8090169943749473,
+      "hold_ps": 90,
+      "end_step": 48900000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1890,
+      "B_T": 0.9408807689542251,
+      "hold_ps": 90,
+      "end_step": 49800000
+    },
+    {
+      "cycle": 2,
+      "phase_ps": 1980,
+      "B_T": 0.9980267284282716,
+      "hold_ps": 20,
+      "end_step": 50000000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 0,
+      "B_T": 1.0,
+      "hold_ps": 90,
+      "end_step": 50900000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 90,
+      "B_T": 0.9602936856769431,
+      "hold_ps": 90,
+      "end_step": 51800000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 180,
+      "B_T": 0.8443279255020151,
+      "hold_ps": 90,
+      "end_step": 52700000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 270,
+      "B_T": 0.6613118653236519,
+      "hold_ps": 90,
+      "end_step": 53600000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 360,
+      "B_T": 0.42577929156507266,
+      "hold_ps": 90,
+      "end_step": 54500000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 450,
+      "B_T": 0.15643446504023092,
+      "hold_ps": 90,
+      "end_step": 55400000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 540,
+      "B_T": -0.12533323356430415,
+      "hold_ps": 90,
+      "end_step": 56300000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 630,
+      "B_T": -0.3971478906347807,
+      "hold_ps": 90,
+      "end_step": 57200000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 720,
+      "B_T": -0.6374239897486897,
+      "hold_ps": 90,
+      "end_step": 58100000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 810,
+      "B_T": -0.8270805742745616,
+      "hold_ps": 90,
+      "end_step": 59000000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 900,
+      "B_T": -0.9510565162951535,
+      "hold_ps": 90,
+      "end_step": 59900000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 990,
+      "B_T": -0.9995065603657316,
+      "hold_ps": 90,
+      "end_step": 60800000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1080,
+      "B_T": -0.9685831611286312,
+      "hold_ps": 90,
+      "end_step": 61700000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1170,
+      "B_T": -0.8607420270039436,
+      "hold_ps": 90,
+      "end_step": 62600000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1260,
+      "B_T": -0.6845471059286886,
+      "hold_ps": 90,
+      "end_step": 63500000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1350,
+      "B_T": -0.4539904997395469,
+      "hold_ps": 90,
+      "end_step": 64400000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1440,
+      "B_T": -0.18738131458572463,
+      "hold_ps": 90,
+      "end_step": 65300000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1530,
+      "B_T": 0.0941083133185136,
+      "hold_ps": 90,
+      "end_step": 66200000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1620,
+      "B_T": 0.3681245526846774,
+      "hold_ps": 90,
+      "end_step": 67100000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1710,
+      "B_T": 0.6129070536529762,
+      "hold_ps": 90,
+      "end_step": 68000000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1800,
+      "B_T": 0.8090169943749473,
+      "hold_ps": 90,
+      "end_step": 68900000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1890,
+      "B_T": 0.9408807689542251,
+      "hold_ps": 90,
+      "end_step": 69800000
+    },
+    {
+      "cycle": 3,
+      "phase_ps": 1980,
+      "B_T": 0.9980267284282716,
+      "hold_ps": 20,
+      "end_step": 70000000
+    },
+    {
+      "cycle": 4,
+      "phase_ps": 0,
+      "B_T": 1.0,
+      "hold_ps": 90,
+      "end_step": 70900000
+    }
+  ]
+}

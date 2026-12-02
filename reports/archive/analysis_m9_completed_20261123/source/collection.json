@@ -1,0 +1,698 @@
+{
+  "checked_at": "2026-11-23T01:58:09.506092+00:00",
+  "accounting": {
+    "7389767": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 262,
+      "allocated_cpus": 3
+    },
+    "7389766_0": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 443250,
+      "allocated_cpus": 8
+    },
+    "7389766_1": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 436428,
+      "allocated_cpus": 8
+    },
+    "7389766_2": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 451486,
+      "allocated_cpus": 8
+    },
+    "7389766_3": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 410809,
+      "allocated_cpus": 8
+    },
+    "7389766_4": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 431990,
+      "allocated_cpus": 8
+    },
+    "7389766_5": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 384086,
+      "allocated_cpus": 8
+    },
+    "7389766_6": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 438453,
+      "allocated_cpus": 8
+    },
+    "7389766_7": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 376487,
+      "allocated_cpus": 8
+    },
+    "7389766_8": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 380700,
+      "allocated_cpus": 8
+    },
+    "7389766_9": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 416120,
+      "allocated_cpus": 8
+    },
+    "7389766_10": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 394888,
+      "allocated_cpus": 8
+    },
+    "7389766_11": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 444599,
+      "allocated_cpus": 8
+    },
+    "7389766_12": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 381588,
+      "allocated_cpus": 8
+    },
+    "7389766_13": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 421294,
+      "allocated_cpus": 8
+    },
+    "7389766_14": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 387602,
+      "allocated_cpus": 8
+    },
+    "7389766_15": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 435823,
+      "allocated_cpus": 8
+    },
+    "7389766_16": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 401560,
+      "allocated_cpus": 8
+    },
+    "7389766_17": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 408522,
+      "allocated_cpus": 8
+    },
+    "7389766_18": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 437020,
+      "allocated_cpus": 8
+    },
+    "7389766_19": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 434629,
+      "allocated_cpus": 8
+    },
+    "7389766_20": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 466780,
+      "allocated_cpus": 8
+    },
+    "7389766_21": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 354586,
+      "allocated_cpus": 8
+    },
+    "7389766_22": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 432261,
+      "allocated_cpus": 8
+    },
+    "7389766_23": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 391572,
+      "allocated_cpus": 8
+    },
+    "7389766_24": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 444936,
+      "allocated_cpus": 8
+    },
+    "7389766_25": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 391349,
+      "allocated_cpus": 8
+    },
+    "7389766_26": {
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 420111,
+      "allocated_cpus": 8
+    },
+    "7491625": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 197588,
+      "allocated_cpus": 16
+    },
+    "7524549": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 55762,
+      "allocated_cpus": 32
+    },
+    "7525943": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 33352,
+      "allocated_cpus": 64
+    },
+    "7525944": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 28604,
+      "allocated_cpus": 64
+    },
+    "7525945": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 28296,
+      "allocated_cpus": 64
+    },
+    "7550006_0": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 87427,
+      "allocated_cpus": 64
+    },
+    "7550006_1": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 81667,
+      "allocated_cpus": 64
+    },
+    "7550006_2": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 87562,
+      "allocated_cpus": 64
+    },
+    "7550006_3": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 78640,
+      "allocated_cpus": 64
+    },
+    "7550006_4": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 91829,
+      "allocated_cpus": 64
+    },
+    "7550006_5": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 74219,
+      "allocated_cpus": 64
+    },
+    "7550006_6": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 84765,
+      "allocated_cpus": 64
+    },
+    "7550006_7": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 80683,
+      "allocated_cpus": 64
+    },
+    "7569813_0": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 95306,
+      "allocated_cpus": 64
+    },
+    "7569813_1": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 81676,
+      "allocated_cpus": 64
+    },
+    "7569813_2": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 89856,
+      "allocated_cpus": 64
+    },
+    "7569813_3": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 93397,
+      "allocated_cpus": 64
+    },
+    "7569828": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 129209,
+      "allocated_cpus": 32
+    }
+  },
+  "files": {
+    "motion/official_summary.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/postprocessing_summary.json",
+      "size": 138244,
+      "sha256": "83a7509ee7cedffb7fccd0c9d5376fed7dcaf663356bee26496b8422990efeb8"
+    },
+    "motion/batch.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/postprocess_batch_status.json",
+      "size": 2398,
+      "sha256": "e20e227f3d829a4c3b86661c9489d679a2ad7d3f54c2a62bac0e5adc1ec22b56"
+    },
+    "motion/manifest.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/manifest.json",
+      "size": 36170,
+      "sha256": "a8d348a710e980f1b8ef488ff97c9b4d91eb9ea866c36a8ec2ae8a6a663fa922"
+    },
+    "motion/W1_V0_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_V0_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2339266,
+      "sha256": "1591ed33cecacf025934fca2dd48ae03ace164df76e32a4f277f2ebc1db173c0"
+    },
+    "motion/W1_VC02_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC02_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2338171,
+      "sha256": "ce692c3776d73233e931192896c5ebd920a944e85dda398caab370c340845de0"
+    },
+    "motion/W1_VR02_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR02_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2338801,
+      "sha256": "284e13dd13e9af40ed5931c660612c0760aac124164e533a899d64eb929ded93"
+    },
+    "motion/W1_VC05_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC05_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2341159,
+      "sha256": "0bb80cce504fa7468e898cfcc27b1d24397f244c0dde0a7824f9242aef7cf507"
+    },
+    "motion/W1_VR05_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR05_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2336445,
+      "sha256": "2f822be744c4d4b2d5064da336347a8a1581b89f2ab76a7f88ca368b9ff99890"
+    },
+    "motion/W1_VC08_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC08_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2338523,
+      "sha256": "1cf702d6d2c2d0bebdece9edd980ab8365465400932875fc0fb8081784a0558c"
+    },
+    "motion/W1_VR08_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR08_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2340554,
+      "sha256": "46ed9d4f339c8701a0de31713e28da61fd1e3a55a7941b2575963d6773541fb7"
+    },
+    "motion/W1_VC11_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC11_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2340430,
+      "sha256": "6e2c379a16b5f68db6fbc592f795d029e1c5b218d130750c2924c64dad04abb1"
+    },
+    "motion/W1_VR11_angle000_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR11_angle000_500MHz_seed00/magnetic.dat",
+      "size": 2338753,
+      "sha256": "f540d9af1692536b38974bf8696cf70c271630b55d12fd7b0e5a68877d06aefb"
+    },
+    "motion/W1_V0_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_V0_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2311102,
+      "sha256": "2490aaf5498f70d28d5df8221474a481b7396fa9fa3653da25975885371de5d0"
+    },
+    "motion/W1_VC02_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC02_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2310337,
+      "sha256": "9047823ac22671581d80027f76571a1226252677565ce68cddcab09150044811"
+    },
+    "motion/W1_VR02_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR02_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2311101,
+      "sha256": "5a7a21811a5fc276799abdc5d52bd48e9afd2639a40a4bd1463c08dc108732a1"
+    },
+    "motion/W1_VC05_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC05_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2310514,
+      "sha256": "fca607b8d5c7862effa836c52e5e350f9177dc211fe25f9d59bcd4bc8d0e7a4d"
+    },
+    "motion/W1_VR05_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR05_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2311170,
+      "sha256": "e70674355d86410251e506de28963108ef4702bcac1d79bd668db795fb2fe6e9"
+    },
+    "motion/W1_VC08_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC08_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2310769,
+      "sha256": "ea9679cae2f9f577b8508004de1dea52e31f5adb65784b513e1a00495654a19a"
+    },
+    "motion/W1_VR08_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR08_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2310645,
+      "sha256": "c178759a3c6585fadb3d376734b48595722c67a0a621d3bb2e68780458a90e51"
+    },
+    "motion/W1_VC11_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC11_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2309560,
+      "sha256": "1f6cd8c4d291147ad92220d051cf621e1fea80613d819b22e6e248d350270b6d"
+    },
+    "motion/W1_VR11_angle045_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR11_angle045_500MHz_seed00/magnetic.dat",
+      "size": 2310343,
+      "sha256": "e0b3662ddd67eb6f8494e18409bdd69d3ea9f420f165ba9b015c1a49c4660f54"
+    },
+    "motion/W1_V0_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_V0_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2330486,
+      "sha256": "d9d01563c1aae486ee170b3bc92c4feaea8b8040ddf7a0bd0950484987d04f6d"
+    },
+    "motion/W1_VC02_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC02_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2330217,
+      "sha256": "45c3fa8d3025818cdc4e998f4f0b5103060341b763c6033b650bbae8731c464c"
+    },
+    "motion/W1_VR02_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR02_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2327163,
+      "sha256": "01ddb343abe5978d9c35fb37315f0e29448a04aedbf3e9a37104dfc85f0764ae"
+    },
+    "motion/W1_VC05_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC05_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2326684,
+      "sha256": "103994c7ef06a3fdc803fa530e4e762d4182a9ea221f8567a2a488520d51fedc"
+    },
+    "motion/W1_VR05_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR05_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2326293,
+      "sha256": "ea8a0228bfd2b966db982dbe833fcd4bb62ea0c966b0e9fb17b4b436706949f6"
+    },
+    "motion/W1_VC08_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC08_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2326373,
+      "sha256": "a41ea4803e9f67378389546ad4582f6d01eaf30fde0a496cddec8d82d662005a"
+    },
+    "motion/W1_VR08_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR08_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2326440,
+      "sha256": "90a04222b9f0d1351ab56393cec5dcbcf78a5bc3acb7fa41275e8d3456e4c81c"
+    },
+    "motion/W1_VC11_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VC11_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2328041,
+      "sha256": "25288acf8a93a72091df3e8a9996873d1837d277c5d6fc6f2b02b471af821438"
+    },
+    "motion/W1_VR11_angle090_500MHz_seed00.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/next_stage_20261113/moving_fast_20261117/production/W1_VR11_angle090_500MHz_seed00/magnetic.dat",
+      "size": 2324525,
+      "sha256": "433dba01c8b8ce28d40f0626076415e2797893401201e96bc41b40fd914e1df8"
+    },
+    "vm/V0/submission.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_mpi64_1fs_20261120/submission.json",
+      "size": 2126,
+      "sha256": "b03afee583d87d4c70f8db55b750c61b8e0bce2df1df8ccf9d210b1ea960e7c3"
+    },
+    "vm/V0/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_mpi64_1fs_20261120/production_v0_500mhz/magnetic_phase1.dat",
+      "size": 90569,
+      "sha256": "9a9a277ef014a3d7a2a068ff6ed1647cfe6d925ce0083bb5a2e73848075dd2f1"
+    },
+    "vm/V0/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_mpi64_1fs_20261120/production_v0_500mhz/magnetic_phase2.dat",
+      "size": 91022,
+      "sha256": "353260c3c1946e1ae88e051c44dcb6d0822afd52fe4de4e97011b7a2060e3f03"
+    },
+    "vm/V0/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_mpi64_1fs_20261120/production_v0_500mhz/magnetic_phase3.dat",
+      "size": 91032,
+      "sha256": "8cc321d3c42452983612e2d6207a77678a3165366281662cd03be598d19f586a"
+    },
+    "vm/submitted_7550006.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/submission.json",
+      "size": 21601,
+      "sha256": "910fdec2f3d4ab6ad2e571d71ecc1d055fa94675a1bed742144496cb6f6368eb"
+    },
+    "vm/VC02/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC02/magnetic_phase1.dat",
+      "size": 90586,
+      "sha256": "4bdbab21af5c722213b8dc4889cc69aa08122c30f5e43e323da4070b9788ea54"
+    },
+    "vm/VC02/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC02/magnetic_phase2.dat",
+      "size": 91024,
+      "sha256": "b961d20c2c03039e73134256d988f14abd2f114d79a84d1cd756124f6ceedb93"
+    },
+    "vm/VC02/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC02/magnetic_phase3.dat",
+      "size": 91065,
+      "sha256": "ac11bcc1a1afbf9c517cb376573c788466fcad4bd64f74a80eba34a3641d9fa7"
+    },
+    "vm/VC05/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC05/magnetic_phase1.dat",
+      "size": 90354,
+      "sha256": "d56d3f2e13209ebaac2dc6c5014b615f5395ed26d6faea173577c965f80cdf7e"
+    },
+    "vm/VC05/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC05/magnetic_phase2.dat",
+      "size": 90943,
+      "sha256": "6ba59a26bb4a82451ef7a1c92d34561381ee84514946f6e5fa0752912f217ecd"
+    },
+    "vm/VC05/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC05/magnetic_phase3.dat",
+      "size": 90872,
+      "sha256": "fa62fa8f3912194c2efba7dfea9a8781ef22be6fd51322bbefba9eaf088ef214"
+    },
+    "vm/VC08/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC08/magnetic_phase1.dat",
+      "size": 90317,
+      "sha256": "efcee31ccbcb8aadb8a8276996c0ad50f6a5839b41925c2c7638f771cf46c02d"
+    },
+    "vm/VC08/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC08/magnetic_phase2.dat",
+      "size": 90875,
+      "sha256": "77449e38dff896b33dd988d1f8139097f5b5049d2fe2ebbc6c9ce8689b2d8b57"
+    },
+    "vm/VC08/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC08/magnetic_phase3.dat",
+      "size": 90850,
+      "sha256": "9a67af2a91bd21a9ad80ac8fc6a9f06f6201d49761471a9d9f3c0fe19188e2ca"
+    },
+    "vm/VC11/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC11/magnetic_phase1.dat",
+      "size": 90330,
+      "sha256": "9337c0ec50cd4349d4450c9ec9734beeee5a6c7e3fbca6278022409b3bdd812e"
+    },
+    "vm/VC11/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC11/magnetic_phase2.dat",
+      "size": 90902,
+      "sha256": "b1b17a0918c7a9d0ba1aab4532206b57126f30bd3b71d6cd72e32e4970e1f6eb"
+    },
+    "vm/VC11/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VC11/magnetic_phase3.dat",
+      "size": 90773,
+      "sha256": "654995f3f6557df5df1344e8c97c42800ec17d335158941a0e8199092d9017d4"
+    },
+    "vm/VR02/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR02/magnetic_phase1.dat",
+      "size": 90513,
+      "sha256": "d6a47c81d8935f6bbb191065d237e83041edd788ac21f1d81d2f299d2dac7afe"
+    },
+    "vm/VR02/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR02/magnetic_phase2.dat",
+      "size": 91026,
+      "sha256": "1f2512239b760ee31729d6d850946a9f729dde40653e7a687dfbf2f7aec5e4ec"
+    },
+    "vm/VR02/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR02/magnetic_phase3.dat",
+      "size": 90996,
+      "sha256": "d1a470b01e921811e2d3b41b0b12b4c24ca52276468fd8ad73e699db241e5b9a"
+    },
+    "vm/VR05/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR05/magnetic_phase1.dat",
+      "size": 90730,
+      "sha256": "8c8a8ef79fdc44c891fed76730f510c0634afe3a4e610c56882324d9e5287b18"
+    },
+    "vm/VR05/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR05/magnetic_phase2.dat",
+      "size": 91129,
+      "sha256": "575a9a5ca296433ac6e0291513e8505426ee8185e0a6b5fbd42cd0be123f7714"
+    },
+    "vm/VR05/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR05/magnetic_phase3.dat",
+      "size": 91236,
+      "sha256": "346d20a2bdaaa622bc800061fe50e975328fe8e6a4ac88d4ec013a6b335c2276"
+    },
+    "vm/VR08/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR08/magnetic_phase1.dat",
+      "size": 90501,
+      "sha256": "269be3bafd0b8a09b2819d8ab4bf723a708a4062477595d2278ac01a5eb9a47b"
+    },
+    "vm/VR08/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR08/magnetic_phase2.dat",
+      "size": 91077,
+      "sha256": "e1893b0eadaccd200dae44a8aba2560e91f385590c0a90083d33c92843a568f9"
+    },
+    "vm/VR08/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR08/magnetic_phase3.dat",
+      "size": 91062,
+      "sha256": "dba26d4e231b7acd36da56ecc2223d62469730747cd36afbad4fe795ab0ab036"
+    },
+    "vm/VR11/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR11/magnetic_phase1.dat",
+      "size": 90218,
+      "sha256": "30138ddca152f18bfd95cac02df70ac0be5fef8283495d44d2b4cce2b03a8424"
+    },
+    "vm/VR11/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR11/magnetic_phase2.dat",
+      "size": 90763,
+      "sha256": "9121c09b8a776c1ececc5f3622aecf7f48a86b1a63ee15dfb16c6188dfa81a73"
+    },
+    "vm/VR11/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancies_mpi64_1fs_20261120/VR11/magnetic_phase3.dat",
+      "size": 90744,
+      "sha256": "8d2db1da73dea1de3c27eb7880813ae19ac35690d622d1b3ddf28df22a466e27"
+    },
+    "vm/submitted_7569813.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/submission.json",
+      "size": 9229,
+      "sha256": "230d02410723407dd779e1f93582c0e5e1cc4c5e7acff671759e8617dc8356b3"
+    },
+    "vm/VC05_r1/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r1/magnetic_phase1.dat",
+      "size": 90195,
+      "sha256": "f531c15e9c0f01a992da6ff919f044292350cc5355be1ace95b8ed05212b33f0"
+    },
+    "vm/VC05_r1/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r1/magnetic_phase2.dat",
+      "size": 90726,
+      "sha256": "76af006c0e139c36b572d8c759344389cd21c193a0f253568b030fac9178c82e"
+    },
+    "vm/VC05_r1/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r1/magnetic_phase3.dat",
+      "size": 90711,
+      "sha256": "fb988a5c08d3970a33b4e3546cd399e191598be0e8cd3e13bf86bc7a0b2813da"
+    },
+    "vm/VC05_r2/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r2/magnetic_phase1.dat",
+      "size": 90327,
+      "sha256": "b93fdb53a949095e81dcebc380711d0bd87f22796c32fb5b9a98f4bef9139f6f"
+    },
+    "vm/VC05_r2/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r2/magnetic_phase2.dat",
+      "size": 90795,
+      "sha256": "497b4bdaf46af1bea6ced9f02b9fe50e4508254e075fa7c4585e674e0414f577"
+    },
+    "vm/VC05_r2/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VC05_r2/magnetic_phase3.dat",
+      "size": 90813,
+      "sha256": "48d6431aad97236b7122142c378c06ede8b62dc69b4b79c578b4a60f63f6d0ca"
+    },
+    "vm/VR05_r1/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r1/magnetic_phase1.dat",
+      "size": 90504,
+      "sha256": "9e8808a6d9278a5ebd1350b6cfa42fb5e44229f4ac6cc8f42dac02b6c30beee7"
+    },
+    "vm/VR05_r1/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r1/magnetic_phase2.dat",
+      "size": 91109,
+      "sha256": "2a8b3684bc4a4e168dff175058e3cb661fd7553f66073770361d61c6f16e1488"
+    },
+    "vm/VR05_r1/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r1/magnetic_phase3.dat",
+      "size": 91132,
+      "sha256": "37429fab248ba2567c5798b94eb64b052b334a9e8734b13ee696b0bd41e2a930"
+    },
+    "vm/VR05_r2/magnetic_phase1.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r2/magnetic_phase1.dat",
+      "size": 90497,
+      "sha256": "85450ea2df0293f025b43aaa93ef6b7b3ea98c2f8b3da3d544b1f28388569054"
+    },
+    "vm/VR05_r2/magnetic_phase2.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r2/magnetic_phase2.dat",
+      "size": 90927,
+      "sha256": "2bc3b2962b316ac404a667e6c9b91fcfb62a0b083b485fe65947e280dc458a85"
+    },
+    "vm/VR05_r2/magnetic_phase3.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_vacancy05_repeats_mpi64_1fs_20261121/VR05_r2/magnetic_phase3.dat",
+      "size": 91046,
+      "sha256": "84b89da8206346ac7ea54c2eda3373b411c950639ac9d45b6b46c9d09d6c093d"
+    },
+    "vm/legacy_0p2fs_first_cycle.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/FeCo_three_tasks_20261104/variable_moment_20261119/production_v0_500mhz/magnetic_phase1.dat",
+      "size": 90966,
+      "sha256": "dab4e4421505219f1007d01d30e48daa7876420555d500597f939ac6417d4085"
+    },
+    "fe/phase_reset/protocol.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/protocol.json",
+      "size": 10368,
+      "sha256": "edcdcfb521bfd6c645890e6cd524d49ad3c0dd33486ca8b93f35cb4a51fef9e2"
+    },
+    "fe/phase_reset/series.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/production/series.dat",
+      "size": 2864486,
+      "sha256": "01f2e95ff2f8c072564602779085cd4a6e16e77745de0a6e4da68186ccda448d"
+    },
+    "fe/phase_reset/loop_points.csv": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/loop_points.csv",
+      "size": 9624,
+      "sha256": "9feb10a44ceaea51aee5df0c912136a0a13d5768bcf8bcc5f11ec9afc1f234aa"
+    },
+    "fe/phase_reset/results.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/results.json",
+      "size": 906,
+      "sha256": "19ff58a5387fd6b20dcefb90f71e74f09d6eee55c2edf1c3f421e5ae6fe69b73"
+    },
+    "fe/phase_reset/status.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/status.json",
+      "size": 27,
+      "sha256": "c7f9bb5946142b6593864f15aed12dd19d8f6aa3fbdbe45cf4f76aa9af99e461"
+    },
+    "fe/continuous_90ps/phase_control.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/continuous90ps_control/phase_control.json",
+      "size": 32281,
+      "sha256": "8f3645bae211454ae8d3f85358698244d157bec4cc47647213e9249ce18b8a67"
+    },
+    "fe/continuous_90ps/series.dat": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/continuous90ps_control/production/series.dat",
+      "size": 7701629,
+      "sha256": "ce0bd9355a79f559c8072577cb6cdffc175b5378cd2d33192edecbb4ca5b9caf"
+    },
+    "fe/continuous_90ps/phase_samples.csv": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/continuous90ps_control/phase_samples.csv",
+      "size": 25532,
+      "sha256": "761316c060251c3691e49503f644f90a84a48d83d78c090de76268fc6ec2dceb"
+    },
+    "fe/continuous_90ps/phase_metrics.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/continuous90ps_control/phase_metrics.json",
+      "size": 352,
+      "sha256": "dd71e9e41c1ba06fe12bdd87bf7b50669adaa801a7ba8c05538c5a8be1f36b39"
+    },
+    "fe/continuous_90ps/status.json": {
+      "remote": "/publicfs10/fs10-m9/home/m9s006623/jwz/Fe_PRB108134417_500MHz_m9_20261120/continuous90ps_control/status.json",
+      "size": 27,
+      "sha256": "c7f9bb5946142b6593864f15aed12dd19d8f6aa3fbdbe45cf4f76aa9af99e461"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "collected_at": "2026-11-06T08:32:27.325592+00:00",
+  "root": "/data/home/hujun/jwz/FeCo_three_tasks_20261104/execution_A_20261104",
+  "scheduler": "4791961|FeCoA_loop_V0|COMPLETED|0:0|103758|2026-11-05T10:41:37|2026-11-06T15:30:55\n4791962|FeCoA_loop_VR2|COMPLETED|0:0|101967|2026-11-05T10:41:37|2026-11-06T15:01:04\n4791963|FeCoA_loop_VC2|COMPLETED|0:0|102642|2026-11-05T10:41:37|2026-11-06T15:12:19\n",
+  "files": [
+    {
+      "path": "submitted_yf.json",
+      "bytes": 1314,
+      "sha256": "01ee2187a5c1e55fedf41f0f13b2c18b0fce4f5326880fc37366b6fb9bb2d954"
+    },
+    {
+      "path": "production.py",
+      "bytes": 10496,
+      "sha256": "e189b5ab62717673df78a3838a8a02ec9bb9ba50e5a0d26bea8fd17df3f62adb"
+    },
+    {
+      "path": "common.py",
+      "bytes": 4109,
+      "sha256": "a663e75ee352de846654ce6b015c92b6ce92a8cd2bfaa3c7edcff822b01bf770"
+    },
+    {
+      "path": "runtime_audit_yf_20261105.json",
+      "bytes": 4596,
+      "sha256": "2d1a6057a570b9adee19ca3f44cca5b5976321a3012547e2a4c0ec6afc52d048"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/in.lmp",
+      "bytes": 2879,
+      "sha256": "93f32bc5256d9442416f8b72d95d72ad1574fbda32850fe4cbd3051a7caa8d48"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/in.lmp.log",
+      "bytes": 831585,
+      "sha256": "18e643141dfc7bc2e700216d8fbda271f3a66237da3136ea39b02808edc022a7"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/hysteresis.dat",
+      "bytes": 1399315,
+      "sha256": "a3cee299a5d8d24b4b89551bb4bfbddc91cd32254deb700ef7ddaa80f1c6da4d"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/thermalization.dat",
+      "bytes": 9615,
+      "sha256": "f388fb8ac4bbfaaea3ac17013d9c98a81696444499d56cd4e7778866ba6d84f2"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/plateau.dat",
+      "bytes": 129,
+      "sha256": "8e74398b95ebc98b9440ec321dd634163ab5e27d8502cf66d13ee3105381daac"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/completed.json",
+      "bytes": 428,
+      "sha256": "3c2253d74fe14640060d0c2c2fd459a59c0922ee27cce0296c19161a01863c05"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/V0/10K_0deg_500MHz_3cycles/seed0/after_thermalization.data",
+      "bytes": 487799,
+      "sha256": "892bfa9cf2e2956abb3cff6b1b17e53f6649e79d0e1e1cd0f02581bf7f4d6e82"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/in.lmp",
+      "bytes": 2880,
+      "sha256": "327bc8ec4ce4a4724578fde88aeb45f91f009735055fd27e5328b9c8275a3ccd"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/in.lmp.log",
+      "bytes": 831469,
+      "sha256": "0a08339de534236e86965f9adb4238f681d1914c434a7cabab5f4396f9e74995"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/hysteresis.dat",
+      "bytes": 1398719,
+      "sha256": "0415083bd75a276998d7cb0422fe77b8682a12c687da3f9d02066bf739555968"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/thermalization.dat",
+      "bytes": 9615,
+      "sha256": "773af4a2af7bcaba45bd55e44f0429fdc0814d7156b641f19a037b5a9b5ea8e3"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/plateau.dat",
+      "bytes": 132,
+      "sha256": "35d409fef0cee97ee910520f1e5f6cd2cb1127674fcae255f8f6de453870a5b9"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/completed.json",
+      "bytes": 429,
+      "sha256": "1740bfcde8e3e4c48bc4ca2129e8755050d4d1477428b07735438d5489c8c048"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VR2/10K_0deg_500MHz_3cycles/seed0/after_thermalization.data",
+      "bytes": 476136,
+      "sha256": "130f2fda34cfddb93a04a794bd80a99c0cca740dbb5b37aab912a67fb496803f"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/in.lmp",
+      "bytes": 2880,
+      "sha256": "60a8285d65494cc0e682096aa1658c276da5a49dc0653c0f0f40805d0dfb61be"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/in.lmp.log",
+      "bytes": 831272,
+      "sha256": "e7f9c8916f43506c2799d2534e270717b0a09183288706944cc06283f627a38b"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/hysteresis.dat",
+      "bytes": 1398859,
+      "sha256": "d60da5120a1a1968e92901864bb270aab4d41268d4af10bda96f9eba2324be81"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/thermalization.dat",
+      "bytes": 9613,
+      "sha256": "17a96ba8a7489175eb635e2bc147fb5c6a334425d2c73f918210409a6cc12b68"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/plateau.dat",
+      "bytes": 132,
+      "sha256": "b5b914585e078293d65f648e4608681cda2fcdd222c8d988ad94dac7ec4a43d7"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/completed.json",
+      "bytes": 428,
+      "sha256": "b183bed45e333b0f83f64e9bda83feb0ff08d607cbe4a38982b02ec9f4f08952"
+    },
+    {
+      "path": "A_Fe28Co26/J_old_F28_raw/hysteresis/VC2/10K_0deg_500MHz_3cycles/seed0/after_thermalization.data",
+      "bytes": 476626,
+      "sha256": "8f5523cd23b3b0b2b5791955f45d72477fbb102c130c99e38824064c03efefe2"
+    },
+    {
+      "path": "case_status/hysteresis_VC2_300_off_BCC.json",
+      "bytes": 411,
+      "sha256": "d17e7c8244f4ab3ba3f574915f556b6ad648e6de375eaa5605c7175ca55ee977"
+    },
+    {
+      "path": "case_status/hysteresis_V0_300_off_BCC.json",
+      "bytes": 409,
+      "sha256": "0eadea4a71d990bc61da0546ccf259786f0578cdf869afe90d9b53546ceb663f"
+    },
+    {
+      "path": "case_status/hysteresis_VR2_300_off_BCC.json",
+      "bytes": 410,
+      "sha256": "1d0ff710ca60461dccf40e191abfc1f48ac4d500e4dc280dcf9a1dd17f25b364"
+    }
+  ]
+}
